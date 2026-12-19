@@ -1,0 +1,44 @@
+{
+  "S_smoke_A": {
+    "frames": 38401,
+    "tx": 481,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 21600,
+    "gate_lift": 21600,
+    "failures": [],
+    "feet_max_mm": 7.5894900883910275,
+    "forecast_mm": 3.7380238850162395,
+    "supported_contact_check": true
+  },
+  "P_smoke_A": {
+    "frames": 38401,
+    "samples": 481,
+    "min_margin_rad": 0.001998185519681339,
+    "max_speed_ratio": 0.18846438575817404,
+    "worst_joint": "L_thumb_pip_joint",
+    "position_exceed": 0,
+    "speed_exceed": 0
+  },
+  "S_smoke_B": {
+    "frames": 37561,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20880,
+    "gate_lift": 20760,
+    "failures": [],
+    "feet_max_mm": 7.482726399079743,
+    "forecast_mm": 4.239351171247303,
+    "supported_contact_check": true
+  },
+  "P_smoke_B": {
+    "frames": 21601,
+    "samples": 271,
+    "min_margin_rad": 0.001999288205609684,
+    "max_speed_ratio": 0.19672418354643667,
+    "worst_joint": "L_index_abad_joint",
+    "position_exceed": 0,
+    "speed_exceed": 0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "hold_ok": true,
+  "hold_max_drift_mm": 1.1317928882962949,
+  "detachment_s": 3.359,
+  "lateral_speed_m_s": 0.005025193581781404,
+  "lateral_error_20cm_mm": 0.7132282887480952,
+  "plane_time_s": 3.5432103368311436,
+  "max_penetration_mm": 9.334558108746517,
+  "first_nonhand_contact": {
+    "time_s": 3.9005,
+    "geom": "floor",
+    "event": "contact_start"
+  },
+  "hand_recontact_after_release": false,
+  "reference_xyz_m": [
+    0.3459572434666129,
+    -0.01816272075594557,
+    1.5504707410637097
+  ],
+  "physics_dt_s": 0.00025,
+  "max_penetration_before_floor_mm": 0.2143370348656852,
+  "a3_ball_contact_before_floor": false
+}

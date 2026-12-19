@@ -1,0 +1,61 @@
+{
+  "source": "Natural-posture retarget of the P1 center racket poses for the physical-grasp environment",
+  "target_name": "center",
+  "target_xy": [
+    2.47,
+    0.0
+  ],
+  "scene_path": "deploy/src/models/bin/cfg/model_omnihand/a3_omnihand_drop_serve_physical_grasp_scene.xml",
+  "release_trigger": "measured sustained loss of hand-ball contact",
+  "parameters": {
+    "normal_y": 0.06,
+    "normal_z": -0.92,
+    "hit_x": -0.04,
+    "swing_y": -0.03,
+    "t_hit": 0.11,
+    "t_post": 0.17
+  },
+  "posture_constraints": {
+    "right_shoulder_roll_min_rad": -0.9,
+    "objective": "preserve the original racket SE(3) waypoints while avoiding the high-upper-arm IK branch"
+  },
+  "q_pre": [
+    1.0454,
+    -0.56473,
+    -0.60133,
+    -0.69219,
+    -0.00718,
+    -1.08542,
+    0.94364
+  ],
+  "q_hit": [
+    0.98396,
+    -0.57925,
+    -0.9574,
+    -0.82518,
+    0.30773,
+    -0.77394,
+    0.83747
+  ],
+  "q_post": [
+    0.53015,
+    -0.87049,
+    -0.31515,
+    -0.58303,
+    -0.26026,
+    -0.49701,
+    0.52933
+  ],
+  "validation": {
+    "episodes": 3,
+    "contact_rate": 1.0,
+    "legal_serve_rate": 1.0,
+    "net_contact_rate": 0.0,
+    "far_side_bounce_rate": 1.0,
+    "landing_xy": [
+      2.334043264389038,
+      0.006908775307238102
+    ],
+    "landing_error_m": 0.13613218069076538
+  }
+}

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- Deploy entry point. Kept at this path and with this 'stand' keyframe
+     because deploy/src/models/bin/cfg/a3_pingpong_iceoryx_cfg.yaml points
+     simulation_model_path here and mujoco_sim_module.cc requires the keyframe
+     by name. Robot bodies live in a3_pingpong_body.xml, shared with
+     a3_pingpong_scene.xml (which adds the table and ball). -->
+<mujoco model="A3T2.5_pingpong_0519">
+  <include file="a3_pingpong_body.xml" />
+  <keyframe>
+    <key name="stand"
+         qpos="0 0 1.06839 1 0 0 0 0 0 0 0 0 0.20 0.15 0 0.30 0 0 0 0.20 -0.15 0 0.30 0 0 0 -0.15 0 0 0.30 -0.15 0 -0.15 0 0 0.30 -0.15 0"
+         qvel="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0" />
+  </keyframe>
+</mujoco>

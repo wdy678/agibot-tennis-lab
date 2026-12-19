@@ -1,0 +1,286 @@
+{
+  "clips": {
+    "vertical_finer": {
+      "hold_ok": true,
+      "hold_max_drift_mm": 1.1317928882962949,
+      "detachment_s": 3.359,
+      "lateral_speed_m_s": 0.005025193581781404,
+      "lateral_error_20cm_mm": 0.7132282887480952,
+      "plane_time_s": 3.5432103368311436,
+      "max_penetration_mm": 9.334558108746517,
+      "first_nonhand_contact": {
+        "time_s": 3.9005,
+        "geom": "floor",
+        "event": "contact_start"
+      },
+      "hand_recontact_after_release": false,
+      "reference_xyz_m": [
+        0.3459572434666129,
+        -0.01816272075594557,
+        1.5504707410637097
+      ],
+      "physics_dt_s": 0.00025,
+      "max_penetration_before_floor_mm": 0.2143370348656852,
+      "a3_ball_contact_before_floor": false,
+      "max_lateral_before_20cm_mm": 1.0525699399207766,
+      "freeflight_acceleration_residual_m_s2": 1.6502355038028327e-12
+    },
+    "vertical_fine": {
+      "hold_ok": true,
+      "hold_max_drift_mm": 1.1463492850563979,
+      "detachment_s": 3.3555,
+      "lateral_speed_m_s": 0.0011820073471205525,
+      "lateral_error_20cm_mm": 0.9051149285886595,
+      "plane_time_s": 3.5476154138135954,
+      "max_penetration_mm": 8.780923297724634,
+      "first_nonhand_contact": {
+        "time_s": 3.9050000000000002,
+        "geom": "floor",
+        "event": "contact_start"
+      },
+      "hand_recontact_after_release": false,
+      "reference_xyz_m": [
+        0.34595795664733325,
+        -0.018161717846650827,
+        1.5504562340395114
+      ],
+      "physics_dt_s": 0.0005,
+      "max_penetration_before_floor_mm": 0.21288905025565116,
+      "a3_ball_contact_before_floor": false,
+      "max_lateral_before_20cm_mm": 1.1170681310447717,
+      "freeflight_acceleration_residual_m_s2": 7.620570841027074e-13
+    },
+    "vertical_finest": {
+      "hold_ok": true,
+      "hold_max_drift_mm": 1.165809244360392,
+      "detachment_s": 3.358,
+      "lateral_speed_m_s": 0.005645430829203062,
+      "lateral_error_20cm_mm": 0.6848986895376993,
+      "plane_time_s": 3.5431080244268505,
+      "max_penetration_mm": 9.729759728408517,
+      "first_nonhand_contact": {
+        "time_s": 3.900375,
+        "geom": "floor",
+        "event": "contact_start"
+      },
+      "hand_recontact_after_release": false,
+      "reference_xyz_m": [
+        0.34595890675879687,
+        -0.018160358391701697,
+        1.5504368415803897
+      ],
+      "physics_dt_s": 0.000125,
+      "max_penetration_before_floor_mm": 0.21953531898961584,
+      "a3_ball_contact_before_floor": false,
+      "max_lateral_before_20cm_mm": 1.0493422698181245,
+      "freeflight_acceleration_residual_m_s2": 1.6502355038028327e-12
+    },
+    "slow_sdk": {
+      "hold_ok": true,
+      "hold_max_drift_mm": 1.0924452271981164,
+      "detachment_s": 3.2600000000000002,
+      "lateral_speed_m_s": 0.0723553970151309,
+      "lateral_error_20cm_mm": 13.963400259940297,
+      "plane_time_s": 3.430628846957957,
+      "max_penetration_mm": 9.755443474300982,
+      "first_nonhand_contact": {
+        "time_s": 3.79,
+        "geom": "floor",
+        "event": "contact_start"
+      },
+      "hand_recontact_after_release": false,
+      "reference_xyz_m": [
+        0.3459552831221878,
+        -0.01816544990067521,
+        1.5505099530958772
+      ],
+      "physics_dt_s": 0.002,
+      "max_penetration_before_floor_mm": 0.21187902416702764,
+      "a3_ball_contact_before_floor": false
+    },
+    "original": {
+      "hold_ok": true,
+      "hold_max_drift_mm": 0.9098381101451534,
+      "detachment_s": 3.1585,
+      "lateral_speed_m_s": 0.026859963116001605,
+      "lateral_error_20cm_mm": 5.5981711613565155,
+      "plane_time_s": 3.341142840874717,
+      "max_penetration_mm": 9.273822351258556,
+      "first_nonhand_contact": {
+        "time_s": 3.6990000000000003,
+        "geom": "floor",
+        "event": "contact_start"
+      },
+      "hand_recontact_after_release": false,
+      "reference_xyz_m": [
+        0.3459775032536504,
+        -0.018068292095384225,
+        1.5507184675286574
+      ],
+      "physics_dt_s": 0.0005,
+      "max_penetration_before_floor_mm": 0.23809920888353056,
+      "a3_ball_contact_before_floor": false
+    },
+    "slow_sdk_fine": {
+      "hold_ok": true,
+      "hold_max_drift_mm": 1.1463492850563979,
+      "detachment_s": 3.2705,
+      "lateral_speed_m_s": 0.07225250433587091,
+      "lateral_error_20cm_mm": 13.776671899040043,
+      "plane_time_s": 3.4317949864543245,
+      "max_penetration_mm": 10.21853961173924,
+      "first_nonhand_contact": {
+        "time_s": 3.79,
+        "geom": "floor",
+        "event": "contact_start"
+      },
+      "hand_recontact_after_release": false,
+      "reference_xyz_m": [
+        0.34595795664733325,
+        -0.018161717846650827,
+        1.5504562340395114
+      ],
+      "physics_dt_s": 0.0005,
+      "max_penetration_before_floor_mm": 0.21288905025565116,
+      "a3_ball_contact_before_floor": false
+    },
+    "slow_sdk_finer": {
+      "hold_ok": true,
+      "hold_max_drift_mm": 1.1317928882962949,
+      "detachment_s": 3.27575,
+      "lateral_speed_m_s": 0.07864093360152126,
+      "lateral_error_20cm_mm": 14.792563003471006,
+      "plane_time_s": 3.432165974674015,
+      "max_penetration_mm": 9.215163635149434,
+      "first_nonhand_contact": {
+        "time_s": 3.79,
+        "geom": "floor",
+        "event": "contact_start"
+      },
+      "hand_recontact_after_release": false,
+      "reference_xyz_m": [
+        0.3459572434666129,
+        -0.01816272075594557,
+        1.5504707410637097
+      ],
+      "physics_dt_s": 0.00025,
+      "max_penetration_before_floor_mm": 0.2143370348656852,
+      "a3_ball_contact_before_floor": false
+    }
+  },
+  "comparison": {
+    "baseline": {
+      "hold_ok": true,
+      "hold_max_drift_mm": 1.1317928882962949,
+      "detachment_s": 3.27575,
+      "lateral_speed_m_s": 0.07864093360152126,
+      "lateral_error_20cm_mm": 14.792563003471006,
+      "plane_time_s": 3.432165974674015,
+      "max_penetration_mm": 9.215163635149434,
+      "first_nonhand_contact": {
+        "time_s": 3.79,
+        "geom": "floor",
+        "event": "contact_start"
+      },
+      "hand_recontact_after_release": false,
+      "reference_xyz_m": [
+        0.3459572434666129,
+        -0.01816272075594557,
+        1.5504707410637097
+      ],
+      "physics_dt_s": 0.00025,
+      "max_penetration_before_floor_mm": 0.2143370348656852,
+      "a3_ball_contact_before_floor": false
+    },
+    "optimized": {
+      "hold_ok": true,
+      "hold_max_drift_mm": 1.1317928882962949,
+      "detachment_s": 3.359,
+      "lateral_speed_m_s": 0.005025193581781404,
+      "lateral_error_20cm_mm": 0.7132282887480952,
+      "plane_time_s": 3.5432103368311436,
+      "max_penetration_mm": 9.334558108746517,
+      "first_nonhand_contact": {
+        "time_s": 3.9005,
+        "geom": "floor",
+        "event": "contact_start"
+      },
+      "hand_recontact_after_release": false,
+      "reference_xyz_m": [
+        0.3459572434666129,
+        -0.01816272075594557,
+        1.5504707410637097
+      ],
+      "physics_dt_s": 0.00025,
+      "max_penetration_before_floor_mm": 0.2143370348656852,
+      "a3_ball_contact_before_floor": false,
+      "max_lateral_before_20cm_mm": 1.0525699399207766,
+      "freeflight_acceleration_residual_m_s2": 1.6502355038028327e-12
+    },
+    "reduction_percent": 95.17846712175071,
+    "perturbations": {
+      "baseline": {
+        "trials": 12,
+        "hold_successes": 12,
+        "recontacts": 0,
+        "error_mean_mm": 14.299540013138154,
+        "error_max_mm": 15.306425738960526,
+        "error_min_mm": 13.145565539120033
+      },
+      "optimized": {
+        "trials": 12,
+        "hold_successes": 12,
+        "recontacts": 0,
+        "error_mean_mm": 1.2195367285122123,
+        "error_max_mm": 3.1793690166455626,
+        "error_min_mm": 0.16213330527169595
+      }
+    },
+    "perturbation_definition": "12 paired trials, each ball xyz uniform +/-0.2mm; each active qpos +/-0.002rad at initialization; command unchanged; dt0.5ms; same nominal friction/mass",
+    "selected_candidate": 154,
+    "config": {
+      "roll_open_fraction": 0.15439285365533162,
+      "thumb_abad_open_fraction": 0.0719632612777491,
+      "finger_spread_open_fraction": 0.0,
+      "thumb_relative_delay_s": -0.002456093277664717,
+      "duration_s": 1.1340374660973407,
+      "finger_delays_s": [
+        0.1292213259092064,
+        0.1494631807788049,
+        0.11288051794553414,
+        0.05830670005383409
+      ],
+      "id": 154,
+      "target_rad": [
+        -0.8369929715152675,
+        0.46251395914294446,
+        0.0,
+        0.04702649638056755,
+        0.0,
+        0.0,
+        -0.11890564113855362,
+        0.0,
+        -0.06494776904582977,
+        0.0
+      ],
+      "delays_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.13167741918687112,
+        0.13167741918687112,
+        0.15191927405646963,
+        0.11533661122319885,
+        0.11533661122319885,
+        0.06076279333149881,
+        0.06076279333149881
+      ],
+      "max_speed_limit_ratio": 0.7992257177008246
+    },
+    "hold_identical": true,
+    "body_and_arms_identical": true,
+    "command_hz": 50,
+    "command_frames": 301,
+    "search_candidates": 300
+  }
+}

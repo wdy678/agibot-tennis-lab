@@ -1,0 +1,108 @@
+2026-12-16T02:40:38.534795+00:00 frozen manifest 62fc229ef520ebc405d01ffc7a1de47e0aa2b66ea3ab985be4a214aa4c7ac3fe
+2026-12-16T02:40:38.793408+00:00 start smoke_A
+2026-12-16T02:40:38.821245+00:00 smoke_A observation {'uv': [310.2066580198876, 223.589710332901], 'pixels': 4626, 'xy_m': [0.6549624808587133, 0.2526151128845958]} error_mm 0.12107296214621904
+2026-12-16T02:40:38.831240+00:00 smoke_A 0 settle clearance_mm 105.1372 lift_mm 0.0 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:40:40.754034+00:00 smoke_A 4000 approach clearance_mm 83.7678 lift_mm 0.0005 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:40:42.642451+00:00 smoke_A 8000 close clearance_mm 4.3233 lift_mm 0.0001 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:40:44.551927+00:00 smoke_A 12000 probe clearance_mm 4.0995 lift_mm 0.0001 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:40:46.461469+00:00 smoke_A 16000 raise clearance_mm 28.1337 lift_mm 0.0004 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:40:48.304338+00:00 smoke_A 20000 raise clearance_mm 152.0072 lift_mm -0.0004 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:40:50.153683+00:00 smoke_A 24000 hold clearance_mm 154.2362 lift_mm -0.001 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:40:52.005928+00:00 smoke_A 28000 hold clearance_mm 153.7947 lift_mm -0.0005 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:40:52.377611+00:00 smoke_A 28800 hold clearance_mm 153.8227 lift_mm 0.0009 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:40:54.203837+00:00 start smoke_B
+2026-12-16T02:40:54.218927+00:00 smoke_B observation {'uv': [310.2066580198876, 223.589710332901], 'pixels': 4626, 'xy_m': [0.6549624808587133, 0.2526151128845958]} error_mm 0.12107296214621904
+2026-12-16T02:40:54.228014+00:00 smoke_B 0 settle clearance_mm 105.1372 lift_mm 0.0 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:40:56.093735+00:00 smoke_B 4000 approach clearance_mm 83.7678 lift_mm 0.0005 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:40:58.017723+00:00 smoke_B 8000 close clearance_mm 4.3233 lift_mm 0.0001 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:41:00.088487+00:00 smoke_B 12000 probe clearance_mm 10.0981 lift_mm 3.8653 load_N [0.0857, 0.0815, 0.0806] stop []
+2026-12-16T02:41:02.316083+00:00 smoke_B 16000 raise clearance_mm 53.0422 lift_mm 46.4333 load_N [0.1142, 0.1104, 0.1059] stop []
+2026-12-16T02:41:04.510617+00:00 smoke_B 20000 raise clearance_mm 156.1644 lift_mm 149.7577 load_N [0.102, 0.1009, 0.0994] stop []
+2026-12-16T02:41:06.723061+00:00 smoke_B 24000 hold clearance_mm 156.078 lift_mm 149.4903 load_N [0.1051, 0.1033, 0.1046] stop []
+2026-12-16T02:41:08.938848+00:00 smoke_B 28000 hold clearance_mm 156.4053 lift_mm 149.7212 load_N [0.1035, 0.1039, 0.1047] stop []
+2026-12-16T02:41:08.965551+00:00 smoke_B 28048 hold clearance_mm 156.4463 lift_mm 149.7599 load_N [0.1041, 0.1034, 0.1049] stop []
+2026-12-16T02:41:10.926912+00:00 start left_B
+2026-12-16T02:41:10.945175+00:00 left_B observation {'uv': [320.01780381346197, 208.3118538938663], 'pixels': 4353, 'xy_m': [0.6600094448074294, 0.2651226824432975]} error_mm 0.12304546428382049
+2026-12-16T02:41:10.954169+00:00 left_B 0 settle clearance_mm 105.1372 lift_mm 0.0 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:41:12.810256+00:00 left_B 4000 approach clearance_mm 83.2224 lift_mm -0.0001 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:41:14.717549+00:00 left_B 8000 close clearance_mm 4.4408 lift_mm -0.0004 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:41:16.795303+00:00 left_B 12000 probe clearance_mm 11.515 lift_mm 5.2306 load_N [0.0825, 0.0819, 0.0814] stop []
+2026-12-16T02:41:19.049359+00:00 left_B 16000 raise clearance_mm 55.6649 lift_mm 48.9992 load_N [0.1111, 0.1088, 0.1051] stop []
+2026-12-16T02:41:21.277611+00:00 left_B 20000 hold clearance_mm 156.1865 lift_mm 149.7581 load_N [0.1043, 0.1023, 0.1026] stop []
+2026-12-16T02:41:23.525138+00:00 left_B 24000 hold clearance_mm 156.5013 lift_mm 149.8504 load_N [0.1056, 0.1047, 0.1053] stop []
+2026-12-16T02:41:25.769054+00:00 left_B 27984 hold clearance_mm 156.474 lift_mm 149.6826 load_N [0.1048, 0.1035, 0.1046] stop []
+2026-12-16T02:41:27.708584+00:00 start right_B
+2026-12-16T02:41:27.723292+00:00 right_B observation {'uv': [319.98564847625795, 275.7384833451453], 'pixels': 5644, 'xy_m': [0.6599933116154746, 0.21510865051183223]} error_mm 0.10885618130802681
+2026-12-16T02:41:27.732395+00:00 right_B 0 settle clearance_mm 105.1372 lift_mm 0.0 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:41:29.601782+00:00 right_B 4000 approach clearance_mm 83.5498 lift_mm 0.0 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:41:31.515791+00:00 right_B 8000 close clearance_mm 4.4104 lift_mm -0.0008 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:41:33.589142+00:00 right_B 12000 probe clearance_mm 7.934 lift_mm 1.9824 load_N [0.0658, 0.0606, 0.0592] stop []
+2026-12-16T02:41:35.828317+00:00 right_B 16000 raise clearance_mm 46.9344 lift_mm 40.4562 load_N [0.1096, 0.1063, 0.1032] stop []
+2026-12-16T02:41:38.043389+00:00 right_B 20000 raise clearance_mm 155.8493 lift_mm 149.6253 load_N [0.1048, 0.1016, 0.1003] stop []
+2026-12-16T02:41:40.275955+00:00 right_B 24000 hold clearance_mm 156.1709 lift_mm 149.7331 load_N [0.1049, 0.1039, 0.1046] stop []
+2026-12-16T02:41:42.508199+00:00 right_B 28000 hold clearance_mm 156.3867 lift_mm 149.8464 load_N [0.1051, 0.1034, 0.104] stop []
+2026-12-16T02:41:42.637850+00:00 right_B 28232 hold clearance_mm 156.33 lift_mm 149.7748 load_N [0.105, 0.1039, 0.1047] stop []
+2026-12-16T02:41:44.591098+00:00 start near_B
+2026-12-16T02:41:44.609758+00:00 near_B observation {'uv': [299.9327449786975, 239.82116047879896], 'pixels': 4929, 'xy_m': [0.6500005039749186, 0.24013318114536772]} error_mm 0.13318209891790417
+2026-12-16T02:41:44.619162+00:00 near_B 0 settle clearance_mm 105.1372 lift_mm 0.0 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:41:46.491115+00:00 near_B 4000 approach clearance_mm 83.4862 lift_mm -0.0001 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:41:48.398576+00:00 near_B 8000 close clearance_mm 4.3247 lift_mm 0.0002 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:41:50.488129+00:00 near_B 12000 probe clearance_mm 11.1856 lift_mm 5.0112 load_N [0.0651, 0.069, 0.0693] stop []
+2026-12-16T02:41:52.776222+00:00 near_B 16000 raise clearance_mm 54.5458 lift_mm 48.0418 load_N [0.1121, 0.1072, 0.1037] stop []
+2026-12-16T02:41:55.035104+00:00 near_B 20000 raise clearance_mm 155.9033 lift_mm 149.5665 load_N [0.1062, 0.1023, 0.1023] stop []
+2026-12-16T02:41:57.344127+00:00 near_B 24000 hold clearance_mm 156.2403 lift_mm 149.7374 load_N [0.1049, 0.103, 0.1038] stop []
+2026-12-16T02:41:59.636070+00:00 near_B 28000 hold clearance_mm 156.2497 lift_mm 149.6331 load_N [0.1072, 0.1051, 0.1047] stop []
+2026-12-16T02:41:59.640545+00:00 near_B 28008 hold clearance_mm 156.2392 lift_mm 149.6208 load_N [0.1066, 0.105, 0.1044] stop []
+2026-12-16T02:42:01.626458+00:00 start far_B
+2026-12-16T02:42:01.640864+00:00 far_B observation {'uv': [340.04120990661795, 239.8473406414941], 'pixels': 4926, 'xy_m': [0.669986014093112, 0.24011367913904927]} error_mm 0.11453624861355649
+2026-12-16T02:42:01.650106+00:00 far_B 0 settle clearance_mm 105.1372 lift_mm 0.0 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:42:03.539202+00:00 far_B 4000 approach clearance_mm 83.2024 lift_mm -0.0008 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:42:05.465487+00:00 far_B 8000 close clearance_mm 4.6406 lift_mm 0.0009 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:42:07.535966+00:00 far_B 12000 probe clearance_mm 11.7127 lift_mm 5.4735 load_N [0.0722, 0.0728, 0.0735] stop []
+2026-12-16T02:42:09.769093+00:00 far_B 16000 raise clearance_mm 56.1956 lift_mm 49.5501 load_N [0.1086, 0.1082, 0.105] stop []
+2026-12-16T02:42:11.963064+00:00 far_B 20000 hold clearance_mm 156.0591 lift_mm 149.6747 load_N [0.1098, 0.1047, 0.1029] stop []
+2026-12-16T02:42:14.180100+00:00 far_B 24000 hold clearance_mm 156.2019 lift_mm 149.6336 load_N [0.1077, 0.105, 0.1042] stop []
+2026-12-16T02:42:16.381567+00:00 far_B 27968 hold clearance_mm 156.4918 lift_mm 149.7882 load_N [0.1057, 0.1047, 0.1042] stop []
+2026-12-16T02:42:18.320398+00:00 start near_left_B
+2026-12-16T02:42:18.334501+00:00 near_left_B observation {'uv': [301.1057339449541, 208.3415137614679], 'pixels': 4360, 'xy_m': [0.6499773239197091, 0.2650976418892119]} error_mm 0.10024042670615313
+2026-12-16T02:42:18.343536+00:00 near_left_B 0 settle clearance_mm 105.1372 lift_mm 0.0 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:42:20.203602+00:00 near_left_B 4000 approach clearance_mm 83.2152 lift_mm -0.0001 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:42:22.100597+00:00 near_left_B 8000 close clearance_mm 4.2585 lift_mm -0.0008 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:42:24.160199+00:00 near_left_B 12000 probe clearance_mm 10.3795 lift_mm 4.039 load_N [0.0829, 0.0823, 0.0818] stop []
+2026-12-16T02:42:26.393674+00:00 near_left_B 16000 raise clearance_mm 54.1939 lift_mm 47.5322 load_N [0.1092, 0.1083, 0.1055] stop []
+2026-12-16T02:42:28.597393+00:00 near_left_B 20000 raise clearance_mm 156.2024 lift_mm 149.7432 load_N [0.1016, 0.1012, 0.0998] stop []
+2026-12-16T02:42:30.821637+00:00 near_left_B 24000 hold clearance_mm 156.4303 lift_mm 149.7743 load_N [0.105, 0.1037, 0.1046] stop []
+2026-12-16T02:42:33.045347+00:00 near_left_B 28000 hold clearance_mm 156.7773 lift_mm 150.0401 load_N [0.1031, 0.1039, 0.1039] stop []
+2026-12-16T02:42:33.058713+00:00 near_left_B 28024 hold clearance_mm 156.746 lift_mm 150.0069 load_N [0.103, 0.1027, 0.1037] stop []
+2026-12-16T02:42:35.008457+00:00 start near_right_B
+2026-12-16T02:42:35.023082+00:00 near_right_B observation {'uv': [298.515923566879, 275.74946921443734], 'pixels': 5652, 'xy_m': [0.6499877587384006, 0.2151014921903429]} error_mm 0.10222775154598295
+2026-12-16T02:42:35.032185+00:00 near_right_B 0 settle clearance_mm 105.1372 lift_mm 0.0 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:42:36.899366+00:00 near_right_B 4000 approach clearance_mm 83.501 lift_mm -0.0001 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:42:38.805478+00:00 near_right_B 8000 close clearance_mm 4.4914 lift_mm -0.0005 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:42:40.861072+00:00 near_right_B 12000 probe clearance_mm 11.6815 lift_mm 5.5446 load_N [0.0779, 0.0807, 0.0803] stop []
+2026-12-16T02:42:43.092991+00:00 near_right_B 16000 raise clearance_mm 56.692 lift_mm 50.2445 load_N [0.1104, 0.1087, 0.1048] stop []
+2026-12-16T02:42:45.303245+00:00 near_right_B 20000 hold clearance_mm 155.914 lift_mm 149.6249 load_N [0.1028, 0.1014, 0.1023] stop []
+2026-12-16T02:42:47.532760+00:00 near_right_B 24000 hold clearance_mm 156.2849 lift_mm 149.8258 load_N [0.1033, 0.1034, 0.104] stop []
+2026-12-16T02:42:49.751012+00:00 near_right_B 27952 hold clearance_mm 156.2862 lift_mm 149.7471 load_N [0.1055, 0.1043, 0.1051] stop []
+2026-12-16T02:42:51.697282+00:00 start far_left_B
+2026-12-16T02:42:51.711592+00:00 far_left_B observation {'uv': [338.85229357798164, 208.30825688073395], 'pixels': 4360, 'xy_m': [0.6700010930646457, 0.26512571945417895]} error_mm 0.12572420590073516
+2026-12-16T02:42:51.721162+00:00 far_left_B 0 settle clearance_mm 105.1372 lift_mm 0.0 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:42:53.591999+00:00 far_left_B 4000 approach clearance_mm 83.5412 lift_mm -0.0001 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:42:55.490992+00:00 far_left_B 8000 close clearance_mm 4.222 lift_mm 0.0004 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:42:57.524111+00:00 far_left_B 12000 probe clearance_mm 10.2004 lift_mm 3.8651 load_N [0.0851, 0.0813, 0.0797] stop []
+2026-12-16T02:42:59.742600+00:00 far_left_B 16000 raise clearance_mm 53.199 lift_mm 46.4265 load_N [0.11, 0.1094, 0.1053] stop []
+2026-12-16T02:43:01.954830+00:00 far_left_B 20000 raise clearance_mm 156.0641 lift_mm 149.5365 load_N [0.108, 0.1024, 0.1031] stop []
+2026-12-16T02:43:04.183940+00:00 far_left_B 24000 hold clearance_mm 156.8154 lift_mm 150.1361 load_N [0.1026, 0.103, 0.1044] stop []
+2026-12-16T02:43:06.415132+00:00 far_left_B 28000 hold clearance_mm 156.6034 lift_mm 149.8042 load_N [0.1053, 0.1043, 0.1045] stop []
+2026-12-16T02:43:06.441969+00:00 far_left_B 28048 hold clearance_mm 156.5942 lift_mm 149.7908 load_N [0.1059, 0.1035, 0.1052] stop []
+2026-12-16T02:43:08.396629+00:00 start far_right_B
+2026-12-16T02:43:08.412507+00:00 far_right_B observation {'uv': [341.49627989371123, 275.7694419840567], 'pixels': 5645, 'xy_m': [0.6700175677127032, 0.21508847878927648]} error_mm 0.0902059902747651
+2026-12-16T02:43:08.421586+00:00 far_right_B 0 settle clearance_mm 105.1372 lift_mm 0.0 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:43:10.300824+00:00 far_right_B 4000 approach clearance_mm 84.4089 lift_mm 0.0 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:43:12.219224+00:00 far_right_B 8000 close clearance_mm 4.4854 lift_mm 0.0003 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:43:14.296900+00:00 far_right_B 12000 probe clearance_mm 11.5402 lift_mm 5.3285 load_N [0.0856, 0.0838, 0.0862] stop []
+2026-12-16T02:43:16.535030+00:00 far_right_B 16000 raise clearance_mm 56.9083 lift_mm 50.394 load_N [0.1107, 0.1101, 0.1054] stop []
+2026-12-16T02:43:18.744268+00:00 far_right_B 20000 hold clearance_mm 156.0735 lift_mm 149.8272 load_N [0.1039, 0.1024, 0.1026] stop []
+2026-12-16T02:43:20.980339+00:00 far_right_B 24000 hold clearance_mm 156.451 lift_mm 149.9855 load_N [0.1034, 0.1026, 0.1041] stop []
+2026-12-16T02:43:23.194041+00:00 far_right_B 27960 hold clearance_mm 156.4305 lift_mm 149.8467 load_N [0.1027, 0.1032, 0.1043] stop []
+2026-12-16T02:43:25.162106+00:00 finished S wall_s 166.62735358900045

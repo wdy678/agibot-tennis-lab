@@ -1,0 +1,70 @@
+{
+  "episodes": {
+    "P_smoke_A": {
+      "samples": 481,
+      "contact_frames": [
+        0,
+        0,
+        0
+      ],
+      "peak_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "above_002_frames": [
+        0,
+        0,
+        0
+      ],
+      "final_ball_mm_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min_base_height_m": 0.9738889932632446,
+      "hand_table": 0
+    },
+    "P_smoke_B": {
+      "samples": 271,
+      "contact_frames": [
+        6,
+        0,
+        0
+      ],
+      "peak_N": [
+        0.03082008333876729,
+        0.0,
+        0.0
+      ],
+      "above_002_frames": [
+        2,
+        0,
+        0
+      ],
+      "final_ball_mm_s": [
+        -0.2903768327087164,
+        2.0728212982851213e-09,
+        2.1084112233893393e-06
+      ],
+      "min_base_height_m": 0.9738911390304565,
+      "hand_table": 0
+    },
+    "palm_delta_at_source_grip_mm": [
+      -3.8551161591215966,
+      0.7752248282988927,
+      -0.4260791505593664
+    ]
+  },
+  "sha256": {
+    "artifacts/table_lift/20261219-012133Z_EXP-20261219-TL13_physx/samples50.npz": "45aaa614d575e192832d7857efd81218825834b8276ab2bf798d052a65b2468c",
+    "artifacts/table_lift/20261219-012133Z_EXP-20261219-TL13_physx/manifest.json": "c7bd643e6fb111caaf84bfcbc7c77cf9c0764601193d9833da52d6489bd65815",
+    "artifacts/table_lift/20261219-012133Z_EXP-20261219-TL13_physx/episodes.json": "0ef4d637374c384798c742f5f0cf4fa7d7871c7a5189227acb04355de20b757f",
+    "artifacts/table_lift/20261219-012133Z_EXP-20261219-TL13_physx/review.json": "73ed15d0d19604e5505e7a50d275970ef8e19c61b5d86a4add49f44f03f4e86c",
+    "artifacts/table_lift/20261219-012133Z_EXP-20261219-TL13_physx/metrics.json": "905c529f3d23c92af155622178db2a4a4492d0fa9ad43c7392a3caa5caff1a13",
+    "scripts/table_lift/screen_export.py": "c0b233d937178ea46fc99512ae7d6581098aa229f15bb3f5b3894cef7e02de8f",
+    "scripts/table_lift/screen_evidence.py": "8e19f8fb50500aa36e6e8923e4ab7d5241796e1f6dfd25ce55eb68500d2bf9c0",
+    "scripts/table_lift/physx_screen.py": "de8967392562f1462c8de5672ad3508769ed02f09fca2b9fa1d800b9165d077a",
+    "scripts/table_lift/sensor_screen.py": "cbeac0e605482e9827e0569d03106fc296e3bd5e7770d9ec080fd9cb2f9eebcc"
+  }
+}

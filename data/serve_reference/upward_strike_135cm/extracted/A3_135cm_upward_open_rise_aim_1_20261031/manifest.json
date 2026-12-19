@@ -1,0 +1,69 @@
+{
+  "source_case": "rise_aim_1",
+  "files": {
+    "a3_arm14_actual_50hz.csv": {
+      "bytes": 83909,
+      "sha256": "d9b0765e1eeb7b5ba56d96937c6c006b984af430b28f6c80b3f6d9ea6c79c87a"
+    },
+    "a3_arm14_reference_50hz.csv": {
+      "bytes": 80496,
+      "sha256": "7c5b291879dbdcc2163473e9a313afd11ad3e6311d21db7cb79bc00bd045343c"
+    },
+    "arm14_control_1khz.csv": {
+      "bytes": 9753593,
+      "sha256": "f4579384b41a4e3b87d387bacdab2d75550db1535a4b6fc1747acf85c6d43f83"
+    },
+    "ball_and_contacts_native.csv": {
+      "bytes": 4478474,
+      "sha256": "a74f331d5bb5cb0ec8057e42da2d20991bc9532b68bd372c63ff110d397aea61"
+    },
+    "capture_validation.json": {
+      "bytes": 722,
+      "sha256": "b5edb82a821d9eec0ed4d1ad332d3bc13e72846970e73dd70a87ba35e94425af"
+    },
+    "events.json": {
+      "bytes": 2565,
+      "sha256": "aabab0f1914dfe9b3d93dd68e144007f8ee16e526959bb634c76f60b802bef70"
+    },
+    "export_a3_trajectory.py": {
+      "bytes": 15643,
+      "sha256": "50077403497a677761bd5d1786be94d3b19681caf0a6d15ce6c917c3429c67cc"
+    },
+    "export_validation.json": {
+      "bytes": 3656,
+      "sha256": "4c524203e6f84c22434653215b5d4f5a522b8173b218dc55d06929c76906e025"
+    },
+    "metadata.json": {
+      "bytes": 2677,
+      "sha256": "8f99a30db8c191f0f8b6b6afa5db5749d411183e9a4a355f00e940b61c779e80"
+    },
+    "omnihand_left_actual_16j_50hz.csv": {
+      "bytes": 92865,
+      "sha256": "8b8eb724331e1a9e106ec29d352c3b0ea8e6793f37fdca84a1e2255ee243f0cf"
+    },
+    "omnihand_left_command_10j_50hz.csv": {
+      "bytes": 59229,
+      "sha256": "2e7b700e63333e9acdf5c1defc46249b8d9081acb531850fc17de19aef13b635"
+    },
+    "raw_simulation_episode.npz": {
+      "bytes": 1434847,
+      "sha256": "d687bd415c2db600093c98ec40964edc682eddbae64a8705bd7aada0bcc12bd9"
+    },
+    "README_中文.md": {
+      "bytes": 3454,
+      "sha256": "4ecb6fa2b2c10844b214bd5da92b0a1be1e8831321622c93f7ff77ed5c58bd4c"
+    },
+    "simulation_metrics.json": {
+      "bytes": 9112,
+      "sha256": "b58d8c63a64d21c29f769255bf19f0c633cfb0ef3b376a3df97903aeeca0201a"
+    },
+    "simulation_validation_report.json": {
+      "bytes": 82604,
+      "sha256": "fc0f4e643a82a94662b8b028f5fbfa73c43994f0cbd9d603d5b7324c83207417"
+    },
+    "trajectory.npz": {
+      "bytes": 3626159,
+      "sha256": "f71491c9b7556140f2bc62971ab4fb868fbadffe70e623c7b536e5059704daf7"
+    }
+  }
+}

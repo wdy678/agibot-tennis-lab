@@ -1,0 +1,65 @@
+# ROS-free 104-D/29-D A3 virtual-strike policy controller.
+aimrt:
+  plugin:
+    plugins:
+      - name: iceoryx_plugin
+        path: ./libaimrt_iceoryx_plugin.so
+        options:
+          shm_init_size: 2048
+
+  log:
+    core_lvl: INFO
+    backends:
+      - type: console
+
+  executor:
+    executors:
+      - name: controller_thread
+        type: asio_thread
+        options:
+          thread_num: 1
+
+  channel:
+    backends:
+      - type: iceoryx
+    pub_topics_options:
+      - topic_name: "/body_drive/(.*)"
+        enable_backends: [iceoryx]
+    sub_topics_options:
+      - topic_name: "/body_drive/(.*)"
+        enable_backends: [iceoryx]
+
+  module:
+    pkgs:
+      - path: ../lib/libvirtual_strike_controller_pkg.so
+        enable_modules: [VirtualStrikeControllerModule]
+    modules:
+      - name: VirtualStrikeControllerModule
+        log_lvl: INFO
+
+VirtualStrikeControllerModule:
+  executor: controller_thread
+  policy_path: ./cfg/policy/policy.onnx
+  deploy_config_path: ./cfg/policy/deploy.yaml
+  # The fixed station follows the single-environment training origin plus
+  # station_offset_xy=(0,0); it is deliberately not captured from initial pose.
+  seed: 20260721
+  alternate_clips: true
+  post_strike_cutoff_time_to_strike_min: -1.4
+  post_strike_cutoff_time_to_strike_max: -0.9
+  target_position_x_min: 0.35
+  target_position_x_max: 0.40
+  forehand_target_position_y_min: -0.60
+  forehand_target_position_y_max: -0.30
+  backhand_target_position_y_min: 0.00
+  backhand_target_position_y_max: 0.40
+  target_position_z_min: 0.90
+  target_position_z_max: 1.20
+  target_velocity_x_min: 0.50
+  target_velocity_x_max: 2.00
+  target_velocity_y_min: -0.50
+  target_velocity_y_max: 0.50
+  target_velocity_z_min: 0.00
+  target_velocity_z_max: 1.00
+  max_state_age_ms: 100
+  max_state_skew_ms: 20

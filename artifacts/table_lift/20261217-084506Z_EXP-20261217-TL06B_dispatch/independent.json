@@ -1,0 +1,116 @@
+{
+  "started": 13,
+  "trajectories": 13,
+  "frames": 462085,
+  "failures": {
+    "E_effort": 1
+  },
+  "contacts_and_transmission_checks": true,
+  "sites": {
+    "C500_smoke_A": {
+      "frames": 38401,
+      "sent": 4801,
+      "body_error_rad": 0.0,
+      "max_foot_mm": 7.844337235561606,
+      "min_clearance_mm": 3.6735476958145754,
+      "max_tx_step_rad": 0.0035633710296402166
+    },
+    "M50_smoke_A": {
+      "frames": 10081,
+      "sent": 127,
+      "body_error_rad": 0.0,
+      "max_foot_mm": 1.6073507177666897,
+      "min_clearance_mm": 58.30938029414233,
+      "max_tx_step_rad": 0.03561348431364175,
+      "failure": "E_effort"
+    },
+    "L50_smoke_A": {
+      "frames": 38401,
+      "sent": 481,
+      "body_error_rad": 2.220446049250313e-16,
+      "max_foot_mm": 7.9945289865020595,
+      "min_clearance_mm": 3.605114920936063,
+      "max_tx_step_rad": 0.0356103596184269
+    },
+    "C500_smoke_B": {
+      "frames": 37513,
+      "sent": 4690,
+      "body_error_rad": 0.0,
+      "max_foot_mm": 7.334546817132303,
+      "min_clearance_mm": 4.011820564692143,
+      "max_tx_step_rad": 0.0035633710296402166
+    },
+    "L50_smoke_B": {
+      "frames": 37505,
+      "sent": 469,
+      "body_error_rad": 2.220446049250313e-16,
+      "max_foot_mm": 7.98266700126197,
+      "min_clearance_mm": 4.236890238682494,
+      "max_tx_step_rad": 0.0356103596184269
+    },
+    "C500_near_left_B": {
+      "frames": 37561,
+      "sent": 4696,
+      "body_error_rad": 0.0,
+      "max_foot_mm": 7.485953327074239,
+      "min_clearance_mm": 4.265052769094817,
+      "max_tx_step_rad": 0.0035633710296402166
+    },
+    "L50_near_left_B": {
+      "frames": 37633,
+      "sent": 471,
+      "body_error_rad": 2.220446049250313e-16,
+      "max_foot_mm": 8.202818701833886,
+      "min_clearance_mm": 3.8650139213394046,
+      "max_tx_step_rad": 0.0356103596184269
+    },
+    "C500_near_right_B": {
+      "frames": 37521,
+      "sent": 4691,
+      "body_error_rad": 0.0,
+      "max_foot_mm": 7.5342271638767,
+      "min_clearance_mm": 4.106031992446819,
+      "max_tx_step_rad": 0.0035633710296402166
+    },
+    "L50_near_right_B": {
+      "frames": 37457,
+      "sent": 469,
+      "body_error_rad": 2.220446049250313e-16,
+      "max_foot_mm": 7.538065845263679,
+      "min_clearance_mm": 3.8698764667379066,
+      "max_tx_step_rad": 0.0356103596184269
+    },
+    "C500_far_left_B": {
+      "frames": 37529,
+      "sent": 4692,
+      "body_error_rad": 0.0,
+      "max_foot_mm": 7.5184941073602305,
+      "min_clearance_mm": 4.180132228556756,
+      "max_tx_step_rad": 0.0035633710296402166
+    },
+    "L50_far_left_B": {
+      "frames": 37497,
+      "sent": 469,
+      "body_error_rad": 2.220446049250313e-16,
+      "max_foot_mm": 7.513898267291813,
+      "min_clearance_mm": 3.784239148136529,
+      "max_tx_step_rad": 0.0356103596184269
+    },
+    "C500_far_right_B": {
+      "frames": 37481,
+      "sent": 4686,
+      "body_error_rad": 0.0,
+      "max_foot_mm": 7.163321211055167,
+      "min_clearance_mm": 4.112148635990034,
+      "max_tx_step_rad": 0.0035633710296402166
+    },
+    "L50_far_right_B": {
+      "frames": 37505,
+      "sent": 469,
+      "body_error_rad": 4.440892098500626e-16,
+      "max_foot_mm": 7.66778108644373,
+      "min_clearance_mm": 4.012227395995501,
+      "max_tx_step_rad": 0.0356103596184269
+    }
+  }
+}

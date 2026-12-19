@@ -1,0 +1,16 @@
+# Keep frozen source snapshots, calibration data and asset hashes byte-identical.
+* -text
+*.sh text eol=lf
+*.py diff=python
+*.md diff=markdown
+*.zip binary
+*.mjb binary
+*.npz binary
+*.npy binary
+*.onnx binary
+*.stl binary
+*.STL binary
+*.png binary
+*.mp4 binary
+*.jpg binary
+*.gz binary

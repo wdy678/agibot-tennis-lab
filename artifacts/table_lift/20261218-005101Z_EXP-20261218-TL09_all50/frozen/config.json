@@ -1,0 +1,143 @@
+{
+  "seed": 1261809,
+  "modes": {
+    "Z": [
+      false,
+      false
+    ],
+    "ZL": [
+      true,
+      false
+    ],
+    "R": [
+      false,
+      true
+    ]
+  },
+  "joints": [
+    "waist_yaw_joint",
+    "waist_roll_joint",
+    "waist_pitch_joint",
+    "head_yaw_joint",
+    "head_pitch_joint",
+    "left_shoulder_pitch_joint",
+    "left_shoulder_roll_joint",
+    "left_shoulder_yaw_joint",
+    "left_elbow_joint",
+    "left_wrist_roll_joint",
+    "left_wrist_pitch_joint",
+    "left_wrist_yaw_joint",
+    "right_shoulder_pitch_joint",
+    "right_shoulder_roll_joint",
+    "right_shoulder_yaw_joint",
+    "right_elbow_joint",
+    "right_wrist_roll_joint",
+    "right_wrist_pitch_joint",
+    "right_wrist_yaw_joint",
+    "left_hip_pitch_joint",
+    "left_hip_roll_joint",
+    "left_hip_yaw_joint",
+    "left_knee_joint",
+    "left_ankle_pitch_joint",
+    "left_ankle_roll_joint",
+    "right_hip_pitch_joint",
+    "right_hip_roll_joint",
+    "right_hip_yaw_joint",
+    "right_knee_joint",
+    "right_ankle_pitch_joint",
+    "right_ankle_roll_joint",
+    "L_thumb_roll_joint",
+    "L_thumb_abad_joint",
+    "L_thumb_mcp_joint",
+    "L_index_abad_joint",
+    "L_index_pip_joint",
+    "L_middle_pip_joint",
+    "L_ring_abad_joint",
+    "L_ring_pip_joint",
+    "L_pinky_abad_joint",
+    "L_pinky_pip_joint"
+  ],
+  "step": 0.00025,
+  "period": 80,
+  "points_mm": {
+    "smoke": [
+      0,
+      0
+    ],
+    "p00": [
+      -40,
+      -70
+    ],
+    "p01": [
+      -40,
+      0
+    ],
+    "p02": [
+      -40,
+      70
+    ],
+    "p03": [
+      0,
+      -70
+    ],
+    "p05": [
+      0,
+      70
+    ],
+    "p06": [
+      40,
+      -70
+    ],
+    "p07": [
+      40,
+      0
+    ],
+    "p08": [
+      40,
+      70
+    ],
+    "p09": [
+      80,
+      -70
+    ],
+    "p10": [
+      80,
+      0
+    ],
+    "p11": [
+      80,
+      70
+    ],
+    "p12": [
+      120,
+      -70
+    ],
+    "p13": [
+      120,
+      0
+    ],
+    "p14": [
+      120,
+      70
+    ],
+    "p15": [
+      25,
+      85
+    ],
+    "p16": [
+      55,
+      -80
+    ],
+    "p17": [
+      73,
+      32
+    ],
+    "p18": [
+      102,
+      -28
+    ]
+  },
+  "advance_mm": 10,
+  "simulated_P1": "initial pelvis",
+  "force": "last single frame"
+}

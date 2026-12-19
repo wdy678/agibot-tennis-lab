@@ -1,0 +1,65 @@
+{
+  "source": "Natural-posture retarget, swing_y=-0.0330 (shifted by dy=-0.0030 from base)",
+  "target_name": "center",
+  "target_xy": [
+    2.47,
+    0.0
+  ],
+  "scene_path": "deploy/src/models/bin/cfg/model_omnihand/a3_omnihand_drop_serve_physical_grasp_scene.xml",
+  "release_trigger": "measured sustained loss of hand-ball contact",
+  "parameters": {
+    "normal_y": 0.06,
+    "normal_z": -0.92,
+    "hit_x": -0.04,
+    "swing_y": -0.033,
+    "t_hit": 0.11,
+    "t_post": 0.17
+  },
+  "posture_constraints": {
+    "right_shoulder_roll_min_rad": -0.9,
+    "objective": "preserve the original racket SE(3) waypoints while avoiding the high-upper-arm IK branch"
+  },
+  "q_pre": [
+    1.0454,
+    -0.56473,
+    -0.60133,
+    -0.69219,
+    -0.00718,
+    -1.08542,
+    0.94364
+  ],
+  "q_hit": [
+    0.99042,
+    -0.57863,
+    -0.96772,
+    -0.8164,
+    0.31421,
+    -0.78067,
+    0.84025
+  ],
+  "q_post": [
+    0.53991,
+    -0.87167,
+    -0.32803,
+    -0.57919,
+    -0.25751,
+    -0.50213,
+    0.52818
+  ],
+  "generator_validation": {
+    "world_y_delta_m": -0.0030000000000000027,
+    "hit_position_error_m": [
+      9.344474297803829e-06,
+      2.0175501524721806e-06,
+      1.5167232988666512e-05
+    ],
+    "post_position_error_m": [
+      -6.842359453196334e-07,
+      4.173666514173391e-06,
+      9.113139050054286e-07
+    ],
+    "hit_normal_error_deg": 0.004269469758776336,
+    "post_normal_error_deg": 0.00123276488835364,
+    "q_pre_unchanged": true
+  }
+}

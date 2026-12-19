@@ -1,0 +1,167 @@
+{
+  "group": "ZL",
+  "bucket": "p00",
+  "arm": "B",
+  "advance_mm": 10,
+  "key": "joint_p00_B",
+  "seed": 1261912,
+  "cdr": [
+    {
+      "topic": "/ball/point",
+      "m": {
+        "cdr_base64": "AAEAAAEAAAAAAAAABgAAAHdvcmxkAGRsX3R5cIAUrkfhepQ/9ihcj8L14r+AFK5H4XqUPw=="
+      }
+    },
+    {
+      "topic": "/P1/pose",
+      "m": {
+        "cdr_base64": "AAEAAAEAAAAAAAAABgAAAHdvcmxkAAAAAAAAAHYQSaFAieK/TxF6ZbFl6L/gehSuR+HSPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/"
+      }
+    }
+  ],
+  "observation": {
+    "xy_m": [
+      0.61,
+      0.16999999999999993
+    ],
+    "world_m": [
+      0.020000000000000018,
+      -0.5925,
+      0.020000000000000018
+    ],
+    "p1_m": [
+      -0.5792544508081068,
+      -0.7624136907548208,
+      0.29499999999999993
+    ],
+    "stamps_ns": [
+      1000000000,
+      1000000000
+    ],
+    "sim_m": [
+      0.62,
+      0.16999999999999993,
+      0.78
+    ]
+  },
+  "localization_mm": 5.551115123125783e-14,
+  "passed": false,
+  "steps": 11268,
+  "frames": 11269,
+  "failures": [
+    "W_rest"
+  ],
+  "last_phase": "settle",
+  "first_tripod_complete": null,
+  "lift_start": null,
+  "off": null,
+  "hold_start": null,
+  "longest_tripod_ms": 0.0,
+  "post_off_loss_frames": null,
+  "hold_s": 0.0,
+  "hand_table_steps": 0,
+  "hand_ball_steps": 0,
+  "min_clearance_mm": 58.38635098647855,
+  "per_part_min_mm": [
+    91.3315768333481,
+    88.40669346855023,
+    96.73462099173773,
+    75.22197229363086,
+    58.38635098647855,
+    85.49145335759725
+  ],
+  "min_step": 1816,
+  "min_geom": 68,
+  "peak_lift_mm": 0.001623881262458049,
+  "final_lift_mm": -0.001431933159046217,
+  "xy_max_mm": 0.0,
+  "max_slip_mm": null,
+  "max_drift_mm": null,
+  "penetration_mm": 0.0,
+  "foot_max_mm": [
+    1.6842537016846462,
+    1.5682906669056154
+  ],
+  "start_xy_mm": [
+    620.0,
+    169.99999999999997
+  ],
+  "fixed_center_error_mm": 80.6225774829855,
+  "reach_clearance_mm": 58.38635098647855,
+  "start_wrist_mm": [
+    168.8876110672973,
+    270.5082983978534,
+    942.1536646431435
+  ],
+  "reach_end_mm": [
+    607.5380366927336,
+    211.64642919615702,
+    1038.658842301436
+  ],
+  "final_force_N": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "path": "joint/ZL_p00_B.npz",
+  "sha256": "0ad64e1385a15cbf263440356990fe11c5a1f6782b4aeb947b3bf7ed59c973c0",
+  "tx_count": 141,
+  "controller_lift": null,
+  "limited_counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    22,
+    19,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    103,
+    0,
+    0,
+    93,
+    0,
+    0,
+    77,
+    0,
+    0
+  ],
+  "peak_ratio": 0.8584060358866056,
+  "peak_step": 5520,
+  "peak_joint": "left_wrist_pitch_joint",
+  "requested": 5.150436215319633,
+  "limit": 6.0,
+  "max_feet_mm": 1.6842537016846462,
+  "min_forecast_mm": 58.3626203508767,
+  "last_speed_mm_s": 5.7334096996435875,
+  "max_body_jump_rad": 0.035610139941526286,
+  "max_hand_jump_rad": 0.006288345525744643,
+  "scenario": "joint",
+  "delay_ms": 0.0,
+  "raw_taxels": "joint/ZL_p00_B_taxels.npy",
+  "taxel_sha": "66992dbbc0a815c1c927891a2c01046e552e448b4cefeb99790f90c88c8d9535"
+}

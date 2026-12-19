@@ -1,0 +1,55 @@
+{
+  "group": "ZL",
+  "bucket": "smoke",
+  "arm": "B",
+  "advance_mm": 10,
+  "key": "far_smoke_B",
+  "seed": 1261912,
+  "cdr": [
+    {
+      "topic": "/ball/point",
+      "m": {
+        "cdr_base64": "AAEAAAEAAAAAAAAABgAAAHdvcmxkAGRsX3R5cBCsHFpkO68/uB6F61G44L+AFK5H4XqUPw=="
+      }
+    },
+    {
+      "topic": "/P1/pose",
+      "m": {
+        "cdr_base64": "AAEAAAEAAAAAAAAABgAAAHdvcmxkAAAAAAAAAHYQSaFAieK/TxF6ZbFl6L/gehSuR+HSPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/"
+      }
+    }
+  ],
+  "observation": {
+    "xy_m": [
+      0.651,
+      0.24
+    ],
+    "world_m": [
+      0.061000000000000054,
+      -0.5225,
+      0.020000000000000018
+    ],
+    "p1_m": [
+      -0.5792544508081068,
+      -0.7624136907548208,
+      0.29499999999999993
+    ],
+    "stamps_ns": [
+      1000000000,
+      1000000000
+    ],
+    "sim_m": [
+      0.661,
+      0.24,
+      0.78
+    ]
+  },
+  "localization_mm": 1.0000000000000009,
+  "passed": false,
+  "steps": 0,
+  "failures": [
+    "V_accuracy"
+  ],
+  "scenario": "far",
+  "delay_ms": 0.0
+}

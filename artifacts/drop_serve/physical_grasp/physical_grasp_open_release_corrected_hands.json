@@ -1,0 +1,27 @@
+{
+  "physical_grasp": true,
+  "grasp_weld_id": -1,
+  "finger_open_start_s": 0.1,
+  "release_time_s": 0.8804999999999308,
+  "release_position_m": [
+    0.14880613419918592,
+    -0.21688853745193787,
+    1.304632726198128
+  ],
+  "release_velocity_m_s": [
+    -0.11823917863042493,
+    -0.11313270794939173,
+    -0.27204396874891307
+  ],
+  "initial_ball_position_m": [
+    0.12474718689918518,
+    -0.19379134476184845,
+    1.3379285335540771
+  ],
+  "initial_contact_components": [
+    "index",
+    "middle",
+    "palm",
+    "ring"
+  ]
+}

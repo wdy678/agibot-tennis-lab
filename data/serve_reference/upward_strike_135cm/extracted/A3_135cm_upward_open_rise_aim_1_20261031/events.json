@@ -1,0 +1,79 @@
+{
+  "time_origin": "original simulation start t=0; not an A3 resumed-core frame",
+  "frame_indexing": "zero-based, full-trajectory 50 Hz samples",
+  "events": {
+    "right_arm_preparation_start": {
+      "time_s": 0.5,
+      "frame_float_50hz": 25.0,
+      "exactly_on_50hz_sample": true,
+      "sample_at_or_before": 25,
+      "sample_at_or_after": 25
+    },
+    "right_arm_preparation_end": {
+      "time_s": 2.1,
+      "frame_float_50hz": 105.0,
+      "exactly_on_50hz_sample": true,
+      "sample_at_or_before": 105,
+      "sample_at_or_after": 105
+    },
+    "left_arm_planned_upward_start": {
+      "time_s": 4.267076923076924,
+      "frame_float_50hz": 213.35384615384618,
+      "exactly_on_50hz_sample": false,
+      "sample_at_or_before": 213,
+      "sample_at_or_after": 214
+    },
+    "palm_upward_confirmed": {
+      "time_s": 4.272125000001381,
+      "frame_float_50hz": 213.60625000006905,
+      "exactly_on_50hz_sample": false,
+      "sample_at_or_before": 213,
+      "sample_at_or_after": 214
+    },
+    "hand_open_command_start": {
+      "time_s": 4.280000000001363,
+      "frame_float_50hz": 214.0,
+      "exactly_on_50hz_sample": true,
+      "sample_at_or_before": 214,
+      "sample_at_or_after": 214
+    },
+    "actual_ball_release": {
+      "time_s": 4.331625000001242,
+      "frame_float_50hz": 216.5812500000621,
+      "exactly_on_50hz_sample": false,
+      "sample_at_or_before": 216,
+      "sample_at_or_after": 217
+    },
+    "ball_apex": {
+      "time_s": 4.574090271033002,
+      "frame_float_50hz": 228.7045135516501,
+      "exactly_on_50hz_sample": false,
+      "sample_at_or_before": 228,
+      "sample_at_or_after": 229
+    },
+    "right_swing_start": {
+      "time_s": 4.460852077602981,
+      "frame_float_50hz": 223.04260388014904,
+      "exactly_on_50hz_sample": false,
+      "sample_at_or_before": 223,
+      "sample_at_or_after": 224
+    },
+    "planned_blade_contact": {
+      "time_s": 4.680852077602981,
+      "frame_float_50hz": 234.04260388014904,
+      "exactly_on_50hz_sample": false,
+      "sample_at_or_before": 234,
+      "sample_at_or_after": 235
+    },
+    "actual_blade_contact": {
+      "time_s": 4.680875000000428,
+      "frame_float_50hz": 234.04375000002142,
+      "exactly_on_50hz_sample": false,
+      "sample_at_or_before": 234,
+      "sample_at_or_after": 235
+    }
+  },
+  "hand_open_command_is_not_actual_ball_release": true,
+  "frame_214_is_first_open_command_not_measured_detachment": true,
+  "hardware_validated": false
+}

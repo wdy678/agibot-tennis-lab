@@ -1,0 +1,280 @@
+{
+  "groups": {
+    "ideal": {
+      "passed": 5,
+      "total": 5,
+      "by_point": {
+        "smoke": [
+          "ok"
+        ],
+        "p00": [
+          "ok"
+        ],
+        "p02": [
+          "ok"
+        ],
+        "p06": [
+          "ok"
+        ],
+        "p08": [
+          "ok"
+        ]
+      },
+      "limit_violations": [],
+      "physical": 5,
+      "foot_mean_max_mm": [
+        7.399719396138174,
+        7.62801507539483
+      ]
+    },
+    "quant": {
+      "passed": 5,
+      "total": 5,
+      "by_point": {
+        "smoke": [
+          "ok"
+        ],
+        "p00": [
+          "ok"
+        ],
+        "p02": [
+          "ok"
+        ],
+        "p06": [
+          "ok"
+        ],
+        "p08": [
+          "ok"
+        ]
+      },
+      "limit_violations": [],
+      "physical": 5,
+      "foot_mean_max_mm": [
+        7.452292379425648,
+        7.85380605331375
+      ]
+    },
+    "footless": {
+      "passed": 5,
+      "total": 5,
+      "by_point": {
+        "smoke": [
+          "ok"
+        ],
+        "p00": [
+          "ok"
+        ],
+        "p02": [
+          "ok"
+        ],
+        "p06": [
+          "ok"
+        ],
+        "p08": [
+          "ok"
+        ]
+      },
+      "limit_violations": [],
+      "physical": 5,
+      "foot_mean_max_mm": [
+        7.468044659271219,
+        7.773118645331746
+      ]
+    },
+    "blind": {
+      "passed": 0,
+      "total": 5,
+      "by_point": {
+        "smoke": [
+          "G_probe"
+        ],
+        "p00": [
+          "G_probe"
+        ],
+        "p02": [
+          "G_probe"
+        ],
+        "p06": [
+          "G_probe"
+        ],
+        "p08": [
+          "G_probe"
+        ]
+      },
+      "limit_violations": [],
+      "physical": 5,
+      "foot_mean_max_mm": [
+        3.958586380756568,
+        4.0790438609405735
+      ]
+    },
+    "pose": {
+      "passed": 5,
+      "total": 5,
+      "by_point": {
+        "smoke": [
+          "ok"
+        ],
+        "p00": [
+          "ok"
+        ],
+        "p02": [
+          "ok"
+        ],
+        "p06": [
+          "ok"
+        ],
+        "p08": [
+          "ok"
+        ]
+      },
+      "limit_violations": [],
+      "physical": 5,
+      "foot_mean_max_mm": [
+        7.432189518929894,
+        7.761719472991699
+      ]
+    },
+    "far": {
+      "passed": 0,
+      "total": 5,
+      "by_point": {
+        "smoke": [
+          "V_accuracy"
+        ],
+        "p00": [
+          "V_accuracy"
+        ],
+        "p02": [
+          "V_accuracy"
+        ],
+        "p06": [
+          "V_accuracy"
+        ],
+        "p08": [
+          "V_accuracy"
+        ]
+      },
+      "limit_violations": [],
+      "physical": 0,
+      "foot_mean_max_mm": null
+    },
+    "joint": {
+      "passed": 1,
+      "total": 5,
+      "by_point": {
+        "smoke": [
+          "W_rest"
+        ],
+        "p00": [
+          "W_rest"
+        ],
+        "p02": [
+          "W_rest"
+        ],
+        "p06": [
+          "W_rest"
+        ],
+        "p08": [
+          "ok"
+        ]
+      },
+      "limit_violations": [],
+      "physical": 5,
+      "foot_mean_max_mm": [
+        2.850026673537932,
+        7.632603602621036
+      ]
+    },
+    "delay": {
+      "passed": 5,
+      "total": 5,
+      "by_point": {
+        "smoke": [
+          "ok"
+        ],
+        "p00": [
+          "ok"
+        ],
+        "p02": [
+          "ok"
+        ],
+        "p06": [
+          "ok"
+        ],
+        "p08": [
+          "ok"
+        ]
+      },
+      "limit_violations": [],
+      "physical": 5,
+      "foot_mean_max_mm": [
+        7.468307289573407,
+        7.982855116757474
+      ]
+    },
+    "mixed": {
+      "passed": 5,
+      "total": 5,
+      "by_point": {
+        "smoke": [
+          "ok"
+        ],
+        "p00": [
+          "ok"
+        ],
+        "p02": [
+          "ok"
+        ],
+        "p06": [
+          "ok"
+        ],
+        "p08": [
+          "ok"
+        ]
+      },
+      "limit_violations": [],
+      "physical": 5,
+      "foot_mean_max_mm": [
+        7.6114264158364335,
+        7.766884803948614
+      ]
+    },
+    "late": {
+      "passed": 0,
+      "total": 5,
+      "by_point": {
+        "smoke": [
+          "E_effort"
+        ],
+        "p00": [
+          "E_effort"
+        ],
+        "p02": [
+          "E_effort"
+        ],
+        "p06": [
+          "E_effort"
+        ],
+        "p08": [
+          "E_effort"
+        ]
+      },
+      "limit_violations": [
+        "smoke",
+        "p00",
+        "p02",
+        "p06",
+        "p08"
+      ],
+      "physical": 5,
+      "foot_mean_max_mm": [
+        1.7656473564416104,
+        1.8375255033103377
+      ]
+    }
+  },
+  "branch": "S",
+  "total": 51,
+  "frames": 1408289
+}

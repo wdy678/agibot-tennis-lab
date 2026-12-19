@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- Drop-serve scene with a genuinely free ball.
+
+     The ball is never welded to the palm.  The left-hand collision geoms are
+     active, so holding and release must come from the OmniHand finger contacts.
+     Keep the old a3_omnihand_drop_serve_scene.xml as the frozen weld baseline.
+-->
+<mujoco model="A3T2.5_omnihand_physical_grasp_drop_serve">
+  <include file="a3_omnihand_body.xml" />
+  <include file="pingpong_ball_toss.xml" />
+  <include file="../model/pingpong_table.xml" />
+
+  <option timestep="0.00025" />
+
+  <visual>
+    <global offwidth="1280" offheight="720" />
+  </visual>
+
+  <keyframe>
+    <key name="stand"
+         qpos="0 0 1.06839 1 0 0 0 0 0 0 0 0 0.235516 -0.044014 0.244366 -0.585528 -1.66477 0.210081 0.355242 -0.45 0.75 -0.35 0 0 0.05 0.25 0 0.25 0 -0.05 0.25 0 -0.05 0.25 0 0.2 -0.15 0 0.3 0 0 0 -0.15 0 0 0.3 -0.15 0 -0.15 0 0 0.3 -0.15 0 0.275242 0.264266 1.20061 0.0142248 -0.706812 -0.01321 -0.707135 2.57 0 0.8 1 0 0 0"
+         qvel="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0" />
+  </keyframe>
+
+  <equality>
+    <weld name="drop_serve_base_weld" body1="world" body2="pelvis_link"
+          relpose="0 0 1.06839 1 0 0 0" active="true"
+          solref="0.002 1" solimp="0.99 0.999 0.001" />
+  </equality>
+
+  <!-- Exclude only duplicate right-hand visual bodies.  The explicit racket
+       collision shapes remain active.  There are deliberately no exclusions
+       between toss_ball and the left palm/fingers. -->
+  <contact>
+    <exclude body1="toss_ball" body2="right_hand_pingpong_Link" />
+    <exclude body1="toss_ball" body2="pingpong_red_Link" />
+    <exclude body1="toss_ball" body2="pingpong_black_Link" />
+  </contact>
+</mujoco>

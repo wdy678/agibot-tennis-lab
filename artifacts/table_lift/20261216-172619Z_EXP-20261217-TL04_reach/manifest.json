@@ -1,0 +1,281 @@
+{
+  "run_id": "20261216-172619Z_EXP-20261217-TL04_reach",
+  "contract": "EXP-20261217-TL04-reach",
+  "command": [
+    "/home/wdy/miniconda3/envs/env_isaaclab/bin/python",
+    "scripts/table_lift/reach_run.py",
+    "execute",
+    "artifacts/table_lift/20261216-172619Z_EXP-20261217-TL04_reach"
+  ],
+  "cwd": "/data/wdy/Projects/agibot_tennis_lab",
+  "git_available": false,
+  "started_utc": "2026-12-16T17:26:20.785138+00:00",
+  "seed": 1261704,
+  "planned": [
+    [
+      "smoke",
+      "A"
+    ],
+    [
+      "smoke",
+      "B"
+    ],
+    [
+      "left",
+      "B"
+    ],
+    [
+      "right",
+      "B"
+    ],
+    [
+      "near",
+      "B"
+    ],
+    [
+      "far",
+      "B"
+    ],
+    [
+      "near_left",
+      "B"
+    ],
+    [
+      "near_right",
+      "B"
+    ],
+    [
+      "far_left",
+      "B"
+    ],
+    [
+      "far_right",
+      "B"
+    ],
+    [
+      "draw1",
+      "B"
+    ],
+    [
+      "draw2",
+      "B"
+    ],
+    [
+      "draw3",
+      "B"
+    ],
+    [
+      "draw4",
+      "B"
+    ]
+  ],
+  "preflight": {
+    "initial": [
+      0.010745549191893192,
+      8.630924517917219e-05,
+      1.055,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.22,
+      0.135,
+      0.0,
+      0.42,
+      0.0,
+      -0.3,
+      0.0,
+      -0.34,
+      0.62,
+      -0.24,
+      -0.3192,
+      -0.312,
+      0.06,
+      0.25,
+      0.27425,
+      0.25,
+      0.27425,
+      -0.06,
+      0.3,
+      0.3291,
+      -0.07,
+      0.32,
+      0.35104,
+      0.18,
+      -0.14,
+      0.0,
+      0.55,
+      0.0,
+      0.0,
+      0.0,
+      -0.2128049594023812,
+      -0.009253162264722451,
+      -0.05393865516245791,
+      0.4501375138129808,
+      -0.24418160677555403,
+      0.0036776137733347783,
+      -0.2155837260027518,
+      0.009113247520804856,
+      0.05469327244131907,
+      0.45284175165336743,
+      -0.2442068289803558,
+      -0.003385586649908797
+    ],
+    "wrist": [
+      0.15888761106729732,
+      0.2705082983978534,
+      0.9421536646431435
+    ],
+    "errors_mm": {
+      "smoke": 0.1477851355918508,
+      "left": 0.2052530534771195,
+      "right": 0.07123999208458108,
+      "near": 0.1115303982241468,
+      "far": 0.10820331515700385,
+      "near_left": 0.21869490226431662,
+      "near_right": 0.06697431250727406,
+      "far_left": 0.1390724989293949,
+      "far_right": 0.05086493020597201,
+      "draw1": 0.07897966326835312,
+      "draw2": 0.1259567108925945,
+      "draw3": 0.09734098352049322,
+      "draw4": 0.1162863863182924
+    },
+    "path_min_mm": 65.69451487462082
+  },
+  "max_wall_s": 1800,
+  "python": "3.11.16 (main, Aug 27 2026, 14:44:21) [GCC 14.3.0]",
+  "mujoco": "3.1.6",
+  "numpy": "1.26.0",
+  "parts": [
+    "thumb",
+    "index",
+    "middle",
+    "ring",
+    "pinky",
+    "palm"
+  ],
+  "flags": [
+    "table",
+    "hand",
+    "touch",
+    "invalid_body"
+  ],
+  "phases": [
+    "settle",
+    "approach",
+    "close",
+    "probe",
+    "pause",
+    "raise",
+    "enter",
+    "hold",
+    "stand",
+    "reach"
+  ],
+  "inputs": {
+    "deploy/src/models/bin/cfg/model_omnihand/a3_omnihand_body.xml": "4bedbedaed21d5528b05d3672e360862acd4aedeb641160500e60a4ac5340282",
+    "deploy/src/models/bin/cfg/model/pingpong_table.xml": "7f32c4390802cc204cfb1fcf69c3d9e39c15d7b52ac1f4496a24cfb457474d33",
+    "a3_31dof_omnihand_left_bundle.zip": "95cfe4668c9e0149a74dd6b8dbb48807749be7076334cf6cd780de19e4fafd9f",
+    "artifacts/table_lift/20261216-0132Z_TL00_geometry/postures.json": "be3d9b0f25ab4691ef56935aab71bc1ba04b94584e836854d21967808a9b5f12",
+    "artifacts/table_lift/20261216-0132Z_TL00_geometry/audit.py": "9dfa5b781cf6fba8325cc3454abd623a863e1362664b980b82c127ac3ff33b2a",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/pelvis_link.STL": "162899b2ba775cbdff24a7ded7908b057aae559326715eae7d6aee220578907f",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/waist_yaw_Link.STL": "b302eca1d9426b8de8ce2e9404389b846183a8c8197da717a6922cb5d86dda94",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/waist_roll_Link.STL": "447bc2d680ce58b7d5f8ac4cfedaf22538217ffaed3ce28a1a56eb5667225e0e",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/torso_Link.STL": "aac4aec2ae0db71731d8570c4a62ef1beb3217096533fc5d4caa976617266290",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/torso_shell_Link.STL": "71088af2d9f92a02165512d7949652c7fc35155d2625ac2fa82d0d5b389535e1",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/imu_in_torso_Link.STL": "f895a472b6a33e0742d66c585ab6360baef96504b2522ce4b9598fbf4b8f2a02",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/head_yaw_Link.STL": "f0a3259568522b89f7e7145a9d8a566c958c69a07023e0d10845a0118c450385",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/head_pitch_Link.STL": "5f23bb1a26e7436753dd5cf8b410efb67443d9e68998b6f124d06404eb20d0f8",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/std_head_stereo_camera_Link.STL": "f2fa1cd39eb29c7d385890bd1111b53cb26257eb6804bc2141fb180f44a739f4",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/left_shoulder_pitch_Link.STL": "cfbd0aff0a2a2606ff5d76f295d21deb4c59ed2bb7773c2a20c73cd50382e7a5",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/left_shoulder_roll_Link.STL": "8f4d5afb87e7e99bf514e2f29e9b5505361d2d1796eccad85fd4b03f642c18d4",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/left_shoulder_yaw_Link.STL": "d3747ec7eb12b516cc32253e1a464546eabf6907aefa701375c86ad1e3baedb8",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/left_elbow_Link.STL": "61b9ca8581fbbc97d4f654c4d09548be92c46022d72fdfb2075b83619845a012",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/left_wrist_roll_Link.STL": "408a268c8db30154f4ccbe739cc8e1baba1cf1f2d1cfae2d22d4a9e25e193ecb",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/left_wrist_pitch_Link.STL": "eb0ecf59d6636f29245df24c561c16c4226712b05538adbab7b247186a07c594",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/left_wrist_yaw_Link.STL": "e6b69e3eb9bb7f14c55568cabf6be8d4ca883afed143774aed626089b8e6919d",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/omnihand/l_palm.STL": "1ed7474b0c6b5e568294fae8c63d26a4b8d1605f70f986502600963c2ceb3984",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/omnihand/l_thumb_roll.STL": "2d3e0a37ae75776d29f443bbdecb7ec005b813859374952fbb66917a2eecbeb3",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/omnihand/thumb_abad.STL": "fa33570023311e0944753be441e5b50af7914f7fe738dc00f2d58f2707539285",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/omnihand/thumb_mcp.STL": "641e576547829f68aff373874fa7b1de9aae26a5e37fd8cf12324acf9b4d1d39",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/omnihand/thumb_pip.STL": "d353c076debc891d3d404fc15f64403f9fc0bab5b941235a8b30274fd8b54291",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/omnihand/thumb_dip.STL": "d95c5d23d5969876f575f45cee6113907833ba98478962b2949c7345a14d7690",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/omnihand/finger_abad.STL": "9d1a2d92825713ed1501273ca39bcdf3cbfc4657ca9c2ce7db72cd2929d831ec",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/omnihand/finger_pip.STL": "ec2162a525fd0432c46cadb34bab3fba5bec75f75ec09e10796f67a332f4de6e",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/omnihand/finger_dip.STL": "595bb13585ef4704336c90b7ddd0ac7910a47d48fecfde2d27484c4847a0426f",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/right_shoulder_pitch_Link.STL": "00d0d7e5875f4bb95a4f8898aa7bbbd9fa5efe72f3024bf1ccf363363486937b",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/right_shoulder_roll_Link.STL": "e6942f99c627322b791f5f718c9be90e28d1f7892585cab69f71e856fa1cbec2",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/right_shoulder_yaw_Link.STL": "f3d0de35358f1d12220e34796688a4b3298b78100214036928f04aa0ccfa3d34",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/right_elbow_Link.STL": "9f93d63f2e52338a130394d10a4283eaf05b9ba887a7e016499432fff05e1b51",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/right_wrist_roll_Link.STL": "5a510f657a264c7f3a876ba84a9f4e3b65e7fc4a1feec2bee5fab299232e1ed3",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/right_wrist_pitch_Link.STL": "fef914302ca535f9ec32e45089111b55b8cacdc50ffd3d12cbd54d501c234037",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/right_wrist_yaw_Link.STL": "1b96ef7f1618fd7565c7e0f9beeef2e56efe30d078837f89aae68dbb94c24bf6",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/right_hand_pingpong_Link.STL": "442ff2ecb82d3da481f1500d8a788192ba7d8bc2969f4d8c9d98266ea116b4dd",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/pingpong_red_Link.STL": "94182ec1c7c64db8c5ec7ce5f9aad44d427f433a6aae5cf23aa655e077633842",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/pingpong_black_Link.STL": "5f0e772ea9ed81e5b70f5dfb4ded49f9d269c54c893249857209f85168361b1b",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/imu_in_pelvis_Link.STL": "abc3fda9643325e551b85007d0f3072c4299b2d3874504b6594ae601ad52ff80",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/left_hip_pitch_Link.STL": "fd4118aadb5349e673158bb567411623594a4a0aad5e45f6fe7a282ad84657f3",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/left_hip_roll_Link.STL": "a1fb76dae3648f88f9faccc481ca9fafbee92fef68ca1afae0863c93fdad5711",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/left_hip_yaw_Link.STL": "614fce16f3b1b4cb6937d0dc3370cbe08aa9427b1fef81fcca3a0305236b3e79",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/left_knee_Link.STL": "5a44c5cff46a8eee52b67eccbe50fdfdb153d5fdcb753b20f29ec80b70f52702",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/left_knee_shell_Link.STL": "63f10d761fa8752bcf4054afd7f250b05b6345d4d2030570fcb8cff6750566a3",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/left_ankle_pitch_Link.STL": "c9050125b942b942448e085126bae2c55ff0ae7bf45b40a9b5156c6f876f4c67",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/left_ankle_roll_Link.STL": "80e37cb823d703e36b584325e842e501110aa2c6b2d83eaad865d6a0b6a95770",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/right_hip_pitch_Link.STL": "47dfd37c80c8a898989f3ed699198518c9969b898d6344b59e34909e40676b78",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/right_hip_roll_Link.STL": "5b97fae6df26f0312cf004693447ec59e3a2adbd64729dc5d776fd11b28d8d9b",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/right_hip_yaw_Link.STL": "95c79979b7a59ae28c202595e78c54fd2dddf4ae4bd4e2b1a4698edeb31505ae",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/right_knee_Link.STL": "a38730630346bd7824f601eebb786040662d4d7e56dbb2276c97b3c8a12ee8d3",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/right_knee_shell_Link.STL": "6e50c44846fa9a5d3f4a5ca97d7f209e2fea3e852fcc33685ff4653d3d865444",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/right_ankle_pitch_Link.STL": "52b5a191e5d753687dc1b4f455d5b8ab89d10a36a4d03a5dfc14f17af5060421",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/right_ankle_roll_Link.STL": "e89922f499d521eb761437c794f69fbe288b7cdc81bbad25456b26d178f23138",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/omnihand/collision/l_palm_col.STL": "ada62d8df29ea31d726e3d3046b5ed52b1b00a608e1b00fb8932f10485e5a1b2",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/omnihand/collision/l_thumb_roll_col.STL": "9b5393e1149cef4a55aebe5ae09841d3593ed042ba30004ac9ebd48cf8173341",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/omnihand/collision/thumb_abad_col.STL": "b1a069f2181c4ccb03c36470fe939efe4ef6d8420cd0ae9d42bdb27cce4724b9",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/omnihand/collision/thumb_mcp_col.STL": "30505261da47b29b556e56bf1030f6a1c7ad691f9ce28d9d0513bfba6eecb3f8",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/omnihand/collision/thumb_pip_col.STL": "2b380821a43bb0e88a0eba747d0e5148c8fd649eab471a476cccbbbd8fb4e368",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/omnihand/collision/thumb_dip_col.STL": "f6c5965b8a4fe3e7a7f99aa14570a8e4d63f610f86533b46d770017c1212cc0c",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/omnihand/collision/finger_pip_col.STL": "f21addfacca63335a70029e8ad90e49d07e77bd973a23c0b17aef5d706704479",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/omnihand/collision/finger_dip_col.STL": "8571ee5995ef65fce7c6260d70325b5a13fc973a907d4dd71bde12d8197c1369",
+    "deploy/src/models/bin/cfg/model_omnihand/meshes/collision_optimized/right_racket_face_collision.STL": "9ebc69d1ff1cf1bfb8c175c1e34daa9971724d85081ce74962d3b5de7649ea23",
+    "artifacts/table_lift/20261216-024037Z_EXP-20261216-TL02_visual/manifest.json": "62fc229ef520ebc405d01ffc7a1de47e0aa2b66ea3ab985be4a214aa4c7ac3fe"
+  },
+  "contacts": "step geom1 geom2 distance_m point_xyz normal_xyz normal_force_N friction_1_N friction_2_N",
+  "snapshot": {
+    "frozen/EXP-20261217-TL04-reach.md": "8d72523343b6ef750b4af46f2c6292e047712ae389699f0751570dd419ffc491",
+    "frozen/criteria.py": "8ce2d906440303b8041696221ec1b26c5acb3fbe1d146eca051c0549923df839",
+    "frozen/model.mjb": "57a57f436a15ee3a0ea30bcf0526d6b3ca011797ff215225dc195a063375aaa0",
+    "frozen/reach.py": "48a81d663e57857b4b5139445ff94288656298ab0d336a5db9e0b5bfc4ed2782",
+    "frozen/run.py": "5b312232bb9f8227ef01236c3d8bc3d3d5f2173cead81c8a9ada5ed3f4a87cc4",
+    "frozen/test_reach.py": "cade32dbfbb6dc364c85da67176df1a0ea272f51210d0dd4105d5cef67a9fdf5",
+    "frozen/visual_run.py": "f30ec60faf0230f4c363d35bf6604168d6d9b94805508933c3e7ca085af4d467",
+    "frozen/servo.py": "417357baac27f115ab0a63155b21b3f2a813eb3c59f08a20cb23f5273af94f58",
+    "frozen/locate.py": "3f2d4f7a3991700d78cb1876e0c49cb8b85010d16a7b3ead16afc6eaba4db5fa",
+    "frozen/config.json": "b720f8c4b71e81bd0732e2b01148926b4c7a30d7c19a2bd18af6b56e054780ad",
+    "frozen/retarget.py": "815f0e5570f17320f0966627cf044f8bd7c87924f081e9b572f7b92cd3b6bb36",
+    "frozen/EXP-20261216-TL02-visual-pick.md": "67ed03a6d3d95cc18539b78642046dc6f1e7b70ec31f288fea675fe082cc0ce6",
+    "frozen/reach_run.py": "38180cccda64e5433867a0ce8c8ca61b22edde1678fe0d9dc173665b8d52343b",
+    "frozen/test_tl02.py": "cbf2a58b998d27d08515a3fcc4350d25dd90e997e11fb1624a13b7ae8ba4d2db",
+    "frozen/wide.py": "08485bc84f1b41d6dc906bd075314ac9b75f276547dcddf839d48434fc329f1a"
+  },
+  "implementation": {
+    "scripts/table_lift/servo.py": "417357baac27f115ab0a63155b21b3f2a813eb3c59f08a20cb23f5273af94f58",
+    "scripts/table_lift/criteria.py": "8ce2d906440303b8041696221ec1b26c5acb3fbe1d146eca051c0549923df839",
+    "scripts/table_lift/run.py": "5b312232bb9f8227ef01236c3d8bc3d3d5f2173cead81c8a9ada5ed3f4a87cc4",
+    "scripts/table_lift/locate.py": "3f2d4f7a3991700d78cb1876e0c49cb8b85010d16a7b3ead16afc6eaba4db5fa",
+    "scripts/table_lift/retarget.py": "815f0e5570f17320f0966627cf044f8bd7c87924f081e9b572f7b92cd3b6bb36",
+    "scripts/table_lift/visual_run.py": "f30ec60faf0230f4c363d35bf6604168d6d9b94805508933c3e7ca085af4d467",
+    "tests/table_lift/test_tl02.py": "cbf2a58b998d27d08515a3fcc4350d25dd90e997e11fb1624a13b7ae8ba4d2db",
+    "docs/research_agent/contracts/EXP-20261216-TL02-visual-pick.md": "67ed03a6d3d95cc18539b78642046dc6f1e7b70ec31f288fea675fe082cc0ce6",
+    "scripts/table_lift/wide.py": "08485bc84f1b41d6dc906bd075314ac9b75f276547dcddf839d48434fc329f1a",
+    "docs/research_agent/contracts/EXP-20261217-TL04-reach.md": "8d72523343b6ef750b4af46f2c6292e047712ae389699f0751570dd419ffc491",
+    "scripts/table_lift/reach.py": "48a81d663e57857b4b5139445ff94288656298ab0d336a5db9e0b5bfc4ed2782",
+    "scripts/table_lift/reach_run.py": "38180cccda64e5433867a0ce8c8ca61b22edde1678fe0d9dc173665b8d52343b",
+    "tests/table_lift/test_reach.py": "cade32dbfbb6dc364c85da67176df1a0ea272f51210d0dd4105d5cef67a9fdf5"
+  }
+}

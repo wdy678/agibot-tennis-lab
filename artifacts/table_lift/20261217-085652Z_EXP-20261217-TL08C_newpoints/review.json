@@ -1,0 +1,296 @@
+{
+  "G0_smoke_A": {
+    "ticks": 4801,
+    "frames": 38401,
+    "max_candidate_error_rad": 0.0,
+    "max_target_error_rad": 2.220446049250313e-16,
+    "mask_ok": true,
+    "trigger_ok": true,
+    "gate_ok": true,
+    "tx_hash": "e14f4fe65bf81b07c69b7970201cee97f95728919a9acd81db33edb2d47151fa",
+    "tx_count": 481,
+    "first_tx_after_trigger": 21680
+  },
+  "G10_smoke_A": {
+    "ticks": 4801,
+    "frames": 38401,
+    "max_candidate_error_rad": 0.0,
+    "max_target_error_rad": 4.440892098500626e-16,
+    "mask_ok": true,
+    "trigger_ok": true,
+    "gate_ok": true,
+    "tx_hash": "404b293343d2b37d6b493036ed236665c243aa3f9769888abde2f251e57c695e",
+    "tx_count": 481,
+    "first_tx_after_trigger": 21680
+  },
+  "G0_smoke_B": {
+    "ticks": 4689,
+    "frames": 37505,
+    "max_candidate_error_rad": 0.0,
+    "max_target_error_rad": 2.220446049250313e-16,
+    "mask_ok": true,
+    "trigger_ok": true,
+    "gate_ok": true,
+    "tx_hash": "99d3b0a6a9bb707ce057e0d935c7c168df4daf9d5cf928d69867f49d9f7a0e8a",
+    "tx_count": 469,
+    "first_tx_after_trigger": 20720
+  },
+  "G10_smoke_B": {
+    "ticks": 4702,
+    "frames": 37609,
+    "max_candidate_error_rad": 0.0,
+    "max_target_error_rad": 4.440892098500626e-16,
+    "mask_ok": true,
+    "trigger_ok": true,
+    "gate_ok": true,
+    "tx_hash": "1ddce79d113c4dbef48883bf087c12941093bcff80c90f58f3d731a6f4c1e55c",
+    "tx_count": 471,
+    "first_tx_after_trigger": 20880
+  },
+  "G0_near1_B": {
+    "ticks": 4685,
+    "frames": 37473,
+    "max_candidate_error_rad": 0.0,
+    "max_target_error_rad": 2.220446049250313e-16,
+    "mask_ok": true,
+    "trigger_ok": true,
+    "gate_ok": true,
+    "tx_hash": "7e3a7664ea46018d414fb4b1e79203c279e8366948e7d7805781f98c7ccbfd39",
+    "tx_count": 469,
+    "first_tx_after_trigger": 20720
+  },
+  "G10_near1_B": {
+    "ticks": 4695,
+    "frames": 37553,
+    "max_candidate_error_rad": 0.0,
+    "max_target_error_rad": 2.220446049250313e-16,
+    "mask_ok": true,
+    "trigger_ok": true,
+    "gate_ok": true,
+    "tx_hash": "1029cb624157bed28ada318f2c4936d3c64015676ca04149791268df0c54c5c3",
+    "tx_count": 470,
+    "first_tx_after_trigger": 20800
+  },
+  "G0_near2_B": {
+    "ticks": 4688,
+    "frames": 37497,
+    "max_candidate_error_rad": 0.0,
+    "max_target_error_rad": 2.220446049250313e-16,
+    "mask_ok": true,
+    "trigger_ok": true,
+    "gate_ok": true,
+    "tx_hash": "bcdf264cce8855ac1116c037e0979d3e4c6fd32a1b597d1ecc3e41278c3368e0",
+    "tx_count": 469,
+    "first_tx_after_trigger": 20720
+  },
+  "G10_near2_B": {
+    "ticks": 4692,
+    "frames": 37529,
+    "max_candidate_error_rad": 0.0,
+    "max_target_error_rad": 2.220446049250313e-16,
+    "mask_ok": true,
+    "trigger_ok": true,
+    "gate_ok": true,
+    "tx_hash": "3253ebece00b7182cbaa30beb16c86b706938b4ba8959a2c161f13c626297049",
+    "tx_count": 470,
+    "first_tx_after_trigger": 20800
+  },
+  "G0_near3_B": {
+    "ticks": 4692,
+    "frames": 37529,
+    "max_candidate_error_rad": 0.0,
+    "max_target_error_rad": 2.220446049250313e-16,
+    "mask_ok": true,
+    "trigger_ok": true,
+    "gate_ok": true,
+    "tx_hash": "c9d731ec21e690407c68e53ce31efc330fd9712616c12ec787c1e375a4e3bc81",
+    "tx_count": 470,
+    "first_tx_after_trigger": 20800
+  },
+  "G10_near3_B": {
+    "ticks": 4690,
+    "frames": 37513,
+    "max_candidate_error_rad": 0.0,
+    "max_target_error_rad": 2.220446049250313e-16,
+    "mask_ok": true,
+    "trigger_ok": true,
+    "gate_ok": true,
+    "tx_hash": "d1653e51e9dfe8bec4781b0f94ca2caab821bd19550eb99ed722ad46d9bf1f54",
+    "tx_count": 469,
+    "first_tx_after_trigger": 20720
+  },
+  "G0_near4_B": {
+    "ticks": 4693,
+    "frames": 37537,
+    "max_candidate_error_rad": 0.0,
+    "max_target_error_rad": 4.440892098500626e-16,
+    "mask_ok": true,
+    "trigger_ok": true,
+    "gate_ok": true,
+    "tx_hash": "3cac6748a4d3ea1348b9008573c02e53770f3c8607fce233ab5fb8cd5b7bb8ea",
+    "tx_count": 470,
+    "first_tx_after_trigger": 20800
+  },
+  "G10_near4_B": {
+    "ticks": 4688,
+    "frames": 37497,
+    "max_candidate_error_rad": 0.0,
+    "max_target_error_rad": 4.440892098500626e-16,
+    "mask_ok": true,
+    "trigger_ok": true,
+    "gate_ok": true,
+    "tx_hash": "ed8a62c3deaa11c3ae627c5cf0c8301605978edd7ff68e1c7f4fa94019ce8e3b",
+    "tx_count": 469,
+    "first_tx_after_trigger": 20720
+  },
+  "G0_near5_B": {
+    "ticks": 4685,
+    "frames": 37473,
+    "max_candidate_error_rad": 0.0,
+    "max_target_error_rad": 4.440892098500626e-16,
+    "mask_ok": true,
+    "trigger_ok": true,
+    "gate_ok": true,
+    "tx_hash": "a4084117e252244b14cbc9858440aef7750e821f062d224b3b033f351871a687",
+    "tx_count": 469,
+    "first_tx_after_trigger": 20720
+  },
+  "G10_near5_B": {
+    "ticks": 4695,
+    "frames": 37553,
+    "max_candidate_error_rad": 0.0,
+    "max_target_error_rad": 4.440892098500626e-16,
+    "mask_ok": true,
+    "trigger_ok": true,
+    "gate_ok": true,
+    "tx_hash": "9367ff6dd8378ebcc4dd7b2c3aeb32e4eec9f7d4b05c37bac2b82b725657fbf4",
+    "tx_count": 470,
+    "first_tx_after_trigger": 20800
+  },
+  "G0_near6_B": {
+    "ticks": 4682,
+    "frames": 37449,
+    "max_candidate_error_rad": 0.0,
+    "max_target_error_rad": 2.220446049250313e-16,
+    "mask_ok": true,
+    "trigger_ok": true,
+    "gate_ok": true,
+    "tx_hash": "76d39791b48b81aebf38dc9c9dbf40c050e46c7b55a7f1f8b3e097bba0b87b98",
+    "tx_count": 469,
+    "first_tx_after_trigger": 20720
+  },
+  "G10_near6_B": {
+    "ticks": 4697,
+    "frames": 37569,
+    "max_candidate_error_rad": 0.0,
+    "max_target_error_rad": 2.220446049250313e-16,
+    "mask_ok": true,
+    "trigger_ok": true,
+    "gate_ok": true,
+    "tx_hash": "a0d006ad8fe8e0b664c80735225b0f598864cb7d0b40736f5d5b72e1f0ebc762",
+    "tx_count": 470,
+    "first_tx_after_trigger": 20800
+  },
+  "G0_far1_B": {
+    "ticks": 4693,
+    "frames": 37537,
+    "max_candidate_error_rad": 0.0,
+    "max_target_error_rad": 4.440892098500626e-16,
+    "mask_ok": true,
+    "trigger_ok": true,
+    "gate_ok": true,
+    "tx_hash": "26a0823721ab730db3a8c685d6d4275e1a118ece9bfb7b9ebe006d62e6e21d00",
+    "tx_count": 470,
+    "first_tx_after_trigger": 20800
+  },
+  "G10_far1_B": {
+    "ticks": 4682,
+    "frames": 37449,
+    "max_candidate_error_rad": 0.0,
+    "max_target_error_rad": 2.220446049250313e-16,
+    "mask_ok": true,
+    "trigger_ok": true,
+    "gate_ok": true,
+    "tx_hash": "7c59aa48e917d03ef0bb45d7c83cb377c5f366ddfbf403104e70e65c629e7748",
+    "tx_count": 469,
+    "first_tx_after_trigger": 20720
+  },
+  "G0_far2_B": {
+    "ticks": 4690,
+    "frames": 37513,
+    "max_candidate_error_rad": 0.0,
+    "max_target_error_rad": 4.440892098500626e-16,
+    "mask_ok": true,
+    "trigger_ok": true,
+    "gate_ok": true,
+    "tx_hash": "af12baa8073c27e93dc8b711d46bf836d224367443d00c92554ac06c83e9345c",
+    "tx_count": 469,
+    "first_tx_after_trigger": 20720
+  },
+  "G10_far2_B": {
+    "ticks": 4696,
+    "frames": 37561,
+    "max_candidate_error_rad": 0.0,
+    "max_target_error_rad": 4.440892098500626e-16,
+    "mask_ok": true,
+    "trigger_ok": true,
+    "gate_ok": true,
+    "tx_hash": "7d14a752c0943f05d97f06c5b3b8f0556745654094e73aa892b3a6bfe2c63a64",
+    "tx_count": 470,
+    "first_tx_after_trigger": 20800
+  },
+  "G0_far3_B": {
+    "ticks": 4688,
+    "frames": 37497,
+    "max_candidate_error_rad": 0.0,
+    "max_target_error_rad": 4.440892098500626e-16,
+    "mask_ok": true,
+    "trigger_ok": true,
+    "gate_ok": true,
+    "tx_hash": "da5b6fd8d6f8875084658086258b25e8c55cf16507c455be5cf1b05d42eeafc9",
+    "tx_count": 469,
+    "first_tx_after_trigger": 20720
+  },
+  "G10_far3_B": {
+    "ticks": 4690,
+    "frames": 37513,
+    "max_candidate_error_rad": 0.0,
+    "max_target_error_rad": 4.440892098500626e-16,
+    "mask_ok": true,
+    "trigger_ok": true,
+    "gate_ok": true,
+    "tx_hash": "7f8fe8e9362df7999b5c5281cc7a966c0567aca0e9128cb1a9c80a233160f3c7",
+    "tx_count": 469,
+    "first_tx_after_trigger": 20720
+  },
+  "G0_far4_B": {
+    "precheck": [
+      "V_detection"
+    ]
+  },
+  "G10_far4_B": {
+    "precheck": [
+      "V_detection"
+    ]
+  },
+  "G0_far5_B": {
+    "precheck": [
+      "K_ik"
+    ]
+  },
+  "G10_far5_B": {
+    "precheck": [
+      "K_ik"
+    ]
+  },
+  "G0_far6_B": {
+    "precheck": [
+      "K_ik"
+    ]
+  },
+  "G10_far6_B": {
+    "precheck": [
+      "K_ik"
+    ]
+  }
+}

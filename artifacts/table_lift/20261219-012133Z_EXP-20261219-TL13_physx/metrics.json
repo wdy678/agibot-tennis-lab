@@ -1,0 +1,35 @@
+{
+  "scores": {
+    "A": {
+      "source_passed": 1,
+      "target_passed": 1,
+      "started": 1,
+      "planned": 1
+    },
+    "B": {
+      "source_passed": 1,
+      "target_passed": 0,
+      "started": 1,
+      "planned": 5
+    }
+  },
+  "branch": "F",
+  "not_started": [
+    [
+      "p00",
+      "B"
+    ],
+    [
+      "p02",
+      "B"
+    ],
+    [
+      "p06",
+      "B"
+    ],
+    [
+      "p08",
+      "B"
+    ]
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "scene": "/data/wdy/Projects/agibot_tennis_lab/deploy/src/models/bin/cfg/model_omnihand/a3_omnihand_drop_serve_scene.xml",
+  "all_robot_joints_except_striking_arm_frozen_for_contact_diagnostic": true,
+  "controller_mode": "mujoco_position_actuators_prescribed_trajectory",
+  "mode": "actuated",
+  "swing_y_offset_m": -0.06,
+  "initial_ball_racket_site_gap_m": 0.23321899662160395,
+  "pre_release_face_contact": false,
+  "release_time_s": 0.65,
+  "contact_detected": true,
+  "contact_time_s": 0.8217499999999373,
+  "contact_dist_m": -0.00018806366210970236,
+  "ball_pos_at_contact": [
+    0.16412079362809498,
+    -0.16171732943747244,
+    1.211163788151826
+  ],
+  "ball_vel_at_contact": [
+    1.054730834793665e-10,
+    -1.0466774039136294e-09,
+    -1.6824150000104934
+  ],
+  "racket_vel_at_contact": [
+    2.7642925759824273,
+    1.6507023717526563,
+    1.3713659200157642
+  ],
+  "crossed_net": true,
+  "net_clearance_m": 0.08507467071122321,
+  "net_plane_crossing_pos_m": [
+    1.97,
+    0.6917244103730862,
+    1.0175746707112232
+  ],
+  "cleared_net_top": true,
+  "passed_between_net_posts": true,
+  "ball_contact_pairs_seen": [
+    "geom='floor', body='world'",
+    "geom='pp_top', body='pingpong_table'",
+    "geom='right_racket_collision', body='right_wrist_yaw_Link'"
+  ],
+  "q_pre": [
+    -1.3122973221254963,
+    -1.6468886461922734,
+    1.773552086735765,
+    -0.944931,
+    -0.360183384966442,
+    -0.6569324389376328,
+    0.41035607807189417
+  ],
+  "q_hit": [
+    -1.4186739726907027,
+    -2.231525978401204,
+    1.6960250623318356,
+    -0.7118939068963894,
+    0.1178038047725308,
+    -0.6929088652775603,
+    0.23938617516999797
+  ],
+  "q_post": [
+    -1.1283274933843697,
+    -1.4568827870024512,
+    1.9886893014518647,
+    -0.4827825212239365,
+    -0.08915659065261211,
+    0.05480946002869041,
+    -0.2572414598452637
+  ]
+}

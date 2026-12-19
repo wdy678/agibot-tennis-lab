@@ -1,0 +1,2736 @@
+{
+  "selected": {
+    "id": "rise_aim_1",
+    "physics_dt_s": 0.000125,
+    "metrics": {
+      "held": true,
+      "hold_drift_m": 5.359758455618934e-05,
+      "released": true,
+      "passed": true,
+      "initial_penetration_m": [
+        0.00025195286097458996,
+        1.4670829903960923e-05
+      ],
+      "spin_used_for_acceptance": false,
+      "release_s": 4.331625000001242,
+      "release_position_m": [
+        0.38219391645682343,
+        0.048655242098217734,
+        1.067557893376509
+      ],
+      "release_velocity_m_s": [
+        -0.017903884946499825,
+        0.0060200927224794195,
+        2.378584308827147
+      ],
+      "rise_m": 0.2882133676599241,
+      "apex_s": 4.574090271033002,
+      "apex_position_m": [
+        0.377852846140714,
+        0.05011490551181644,
+        1.3557712610364332
+      ],
+      "apex_horizontal_error_m": 0.002855159256369538,
+      "flight_horizontal_drift_m": 0.0045799027031592,
+      "horizontal_speed_m_s": 0.01888890183585993,
+      "angle_deg": 0.4549898027657538,
+      "vertical_angle_deg": 0.4549898027657538,
+      "spin_rad_s": 5.647627157176768,
+      "recontact": false,
+      "penetration": false,
+      "ball_penetration_max_m": 0.0007861539776001028,
+      "self_penetration_max_m": 0.0003584696788733077,
+      "descending_20cm": {
+        "time_s": 4.722223586830073,
+        "position_m": [
+          0.41894519476246905,
+          0.050899487808040794,
+          1.267557893376509
+        ],
+        "horizontal_error_m": 0.0439543993364504,
+        "recontact_before_crossing": false
+      },
+      "apex_height_error_m": 0.005771261036433106,
+      "apex_error_3d_m": 0.006438896514922692,
+      "hold_contact_fraction": 1.0,
+      "recontact_before_return_to_release_height": false,
+      "ball_body_contact_until_return": false
+    },
+    "arm_passed": true,
+    "combined_passed": true,
+    "self_collision": true,
+    "ball_free": true,
+    "fixed_torso": true,
+    "source": "inverse kinematics + inverse dynamics feedforward + torque-limited feedback; not RL",
+    "gain": 1.0,
+    "stretch": 1.0,
+    "opening_delay_s": -0.01,
+    "target_xy_m": [
+      0.375,
+      0.05
+    ],
+    "max_arm_body_penetration_m": 0.0,
+    "collision_pairs": {},
+    "arm_speed_peak_rad_s": [
+      2.316979537913137,
+      1.8643540325707988,
+      0.26644802866742917,
+      13.614325625447863,
+      1.6248708241331242,
+      0.9126873735158516,
+      11.438122212600206
+    ],
+    "arm_speed_limit_ratio": 0.8952952660222879,
+    "arm_requested_torque_peak_nm": [
+      26.93075872256942,
+      8.931598885080017,
+      2.7590545826547372,
+      23.810393006536824,
+      0.4503664548127325,
+      0.3075810013395187,
+      4.24901482090077
+    ],
+    "arm_saturation_fraction": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "minimum_joint_margin_rad": [
+      2.7345326443236515,
+      0.1034949693681914,
+      2.2283445796734345,
+      0.8085922517945202,
+      1.0895349676597703,
+      1.5756007538738175,
+      1.2860946537329334
+    ],
+    "warnings": 0,
+    "elapsed_s": 29.193913459777832,
+    "feedforward_peak_nm": [
+      26.48056445846509,
+      8.94783781962559,
+      2.5067813436809074,
+      22.918728674053764,
+      0.4457486202645544,
+      0.1453510245627161,
+      4.446287779337588
+    ],
+    "torque_limits_nm": [
+      60.0,
+      60.0,
+      24.0,
+      24.0,
+      24.0,
+      6.0,
+      6.0
+    ],
+    "hardware_validated": false,
+    "model_sha256": "664cce18d12b57e9b2f9a840482764335031417491e096e5266414747ee86f4f",
+    "arm_tracking_max_rad": [
+      0.00034324292365055936,
+      0.0005301681710203482,
+      0.003167529396505997,
+      0.0016702007893701805,
+      0.01569358782067254,
+      0.004653838143124443,
+      0.01022675821297897
+    ],
+    "reference_id": "rise_aim_1",
+    "perturbation": {
+      "opening_mode": "maxrate"
+    },
+    "target_center_m": [
+      0.375,
+      0.05,
+      1.35
+    ],
+    "target_type": "apex",
+    "natural_posture": {
+      "upper_arm_max_angle_deg": 9.985796776194055,
+      "elbow_max_outward_m": 0.0370953145618233,
+      "wrist_max_bend_deg": 19.01319633299835,
+      "passed": true
+    },
+    "old_40cm_task_passed": false,
+    "runner_sha256": "121e45790abdf78dc79b06d3341dd409d7dfbddee4e41a8d658896b9afd3b3df",
+    "retraction": {
+      "start_s": 4.3769230769230765,
+      "duration_s": 0.3
+    },
+    "hand_motion": {
+      "start_height_m": 1.005019531449594,
+      "maximum_height_m": 1.1052070635917972,
+      "maximum_rise_m": 0.10018753214220322,
+      "release_height_m": 1.058415461431926,
+      "planned_distance_m": 0.14,
+      "peak_before_release_m": 1.058415461431926
+    },
+    "right_arm_passed": true,
+    "right_arm_speed_peak_rad_s": [
+      3.1875891840316344,
+      1.229626568321409,
+      0.9853772241169056,
+      6.161016186628775,
+      0.8172104600724717,
+      1.2834339858534576,
+      2.7104590549253404
+    ],
+    "right_arm_speed_limit_ratio": 0.39222247891905365,
+    "right_arm_requested_torque_peak_nm": [
+      13.653669889570299,
+      2.109673177051392,
+      3.4495538017607283,
+      5.141710955117246,
+      0.7591509360213026,
+      1.1209229532605245,
+      1.5350738581139936
+    ],
+    "right_arm_saturation_fraction": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "right_minimum_joint_margin_rad": [
+      2.1945619880969707,
+      0.08726646259971647,
+      2.229465119158228,
+      0.8569820978185007,
+      1.9923742119209231,
+      1.4645879556258143,
+      0.4855745561916096
+    ],
+    "interarm_contact": false,
+    "interarm_collision_pairs": {},
+    "release_event": {
+      "separation_start_s": 4.331625000001242,
+      "confirmation_s": 4.3517500000011955,
+      "ball_position_m": [
+        0.3818336007722731,
+        0.04877639646425788,
+        1.1134279618104053
+      ],
+      "ball_velocity_m_s": [
+        -0.017903884946499825,
+        0.0060200927224794195,
+        2.1811580588271138
+      ]
+    },
+    "right_plan": {
+      "actual_release_confirmation_s": 4.3517500000011955,
+      "planner_available_s": 4.401750000001195,
+      "planning_latency_s": 0.05,
+      "planned_hit_s": 4.680852077602981,
+      "predicted_ball_position_m": [
+        0.3759413950392367,
+        0.05075762148658124,
+        1.2999999999999998
+      ],
+      "blade_center_target_m": [
+        0.3512423948818208,
+        0.05075762148658124,
+        1.2999999999999998
+      ],
+      "blade_speed_m_s": 1.0,
+      "strike_height_m": 1.3,
+      "max_ik_error_m_rad": 1.7060325233148223e-12,
+      "max_joint_speed_rad_s": [
+        3.1849544911375736,
+        1.22746451121219,
+        0.9824653648774555,
+        6.1540756201241456,
+        0.586523851891591,
+        1.261674794556004,
+        2.685905165218154
+      ],
+      "planning_uses": "live ball position and velocity at actual separation confirmation; no recorded future ball trajectory",
+      "swing_type": "joint quintic with bounded-duration search and short braking follow-through",
+      "movement_start_s": 4.460852077602981,
+      "pre_hit_duration_s": 0.22,
+      "braking_duration_s": 0.14,
+      "planning_wall_s": 0.023854244966059923
+    },
+    "hit": {
+      "time_s": 4.680875000000428,
+      "ball_position_m": [
+        0.37594098463922276,
+        0.050757759481548,
+        1.299774195265624
+      ],
+      "ball_velocity_before_m_s": [
+        -0.017903884946499825,
+        0.0060200927224794195,
+        -1.0463319411728862
+      ],
+      "contact_position_m": [
+        0.3559870095705764,
+        0.050761379250702655,
+        1.2997729081131424
+      ],
+      "contact_radius_on_blade_m": 0.00020569134086726443,
+      "ball_velocity_after_m_s": [
+        1.1075717361711814,
+        0.003189459941988053,
+        -0.7411127556074004
+      ],
+      "normal_impulse_ns": 0.0030418923044295055,
+      "normal_force_peak_n": 0.8751081570287369,
+      "planned_time_error_s": 2.2922397447722176e-05,
+      "verified": true
+    },
+    "hit_verified": true,
+    "ready_pose": {
+      "height_m": 1.3,
+      "handle_roll_deg": 30,
+      "blade_rotation": [
+        [
+          1.1102230246251565e-16,
+          -1.0,
+          0.0
+        ],
+        [
+          0.8660254037844387,
+          1.1102230246251565e-16,
+          -0.5
+        ],
+        [
+          0.5,
+          1.1102230246251565e-16,
+          0.8660254037844388
+        ]
+      ],
+      "ready_position_m": [
+        0.27,
+        0.05,
+        1.3
+      ],
+      "q_ready": [
+        -0.3233814758323473,
+        -0.11234892601008732,
+        0.5432121658646216,
+        -0.09165959518433461,
+        0.6972868531290368,
+        -0.013511803759507997,
+        0.9000687064886553
+      ],
+      "position_orientation_error": 3.5498391998600006e-11,
+      "penetration_m": 0.0,
+      "collision_pairs": {},
+      "joint_margin_rad": 0.1796153886098038,
+      "score": 0.1310417490499653,
+      "passed": true
+    },
+    "right_strike_enabled": true,
+    "right_joint_control_ownership": "right seven motors only; left and hand retain frozen toss controller",
+    "task_definition": "apex at protocol target; horizontal radius 3 cm, height tolerance 2 cm; minimize left hand elevation with natural arm posture",
+    "release_phase": {
+      "policy": "hold during descent; open only after measured upward motion",
+      "opening_mode": "maxrate",
+      "rise_confirmed_s": 4.272125000001381,
+      "rise_velocity_m_s": 0.10465044662488765,
+      "first_open_command_s": 4.280000000001363,
+      "pre_rise_command_change_rad": 0.0,
+      "relative_ball_travel_before_rise_m": 9.960674008796062e-05,
+      "relative_ball_travel_before_release_m": 0.0020702646298100128,
+      "actual_release_after_rise_s": 0.05949999999986133,
+      "hardware_roll_off_validated": false
+    }
+  },
+  "frozen135_preserved": {
+    "candidate_frozen.json": true,
+    "verified_report.json": true,
+    "references/lowhand_margin.npz": true,
+    "episodes/lowhand_nominal.npz": true
+  },
+  "model_geometry_unchanged_from_bimanual_v1": true,
+  "development_trials": [
+    {
+      "id": "rise_thumb_first",
+      "physics_dt_s": 0.000125,
+      "metrics": {
+        "held": true,
+        "hold_drift_m": 5.359762867100533e-05,
+        "released": true,
+        "passed": false,
+        "initial_penetration_m": [
+          0.00025195286097454833,
+          1.4670829903972131e-05
+        ],
+        "spin_used_for_acceptance": false,
+        "release_s": 4.331875000001242,
+        "release_position_m": [
+          0.371232396611014,
+          0.0527256762882494,
+          1.0688587836072725
+        ],
+        "release_velocity_m_s": [
+          -0.30295654330814253,
+          0.10170295083447445,
+          2.3859946120098043
+        ],
+        "rise_m": 0.2900124461010938,
+        "apex_s": 4.575095653620426,
+        "apex_position_m": [
+          0.29754710812922724,
+          0.0774619344652613,
+          1.3588712297083663
+        ],
+        "apex_horizontal_error_m": 0.08217729798259324,
+        "flight_horizontal_drift_m": 0.07772647044118189,
+        "horizontal_speed_m_s": 0.31957183439980746,
+        "angle_deg": 7.628597518813172,
+        "vertical_angle_deg": 7.628597518813172,
+        "spin_rad_s": 5.311728114908991,
+        "recontact": false,
+        "penetration": false,
+        "ball_penetration_max_m": 0.0009104130149707804,
+        "self_penetration_max_m": 0.00035846967887694087,
+        "descending_20cm": {
+          "time_s": 4.724528301283294,
+          "position_m": [
+            0.30739773695816647,
+            0.09098716332195157,
+            1.2688587836072724
+          ],
+          "horizontal_error_m": 0.07905702704730039,
+          "recontact_before_crossing": false
+        },
+        "apex_height_error_m": 0.00887122970836618,
+        "apex_error_3d_m": 0.08265474590281263,
+        "hold_contact_fraction": 1.0,
+        "recontact_before_return_to_release_height": false,
+        "ball_body_contact_until_return": false
+      },
+      "arm_passed": true,
+      "combined_passed": false,
+      "self_collision": true,
+      "ball_free": true,
+      "fixed_torso": true,
+      "source": "inverse kinematics + inverse dynamics feedforward + torque-limited feedback; not RL",
+      "gain": 1.0,
+      "stretch": 1.0,
+      "opening_delay_s": -0.01,
+      "target_xy_m": [
+        0.375,
+        0.05
+      ],
+      "max_arm_body_penetration_m": 0.0,
+      "collision_pairs": {},
+      "arm_speed_peak_rad_s": [
+        3.048220375631966,
+        2.2451875055897124,
+        0.17528126298960148,
+        14.586103288706827,
+        1.452798827856452,
+        0.9619213620105632,
+        11.364373403989967
+      ],
+      "arm_speed_limit_ratio": 0.9285801913785274,
+      "arm_requested_torque_peak_nm": [
+        21.35289376918443,
+        7.480181218891446,
+        2.2031263695216743,
+        23.295506441898706,
+        0.4643696844195701,
+        0.20585702349969648,
+        4.213280476345588
+      ],
+      "arm_saturation_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "minimum_joint_margin_rad": [
+        2.7345586300979896,
+        0.10351486723618296,
+        2.2278994608375267,
+        0.7514809815633807,
+        1.0972710049334444,
+        1.5700259955921383,
+        1.2861758830146957
+      ],
+      "warnings": 0,
+      "elapsed_s": 24.68314266204834,
+      "feedforward_peak_nm": [
+        20.949702319023256,
+        7.417305732132711,
+        1.9757834284266549,
+        22.325627580389252,
+        0.46038501888205907,
+        0.11618957023077214,
+        4.38514140428476
+      ],
+      "torque_limits_nm": [
+        60.0,
+        60.0,
+        24.0,
+        24.0,
+        24.0,
+        6.0,
+        6.0
+      ],
+      "hardware_validated": false,
+      "model_sha256": "664cce18d12b57e9b2f9a840482764335031417491e096e5266414747ee86f4f",
+      "arm_tracking_max_rad": [
+        0.00038645770199419865,
+        0.0005007434829132629,
+        0.0029912979553559094,
+        0.001813604923131526,
+        0.014969436863019325,
+        0.005154985166296505,
+        0.010274246748378596
+      ],
+      "reference_id": "lowhand_margin",
+      "perturbation": {
+        "opening_mode": "thumb_first"
+      },
+      "target_center_m": [
+        0.375,
+        0.05,
+        1.35
+      ],
+      "target_type": "apex",
+      "natural_posture": {
+        "upper_arm_max_angle_deg": 9.98564129350742,
+        "elbow_max_outward_m": 0.04369913473458875,
+        "wrist_max_bend_deg": 19.01319570398439,
+        "passed": true
+      },
+      "old_40cm_task_passed": false,
+      "runner_sha256": "121e45790abdf78dc79b06d3341dd409d7dfbddee4e41a8d658896b9afd3b3df",
+      "retraction": {
+        "start_s": 4.3769230769230765,
+        "duration_s": 0.3
+      },
+      "hand_motion": {
+        "start_height_m": 1.005019531449594,
+        "maximum_height_m": 1.1051927639482122,
+        "maximum_rise_m": 0.1001732324986182,
+        "release_height_m": 1.0589759867343342,
+        "planned_distance_m": 0.14,
+        "peak_before_release_m": 1.0589759867343342
+      },
+      "right_arm_passed": true,
+      "right_arm_speed_peak_rad_s": [
+        2.5963741381521346,
+        0.7862247942445597,
+        2.0354656516842877,
+        3.917142560718252,
+        1.391468711710541,
+        0.46761968418432537,
+        2.1786342112385433
+      ],
+      "right_arm_speed_limit_ratio": 0.2493730447874274,
+      "right_arm_requested_torque_peak_nm": [
+        14.778682780766708,
+        3.4558652354687567,
+        7.464938615758637,
+        6.3322188668721635,
+        0.8138912992747207,
+        1.216150132051226,
+        1.5786742424457518
+      ],
+      "right_arm_saturation_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "right_minimum_joint_margin_rad": [
+        2.488741141596201,
+        0.08726646259971647,
+        2.0464435430052323,
+        0.6629457603201889,
+        2.095239845100876,
+        1.5336108808556952,
+        0.7230873180827935
+      ],
+      "interarm_contact": false,
+      "interarm_collision_pairs": {},
+      "release_event": {
+        "separation_start_s": 4.331875000001242,
+        "confirmation_s": 4.352000000001195,
+        "ball_position_m": [
+          0.36513539617693763,
+          0.05477244817379267,
+          1.11487798439272
+        ],
+        "ball_velocity_m_s": [
+          -0.30295654330814253,
+          0.10170295083447445,
+          2.188568362009771
+        ]
+      },
+      "right_plan": {
+        "actual_release_confirmation_s": 4.352000000001195,
+        "planner_available_s": 4.402000000001195,
+        "planning_latency_s": 0.05,
+        "planned_hit_s": 4.684777827217408,
+        "predicted_ball_position_m": [
+          0.2643181759539195,
+          0.0886169351739664,
+          1.2999999999999998
+        ],
+        "blade_center_target_m": [
+          0.23961917579650363,
+          0.0886169351739664,
+          1.2999999999999998
+        ],
+        "blade_speed_m_s": 1.0,
+        "strike_height_m": 1.3,
+        "max_ik_error_m_rad": 9.768269898338878e-11,
+        "max_joint_speed_rad_s": [
+          2.5895767017261386,
+          0.783968948379677,
+          2.0314579523421794,
+          3.9036417776699355,
+          1.3902077757021503,
+          0.4443637530174598,
+          2.173732723309711
+        ],
+        "planning_uses": "live ball position and velocity at actual separation confirmation; no recorded future ball trajectory",
+        "swing_type": "joint quintic with bounded-duration search and short braking follow-through",
+        "movement_start_s": 4.464777827217408,
+        "pre_hit_duration_s": 0.22,
+        "braking_duration_s": 0.14,
+        "planning_wall_s": 0.03736778814345598
+      },
+      "hit": {
+        "time_s": 4.684750000000419,
+        "ball_position_m": [
+          0.2643266063911535,
+          0.08861410506395526,
+          1.2998259204452163
+        ],
+        "ball_velocity_before_m_s": [
+          -0.30295654330814253,
+          0.10170295083447445,
+          -1.0744828879902297
+        ],
+        "contact_position_m": [
+          0.2443550755832542,
+          0.08861855224013564,
+          1.2998226054891904
+        ],
+        "contact_radius_on_blade_m": 0.00014899479195244238,
+        "ball_velocity_after_m_s": [
+          1.1782710010038682,
+          0.056346713837317555,
+          -0.7437866620170075
+        ],
+        "normal_impulse_ns": 0.004003004996757873,
+        "normal_force_peak_n": 1.115910420118217,
+        "planned_time_error_s": -2.782721698846302e-05,
+        "verified": true
+      },
+      "hit_verified": true,
+      "ready_pose": {
+        "height_m": 1.3,
+        "handle_roll_deg": 30,
+        "blade_rotation": [
+          [
+            1.1102230246251565e-16,
+            -1.0,
+            0.0
+          ],
+          [
+            0.8660254037844387,
+            1.1102230246251565e-16,
+            -0.5
+          ],
+          [
+            0.5,
+            1.1102230246251565e-16,
+            0.8660254037844388
+          ]
+        ],
+        "ready_position_m": [
+          0.27,
+          0.05,
+          1.3
+        ],
+        "q_ready": [
+          -0.3233814758323473,
+          -0.11234892601008732,
+          0.5432121658646216,
+          -0.09165959518433461,
+          0.6972868531290368,
+          -0.013511803759507997,
+          0.9000687064886553
+        ],
+        "position_orientation_error": 3.5498391998600006e-11,
+        "penetration_m": 0.0,
+        "collision_pairs": {},
+        "joint_margin_rad": 0.1796153886098038,
+        "score": 0.1310417490499653,
+        "passed": true
+      },
+      "right_strike_enabled": true,
+      "right_joint_control_ownership": "right seven motors only; left and hand retain frozen toss controller",
+      "task_definition": "apex at protocol target; horizontal radius 3 cm, height tolerance 2 cm; minimize left hand elevation with natural arm posture",
+      "release_phase": {
+        "policy": "hold during descent; open only after measured upward motion",
+        "opening_mode": "thumb_first",
+        "rise_confirmed_s": 4.2723750000013805,
+        "rise_velocity_m_s": 0.10892689765462649,
+        "first_open_command_s": 4.280000000001363,
+        "pre_rise_command_change_rad": 0.0,
+        "relative_ball_travel_before_rise_m": 9.988261236375873e-05,
+        "relative_ball_travel_before_release_m": 0.0013908555353034828,
+        "actual_release_after_rise_s": 0.05949999999986133,
+        "hardware_roll_off_validated": false
+      }
+    },
+    {
+      "id": "rise_thumb_last",
+      "physics_dt_s": 0.000125,
+      "metrics": {
+        "held": true,
+        "hold_drift_m": 5.359762867100533e-05,
+        "released": true,
+        "passed": false,
+        "initial_penetration_m": [
+          0.00025195286097454833,
+          1.4670829903972131e-05
+        ],
+        "spin_used_for_acceptance": false,
+        "release_s": 4.331625000001242,
+        "release_position_m": [
+          0.37212516533344564,
+          0.05262550571988637,
+          1.0675816942961387
+        ],
+        "release_velocity_m_s": [
+          -0.2782186860253455,
+          0.12102624150162436,
+          2.3871595184767194
+        ],
+        "rise_m": 0.2902957699292419,
+        "apex_s": 4.574964400457013,
+        "apex_position_m": [
+          0.3044235970802477,
+          0.08207595876638367,
+          1.3578774642253806
+        ],
+        "apex_horizontal_error_m": 0.07752351759223756,
+        "flight_horizontal_drift_m": 0.07382974690858939,
+        "horizontal_speed_m_s": 0.3034023539554024,
+        "angle_deg": 7.243322845887292,
+        "vertical_angle_deg": 7.243322845887292,
+        "spin_rad_s": 4.6273676632725484,
+        "recontact": false,
+        "penetration": false,
+        "ball_penetration_max_m": 0.0008631908811922023,
+        "self_penetration_max_m": 0.00035846967887694087,
+        "descending_20cm": {
+          "time_s": 4.724726916956635,
+          "position_m": [
+            0.31864779595341775,
+            0.09807638576139281,
+            1.2675816942961387
+          ],
+          "horizontal_error_m": 0.07407367797528279,
+          "recontact_before_crossing": false
+        },
+        "apex_height_error_m": 0.007877464225380493,
+        "apex_error_3d_m": 0.07792271955274738,
+        "hold_contact_fraction": 1.0,
+        "recontact_before_return_to_release_height": false,
+        "ball_body_contact_until_return": false
+      },
+      "arm_passed": true,
+      "combined_passed": false,
+      "self_collision": true,
+      "ball_free": true,
+      "fixed_torso": true,
+      "source": "inverse kinematics + inverse dynamics feedforward + torque-limited feedback; not RL",
+      "gain": 1.0,
+      "stretch": 1.0,
+      "opening_delay_s": -0.01,
+      "target_xy_m": [
+        0.375,
+        0.05
+      ],
+      "max_arm_body_penetration_m": 0.0,
+      "collision_pairs": {},
+      "arm_speed_peak_rad_s": [
+        3.047470844107353,
+        2.2475084769037204,
+        0.16715745578051722,
+        14.588271463817856,
+        1.3798869991410299,
+        0.9505457847525695,
+        11.363222002084727
+      ],
+      "arm_speed_limit_ratio": 0.9287182216954456,
+      "arm_requested_torque_peak_nm": [
+        21.306921938493193,
+        7.534509240921545,
+        2.1124759829634905,
+        23.27395542304784,
+        0.44858370221636973,
+        0.23797583708518386,
+        4.213280476345588
+      ],
+      "arm_saturation_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "minimum_joint_margin_rad": [
+        2.7345586300979896,
+        0.10351486723618296,
+        2.2278640732304744,
+        0.7515508713729593,
+        1.09714869260404,
+        1.570290876221409,
+        1.2861758830146957
+      ],
+      "warnings": 0,
+      "elapsed_s": 24.740795373916626,
+      "feedforward_peak_nm": [
+        20.949702319023256,
+        7.417305732132711,
+        1.9757834284266549,
+        22.325627580389252,
+        0.46038501888205907,
+        0.11618957023077214,
+        4.38514140428476
+      ],
+      "torque_limits_nm": [
+        60.0,
+        60.0,
+        24.0,
+        24.0,
+        24.0,
+        6.0,
+        6.0
+      ],
+      "hardware_validated": false,
+      "model_sha256": "664cce18d12b57e9b2f9a840482764335031417491e096e5266414747ee86f4f",
+      "arm_tracking_max_rad": [
+        0.00037432332012004525,
+        0.0004938646432478822,
+        0.0028543838664402132,
+        0.0018285857860067672,
+        0.01388268944452764,
+        0.006228318554581315,
+        0.009992229271831604
+      ],
+      "reference_id": "lowhand_margin",
+      "perturbation": {
+        "opening_mode": "thumb_last"
+      },
+      "target_center_m": [
+        0.375,
+        0.05,
+        1.35
+      ],
+      "target_type": "apex",
+      "natural_posture": {
+        "upper_arm_max_angle_deg": 9.98564129350742,
+        "elbow_max_outward_m": 0.043693565121739,
+        "wrist_max_bend_deg": 19.01319570398439,
+        "passed": true
+      },
+      "old_40cm_task_passed": false,
+      "runner_sha256": "121e45790abdf78dc79b06d3341dd409d7dfbddee4e41a8d658896b9afd3b3df",
+      "retraction": {
+        "start_s": 4.3769230769230765,
+        "duration_s": 0.3
+      },
+      "hand_motion": {
+        "start_height_m": 1.005019531449594,
+        "maximum_height_m": 1.1051795193349008,
+        "maximum_rise_m": 0.10015998788530678,
+        "release_height_m": 1.0584272906612322,
+        "planned_distance_m": 0.14,
+        "peak_before_release_m": 1.0584272906612322
+      },
+      "right_arm_passed": true,
+      "right_arm_speed_peak_rad_s": [
+        2.7391872615055344,
+        0.7422037437948462,
+        1.4831022356723775,
+        4.0770057341488455,
+        1.470312308030261,
+        0.6020729311438304,
+        1.7565883543221208
+      ],
+      "right_arm_speed_limit_ratio": 0.25955025066896614,
+      "right_arm_requested_torque_peak_nm": [
+        14.700668838868472,
+        4.722272522800611,
+        7.121884788510196,
+        6.041311551481058,
+        0.853876385505471,
+        1.1745502917256805,
+        1.569279374696825
+      ],
+      "right_arm_saturation_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "right_minimum_joint_margin_rad": [
+        2.488004292950469,
+        0.07524147999196867,
+        2.108013316143898,
+        0.6912487620622454,
+        2.0952399458990825,
+        1.5698715581466318,
+        0.7230874930761699
+      ],
+      "interarm_contact": false,
+      "interarm_collision_pairs": {},
+      "release_event": {
+        "separation_start_s": 4.331625000001242,
+        "confirmation_s": 4.3517500000011955,
+        "ball_position_m": [
+          0.36652601427718223,
+          0.05506115883010648,
+          1.113624338824232
+        ],
+        "ball_velocity_m_s": [
+          -0.2782186860253455,
+          0.12102624150162436,
+          2.189733268476686
+        ]
+      },
+      "right_plan": {
+        "actual_release_confirmation_s": 4.3517500000011955,
+        "planner_available_s": 4.401750000001195,
+        "planning_latency_s": 0.05,
+        "planned_hit_s": 4.683719133130533,
+        "predicted_ball_position_m": [
+          0.27416599825696486,
+          0.09523813530730262,
+          1.3
+        ],
+        "blade_center_target_m": [
+          0.249466998099549,
+          0.09523813530730262,
+          1.3
+        ],
+        "blade_speed_m_s": 1.0,
+        "strike_height_m": 1.3,
+        "max_ik_error_m_rad": 1.5037590736315454e-10,
+        "max_joint_speed_rad_s": [
+          2.7327416434875933,
+          0.7415303032023357,
+          1.4798778899816942,
+          4.065413435293745,
+          1.4693002479192356,
+          0.5755048268039598,
+          1.7153880514997888
+        ],
+        "planning_uses": "live ball position and velocity at actual separation confirmation; no recorded future ball trajectory",
+        "swing_type": "joint quintic with bounded-duration search and short braking follow-through",
+        "movement_start_s": 4.4637191331305335,
+        "pre_hit_duration_s": 0.22,
+        "braking_duration_s": 0.14,
+        "planning_wall_s": 0.04120389115996659
+      },
+      "hit": {
+        "time_s": 4.683750000000422,
+        "ball_position_m": [
+          0.2741574105167126,
+          0.09524187100865952,
+          1.2997635064584863
+        ],
+        "ball_velocity_before_m_s": [
+          -0.2782186860253455,
+          0.12102624150162436,
+          -1.065960481523315
+        ],
+        "contact_position_m": [
+          0.25422179285011015,
+          0.09524540079144708,
+          1.2997608256579927
+        ],
+        "contact_radius_on_blade_m": 0.00021072778125458844,
+        "ball_velocity_after_m_s": [
+          1.1760819700925054,
+          0.06539717700194342,
+          -0.7467514558614111
+        ],
+        "normal_impulse_ns": 0.003930199971458773,
+        "normal_force_peak_n": 1.103181618171624,
+        "planned_time_error_s": 3.086686988851284e-05,
+        "verified": true
+      },
+      "hit_verified": true,
+      "ready_pose": {
+        "height_m": 1.3,
+        "handle_roll_deg": 30,
+        "blade_rotation": [
+          [
+            1.1102230246251565e-16,
+            -1.0,
+            0.0
+          ],
+          [
+            0.8660254037844387,
+            1.1102230246251565e-16,
+            -0.5
+          ],
+          [
+            0.5,
+            1.1102230246251565e-16,
+            0.8660254037844388
+          ]
+        ],
+        "ready_position_m": [
+          0.27,
+          0.05,
+          1.3
+        ],
+        "q_ready": [
+          -0.3233814758323473,
+          -0.11234892601008732,
+          0.5432121658646216,
+          -0.09165959518433461,
+          0.6972868531290368,
+          -0.013511803759507997,
+          0.9000687064886553
+        ],
+        "position_orientation_error": 3.5498391998600006e-11,
+        "penetration_m": 0.0,
+        "collision_pairs": {},
+        "joint_margin_rad": 0.1796153886098038,
+        "score": 0.1310417490499653,
+        "passed": true
+      },
+      "right_strike_enabled": true,
+      "right_joint_control_ownership": "right seven motors only; left and hand retain frozen toss controller",
+      "task_definition": "apex at protocol target; horizontal radius 3 cm, height tolerance 2 cm; minimize left hand elevation with natural arm posture",
+      "release_phase": {
+        "policy": "hold during descent; open only after measured upward motion",
+        "opening_mode": "thumb_last",
+        "rise_confirmed_s": 4.2723750000013805,
+        "rise_velocity_m_s": 0.10892689765462649,
+        "first_open_command_s": 4.280000000001363,
+        "pre_rise_command_change_rad": 0.0,
+        "relative_ball_travel_before_rise_m": 9.988261236375873e-05,
+        "relative_ball_travel_before_release_m": 0.002202068547713681,
+        "actual_release_after_rise_s": 0.05924999999986191,
+        "hardware_roll_off_validated": false
+      }
+    },
+    {
+      "id": "rise_profile",
+      "physics_dt_s": 0.000125,
+      "metrics": {
+        "held": true,
+        "hold_drift_m": 5.359762867100533e-05,
+        "released": true,
+        "passed": false,
+        "initial_penetration_m": [
+          0.00025195286097454833,
+          1.4670829903972131e-05
+        ],
+        "spin_used_for_acceptance": false,
+        "release_s": 4.367250000001159,
+        "release_position_m": [
+          0.3642598665775394,
+          0.05791544370299679,
+          1.1334502076197408
+        ],
+        "release_velocity_m_s": [
+          0.008563593429730424,
+          0.0010974957773481559,
+          0.8538075797935594
+        ],
+        "rise_m": 0.03710194198629546,
+        "apex_s": 4.454284411804582,
+        "apex_position_m": [
+          0.365005193894639,
+          0.058010963602437064,
+          1.1705521496060363
+        ],
+        "apex_horizontal_error_m": 0.01280904707319531,
+        "flight_horizontal_drift_m": 0.0007514232234925587,
+        "horizontal_speed_m_s": 0.00863363361575062,
+        "angle_deg": 0.5793505710251315,
+        "vertical_angle_deg": 0.5793505710251315,
+        "spin_rad_s": 23.57508720014936,
+        "recontact": false,
+        "penetration": false,
+        "ball_penetration_max_m": 0.0009446766819139231,
+        "self_penetration_max_m": 0.00035846967887694087,
+        "descending_20cm": {
+          "time_s": 4.454250000000957,
+          "position_m": [
+            0.3650048992059436,
+            0.0580109258356279,
+            1.1705521801867809
+          ],
+          "horizontal_error_m": 0.012809253398511468,
+          "recontact_before_crossing": false
+        },
+        "apex_height_error_m": 0.17944785039396383,
+        "apex_error_3d_m": 0.17990442656571226,
+        "hold_contact_fraction": 1.0,
+        "recontact_before_return_to_release_height": false,
+        "ball_body_contact_until_return": false
+      },
+      "arm_passed": true,
+      "combined_passed": false,
+      "self_collision": true,
+      "ball_free": true,
+      "fixed_torso": true,
+      "source": "inverse kinematics + inverse dynamics feedforward + torque-limited feedback; not RL",
+      "gain": 1.0,
+      "stretch": 1.0,
+      "opening_delay_s": -0.01,
+      "target_xy_m": [
+        0.375,
+        0.05
+      ],
+      "max_arm_body_penetration_m": 0.0,
+      "collision_pairs": {},
+      "arm_speed_peak_rad_s": [
+        3.0469957375435763,
+        2.2479741393617876,
+        0.15952699523069755,
+        14.583866687578752,
+        1.4126979550850478,
+        1.0252013972839606,
+        11.354672774326756
+      ],
+      "arm_speed_limit_ratio": 0.9284378049259954,
+      "arm_requested_torque_peak_nm": [
+        21.293389673274064,
+        7.56186887178238,
+        2.068416239399949,
+        23.29286512051365,
+        0.4411034073584837,
+        0.24794907269289201,
+        4.213280476345588
+      ],
+      "arm_saturation_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "minimum_joint_margin_rad": [
+        2.7345586300979896,
+        0.10351486723618296,
+        2.2279079762190674,
+        0.751469682232771,
+        1.0952765833122124,
+        1.5721780530977962,
+        1.2861758830146957
+      ],
+      "warnings": 0,
+      "elapsed_s": 24.13314175605774,
+      "feedforward_peak_nm": [
+        20.949702319023256,
+        7.417305732132711,
+        1.9757834284266549,
+        22.325627580389252,
+        0.46038501888205907,
+        0.11618957023077214,
+        4.38514140428476
+      ],
+      "torque_limits_nm": [
+        60.0,
+        60.0,
+        24.0,
+        24.0,
+        24.0,
+        6.0,
+        6.0
+      ],
+      "hardware_validated": false,
+      "model_sha256": "664cce18d12b57e9b2f9a840482764335031417491e096e5266414747ee86f4f",
+      "arm_tracking_max_rad": [
+        0.00037710108544118355,
+        0.0004837455922023226,
+        0.0029078897165328854,
+        0.0018742238684206214,
+        0.013335562313515403,
+        0.006194894541426993,
+        0.00984729212625432
+      ],
+      "reference_id": "lowhand_margin",
+      "perturbation": {
+        "opening_mode": "profile"
+      },
+      "target_center_m": [
+        0.375,
+        0.05,
+        1.35
+      ],
+      "target_type": "apex",
+      "natural_posture": {
+        "upper_arm_max_angle_deg": 9.98564129350742,
+        "elbow_max_outward_m": 0.04369687186904153,
+        "wrist_max_bend_deg": 19.01319570398439,
+        "passed": true
+      },
+      "old_40cm_task_passed": false,
+      "runner_sha256": "121e45790abdf78dc79b06d3341dd409d7dfbddee4e41a8d658896b9afd3b3df",
+      "retraction": {
+        "start_s": 4.3769230769230765,
+        "duration_s": 0.3
+      },
+      "hand_motion": {
+        "start_height_m": 1.005019531449594,
+        "maximum_height_m": 1.1052026557496994,
+        "maximum_rise_m": 0.10018312430010545,
+        "release_height_m": 1.1040062505738915,
+        "planned_distance_m": 0.14,
+        "peak_before_release_m": 1.1040062505738915
+      },
+      "right_arm_passed": true,
+      "right_arm_speed_peak_rad_s": [
+        0.3789602709430759,
+        0.13165805370189343,
+        0.6365646510785116,
+        0.10740404339438844,
+        0.8172104600724726,
+        0.01595062610502815,
+        1.0548214932109556
+      ],
+      "right_arm_speed_limit_ratio": 0.08256396214494076,
+      "right_arm_requested_torque_peak_nm": [
+        5.554404157420967,
+        1.063575435334861,
+        1.1712626328061044,
+        4.157341271275972,
+        0.5471614393672568,
+        1.120922953260524,
+        0.15101493197383267
+      ],
+      "right_arm_saturation_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "right_minimum_joint_margin_rad": [
+        2.5564117899582985,
+        0.08726646259971647,
+        2.2493146373263144,
+        0.8682714930314177,
+        2.0952399463557096,
+        1.60964353994339,
+        0.723087497866084
+      ],
+      "interarm_contact": false,
+      "interarm_collision_pairs": {},
+      "release_event": {
+        "separation_start_s": 4.367250000001159,
+        "confirmation_s": 4.3873750000011125,
+        "ball_position_m": [
+          0.3644322088953168,
+          0.05793753080551634,
+          1.148634144381836
+        ],
+        "ball_velocity_m_s": [
+          0.008563593429730423,
+          0.0010974957773481535,
+          0.6563813297935619
+        ]
+      },
+      "right_plan": {
+        "error": "Ball does not reach selected strike height",
+        "planning_wall_s": 5.8860983699560165e-05
+      },
+      "hit": null,
+      "hit_verified": false,
+      "ready_pose": {
+        "height_m": 1.3,
+        "handle_roll_deg": 30,
+        "blade_rotation": [
+          [
+            1.1102230246251565e-16,
+            -1.0,
+            0.0
+          ],
+          [
+            0.8660254037844387,
+            1.1102230246251565e-16,
+            -0.5
+          ],
+          [
+            0.5,
+            1.1102230246251565e-16,
+            0.8660254037844388
+          ]
+        ],
+        "ready_position_m": [
+          0.27,
+          0.05,
+          1.3
+        ],
+        "q_ready": [
+          -0.3233814758323473,
+          -0.11234892601008732,
+          0.5432121658646216,
+          -0.09165959518433461,
+          0.6972868531290368,
+          -0.013511803759507997,
+          0.9000687064886553
+        ],
+        "position_orientation_error": 3.5498391998600006e-11,
+        "penetration_m": 0.0,
+        "collision_pairs": {},
+        "joint_margin_rad": 0.1796153886098038,
+        "score": 0.1310417490499653,
+        "passed": true
+      },
+      "right_strike_enabled": true,
+      "right_joint_control_ownership": "right seven motors only; left and hand retain frozen toss controller",
+      "task_definition": "apex at protocol target; horizontal radius 3 cm, height tolerance 2 cm; minimize left hand elevation with natural arm posture",
+      "release_phase": {
+        "policy": "hold during descent; open only after measured upward motion",
+        "opening_mode": "profile",
+        "rise_confirmed_s": 4.2723750000013805,
+        "rise_velocity_m_s": 0.10892689765462649,
+        "first_open_command_s": 4.280000000001363,
+        "pre_rise_command_change_rad": 0.0,
+        "relative_ball_travel_before_rise_m": 9.988261236375873e-05,
+        "relative_ball_travel_before_release_m": 0.006419695377672587,
+        "actual_release_after_rise_s": 0.09487499999977889,
+        "hardware_roll_off_validated": false
+      }
+    },
+    {
+      "id": "rise_maxrate",
+      "physics_dt_s": 0.000125,
+      "metrics": {
+        "held": true,
+        "hold_drift_m": 5.359762867100533e-05,
+        "released": true,
+        "passed": false,
+        "initial_penetration_m": [
+          0.00025195286097454833,
+          1.4670829903972131e-05
+        ],
+        "spin_used_for_acceptance": false,
+        "release_s": 4.331625000001242,
+        "release_position_m": [
+          0.3719868289732146,
+          0.05236787876477345,
+          1.067540003475411
+        ],
+        "release_velocity_m_s": [
+          -0.29250579984769176,
+          0.10019942321084026,
+          2.386254363987406
+        ],
+        "rise_m": 0.29007562240187146,
+        "apex_s": 4.574872131905606,
+        "apex_position_m": [
+          0.30083563209469383,
+          0.07674110107933435,
+          1.3576156258772825
+        ],
+        "apex_horizontal_error_m": 0.07883806158023411,
+        "flight_horizontal_drift_m": 0.07521001783832414,
+        "horizontal_speed_m_s": 0.3091917970391889,
+        "angle_deg": 7.382796861243874,
+        "vertical_angle_deg": 7.382796861243874,
+        "spin_rad_s": 5.085103666856625,
+        "recontact": false,
+        "penetration": false,
+        "ball_penetration_max_m": 0.0008619442709532493,
+        "self_penetration_max_m": 0.00035846967887694087,
+        "descending_20cm": {
+          "time_s": 4.724743891414194,
+          "position_m": [
+            0.3140368069846654,
+            0.09000064095045923,
+            1.267540003475411
+          ],
+          "horizontal_error_m": 0.07291475967917947,
+          "recontact_before_crossing": false
+        },
+        "apex_height_error_m": 0.007615625877282373,
+        "apex_error_3d_m": 0.07920503589565198,
+        "hold_contact_fraction": 1.0,
+        "recontact_before_return_to_release_height": false,
+        "ball_body_contact_until_return": false
+      },
+      "arm_passed": true,
+      "combined_passed": false,
+      "self_collision": true,
+      "ball_free": true,
+      "fixed_torso": true,
+      "source": "inverse kinematics + inverse dynamics feedforward + torque-limited feedback; not RL",
+      "gain": 1.0,
+      "stretch": 1.0,
+      "opening_delay_s": -0.01,
+      "target_xy_m": [
+        0.375,
+        0.05
+      ],
+      "max_arm_body_penetration_m": 0.0,
+      "collision_pairs": {},
+      "arm_speed_peak_rad_s": [
+        3.0476892108135645,
+        2.24485287085959,
+        0.17557942836972354,
+        14.588732523371522,
+        1.4518052218201207,
+        0.9636705568762409,
+        11.383199141757103
+      ],
+      "arm_speed_limit_ratio": 0.9287475736587566,
+      "arm_requested_torque_peak_nm": [
+        21.355655575409116,
+        7.475343230150821,
+        2.21089841827319,
+        23.30792256163207,
+        0.46453993981975333,
+        0.20924053387766495,
+        4.213280476345588
+      ],
+      "arm_saturation_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "minimum_joint_margin_rad": [
+        2.7345586300979896,
+        0.10351486723618296,
+        2.2278828514745403,
+        0.7514843104940634,
+        1.097340234102697,
+        1.5699632490906743,
+        1.2861758830146957
+      ],
+      "warnings": 0,
+      "elapsed_s": 24.41547918319702,
+      "feedforward_peak_nm": [
+        20.949702319023256,
+        7.417305732132711,
+        1.9757834284266549,
+        22.325627580389252,
+        0.46038501888205907,
+        0.11618957023077214,
+        4.38514140428476
+      ],
+      "torque_limits_nm": [
+        60.0,
+        60.0,
+        24.0,
+        24.0,
+        24.0,
+        6.0,
+        6.0
+      ],
+      "hardware_validated": false,
+      "model_sha256": "664cce18d12b57e9b2f9a840482764335031417491e096e5266414747ee86f4f",
+      "arm_tracking_max_rad": [
+        0.0003750980958046354,
+        0.0005050938620196899,
+        0.0029839139405059,
+        0.0018293362905182908,
+        0.01499941685499695,
+        0.005095213985051278,
+        0.010447227685241589
+      ],
+      "reference_id": "lowhand_margin",
+      "perturbation": {
+        "opening_mode": "maxrate"
+      },
+      "target_center_m": [
+        0.375,
+        0.05,
+        1.35
+      ],
+      "target_type": "apex",
+      "natural_posture": {
+        "upper_arm_max_angle_deg": 9.98564129350742,
+        "elbow_max_outward_m": 0.04369822712126592,
+        "wrist_max_bend_deg": 19.01319570398439,
+        "passed": true
+      },
+      "old_40cm_task_passed": false,
+      "runner_sha256": "121e45790abdf78dc79b06d3341dd409d7dfbddee4e41a8d658896b9afd3b3df",
+      "retraction": {
+        "start_s": 4.3769230769230765,
+        "duration_s": 0.3
+      },
+      "hand_motion": {
+        "start_height_m": 1.005019531449594,
+        "maximum_height_m": 1.1051904632483793,
+        "maximum_rise_m": 0.10017093179878533,
+        "release_height_m": 1.0584214952551123,
+        "planned_distance_m": 0.14,
+        "peak_before_release_m": 1.0584214952551123
+      },
+      "right_arm_passed": true,
+      "right_arm_speed_peak_rad_s": [
+        2.5962213121824953,
+        0.8027075358711988,
+        1.9829928240047476,
+        3.987492836397499,
+        1.354443915573188,
+        0.4916092351205611,
+        2.1369244530056237
+      ],
+      "right_arm_speed_limit_ratio": 0.25385168251271656,
+      "right_arm_requested_torque_peak_nm": [
+        14.622032832284775,
+        3.335936533001149,
+        7.320560718228668,
+        6.314105330007,
+        0.8143890809134268,
+        1.2104659978826062,
+        1.5765755738112415
+      ],
+      "right_arm_saturation_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "right_minimum_joint_margin_rad": [
+        2.4754624112200228,
+        0.08726646259971647,
+        2.0518397392592034,
+        0.6738040098343495,
+        2.095239914651702,
+        1.5287565826117968,
+        0.7230874331915201
+      ],
+      "interarm_contact": false,
+      "interarm_collision_pairs": {},
+      "release_event": {
+        "separation_start_s": 4.331625000001242,
+        "confirmation_s": 4.3517500000011955,
+        "ball_position_m": [
+          0.3661001497512788,
+          0.05438439215689126,
+          1.1135644317694071
+        ],
+        "ball_velocity_m_s": [
+          -0.29250579984769176,
+          0.10019942321084026,
+          2.188828113987373
+        ]
+      },
+      "right_plan": {
+        "actual_release_confirmation_s": 4.3517500000011955,
+        "planner_available_s": 4.401750000001195,
+        "planning_latency_s": 0.05,
+        "planned_hit_s": 4.683381097372853,
+        "predicted_ball_position_m": [
+          0.2690961303602145,
+          0.0876136368323093,
+          1.3
+        ],
+        "blade_center_target_m": [
+          0.24439713020279866,
+          0.0876136368323093,
+          1.3
+        ],
+        "blade_speed_m_s": 1.0,
+        "strike_height_m": 1.3,
+        "max_ik_error_m_rad": 1.6572800483973442e-11,
+        "max_joint_speed_rad_s": [
+          2.5902107376721952,
+          0.8004981052844392,
+          1.9787108246433784,
+          3.975117240371178,
+          1.3536420159392468,
+          0.46972877979215666,
+          2.13166141146253
+        ],
+        "planning_uses": "live ball position and velocity at actual separation confirmation; no recorded future ball trajectory",
+        "swing_type": "joint quintic with bounded-duration search and short braking follow-through",
+        "movement_start_s": 4.463381097372853,
+        "pre_hit_duration_s": 0.22,
+        "braking_duration_s": 0.14,
+        "planning_wall_s": 0.02790289791300893
+      },
+      "hit": {
+        "time_s": 4.683375000000423,
+        "ball_position_m": [
+          0.26909791387677134,
+          0.08761302587918036,
+          1.299803162726715
+        ],
+        "ball_velocity_before_m_s": [
+          -0.29250579984769176,
+          0.10019942321084026,
+          -1.0631868860126281
+        ],
+        "contact_position_m": [
+          0.2491395250608892,
+          0.08761749845345951,
+          1.299799841690101
+        ],
+        "contact_radius_on_blade_m": 0.00017190968299554482,
+        "ball_velocity_after_m_s": [
+          1.177140250076559,
+          0.054528153890822544,
+          -0.7392661033657015
+        ],
+        "normal_impulse_ns": 0.0039715405240518245,
+        "normal_force_peak_n": 1.108747088288505,
+        "planned_time_error_s": -6.09737243006947e-06,
+        "verified": true
+      },
+      "hit_verified": true,
+      "ready_pose": {
+        "height_m": 1.3,
+        "handle_roll_deg": 30,
+        "blade_rotation": [
+          [
+            1.1102230246251565e-16,
+            -1.0,
+            0.0
+          ],
+          [
+            0.8660254037844387,
+            1.1102230246251565e-16,
+            -0.5
+          ],
+          [
+            0.5,
+            1.1102230246251565e-16,
+            0.8660254037844388
+          ]
+        ],
+        "ready_position_m": [
+          0.27,
+          0.05,
+          1.3
+        ],
+        "q_ready": [
+          -0.3233814758323473,
+          -0.11234892601008732,
+          0.5432121658646216,
+          -0.09165959518433461,
+          0.6972868531290368,
+          -0.013511803759507997,
+          0.9000687064886553
+        ],
+        "position_orientation_error": 3.5498391998600006e-11,
+        "penetration_m": 0.0,
+        "collision_pairs": {},
+        "joint_margin_rad": 0.1796153886098038,
+        "score": 0.1310417490499653,
+        "passed": true
+      },
+      "right_strike_enabled": true,
+      "right_joint_control_ownership": "right seven motors only; left and hand retain frozen toss controller",
+      "task_definition": "apex at protocol target; horizontal radius 3 cm, height tolerance 2 cm; minimize left hand elevation with natural arm posture",
+      "release_phase": {
+        "policy": "hold during descent; open only after measured upward motion",
+        "opening_mode": "maxrate",
+        "rise_confirmed_s": 4.2723750000013805,
+        "rise_velocity_m_s": 0.10892689765462649,
+        "first_open_command_s": 4.280000000001363,
+        "pre_rise_command_change_rad": 0.0,
+        "relative_ball_travel_before_rise_m": 9.988261236375873e-05,
+        "relative_ball_travel_before_release_m": 0.002153698215565026,
+        "actual_release_after_rise_s": 0.05924999999986191,
+        "hardware_roll_off_validated": false
+      }
+    },
+    {
+      "id": "rise_aim_0",
+      "physics_dt_s": 0.000125,
+      "metrics": {
+        "held": true,
+        "hold_drift_m": 5.359758455618934e-05,
+        "released": true,
+        "passed": true,
+        "initial_penetration_m": [
+          0.00025195286097458996,
+          1.4670829903960923e-05
+        ],
+        "spin_used_for_acceptance": false,
+        "release_s": 4.331625000001242,
+        "release_position_m": [
+          0.3812689887892551,
+          0.04863369695863575,
+          1.0675554047863793
+        ],
+        "release_velocity_m_s": [
+          -0.0425104089785123,
+          0.00387058977824701,
+          2.379441643292361
+        ],
+        "rise_m": 0.2884212220644746,
+        "apex_s": 4.574177664964216,
+        "apex_position_m": [
+          0.3709579758028806,
+          0.04957251882432927,
+          1.355976626850854
+        ],
+        "apex_horizontal_error_m": 0.0040645663687103985,
+        "flight_horizontal_drift_m": 0.010353664824625512,
+        "horizontal_speed_m_s": 0.042686254658283726,
+        "angle_deg": 1.0277536841203896,
+        "vertical_angle_deg": 1.0277536841203896,
+        "spin_rad_s": 5.567502117352447,
+        "recontact": false,
+        "penetration": false,
+        "ball_penetration_max_m": 0.0007949229539615278,
+        "self_penetration_max_m": 0.0003584696788733077,
+        "descending_20cm": {
+          "time_s": 4.722552435976009,
+          "position_m": [
+            0.41000674770344736,
+            0.049963544006694297,
+            1.2675554047863793
+          ],
+          "horizontal_error_m": 0.035006766686060356,
+          "recontact_before_crossing": false
+        },
+        "apex_height_error_m": 0.005976626850853872,
+        "apex_error_3d_m": 0.00722777754776661,
+        "hold_contact_fraction": 1.0,
+        "recontact_before_return_to_release_height": false,
+        "ball_body_contact_until_return": false
+      },
+      "arm_passed": true,
+      "combined_passed": true,
+      "self_collision": true,
+      "ball_free": true,
+      "fixed_torso": true,
+      "source": "inverse kinematics + inverse dynamics feedforward + torque-limited feedback; not RL",
+      "gain": 1.0,
+      "stretch": 1.0,
+      "opening_delay_s": -0.01,
+      "target_xy_m": [
+        0.375,
+        0.05
+      ],
+      "max_arm_body_penetration_m": 0.0,
+      "collision_pairs": {},
+      "arm_speed_peak_rad_s": [
+        2.3771085974924375,
+        1.877353514819173,
+        0.24240771006022413,
+        13.692792602894421,
+        1.5912186275109765,
+        0.9289370396221537,
+        11.438397995021825
+      ],
+      "arm_speed_limit_ratio": 0.8953168523187043,
+      "arm_requested_torque_peak_nm": [
+        26.435141777571083,
+        8.930489710032624,
+        2.6300828374502094,
+        23.76837193870517,
+        0.4512629262732577,
+        0.2798541198385411,
+        4.244266100832391
+      ],
+      "arm_saturation_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "minimum_joint_margin_rad": [
+        2.734531589489147,
+        0.10349472738199621,
+        2.2283445796734345,
+        0.803927017621678,
+        1.0912458184049247,
+        1.5745010116366966,
+        1.2860944236043466
+      ],
+      "warnings": 0,
+      "elapsed_s": 29.07573628425598,
+      "feedforward_peak_nm": [
+        25.988528488068926,
+        8.945124591675565,
+        2.381064690758984,
+        22.872543925804607,
+        0.44724311129048466,
+        0.11797235838285935,
+        4.441513789693875
+      ],
+      "torque_limits_nm": [
+        60.0,
+        60.0,
+        24.0,
+        24.0,
+        24.0,
+        6.0,
+        6.0
+      ],
+      "hardware_validated": false,
+      "model_sha256": "664cce18d12b57e9b2f9a840482764335031417491e096e5266414747ee86f4f",
+      "arm_tracking_max_rad": [
+        0.00034151487555294374,
+        0.0005316365861251088,
+        0.00315329524987662,
+        0.0016886020471566406,
+        0.015621569019584891,
+        0.00471147382278482,
+        0.010232722063453575
+      ],
+      "reference_id": "rise_aim_0",
+      "perturbation": {
+        "opening_mode": "maxrate"
+      },
+      "target_center_m": [
+        0.375,
+        0.05,
+        1.35
+      ],
+      "target_type": "apex",
+      "natural_posture": {
+        "upper_arm_max_angle_deg": 9.985796700833937,
+        "elbow_max_outward_m": 0.03729795785971582,
+        "wrist_max_bend_deg": 19.013196332998326,
+        "passed": true
+      },
+      "old_40cm_task_passed": false,
+      "runner_sha256": "121e45790abdf78dc79b06d3341dd409d7dfbddee4e41a8d658896b9afd3b3df",
+      "retraction": {
+        "start_s": 4.3769230769230765,
+        "duration_s": 0.3
+      },
+      "hand_motion": {
+        "start_height_m": 1.005019531449594,
+        "maximum_height_m": 1.1052075017423708,
+        "maximum_rise_m": 0.10018797029277682,
+        "release_height_m": 1.0584155284729195,
+        "planned_distance_m": 0.14,
+        "peak_before_release_m": 1.0584155284729195
+      },
+      "right_arm_passed": true,
+      "right_arm_speed_peak_rad_s": [
+        3.56342937394933,
+        1.2994538166929368,
+        1.8338566178532774,
+        6.004090354823397,
+        1.1952942811074345,
+        2.00649650068159,
+        1.694492427057965
+      ],
+      "right_arm_speed_limit_ratio": 0.38223227001638577,
+      "right_arm_requested_torque_peak_nm": [
+        13.864595430852098,
+        3.3878898428251856,
+        2.529072557255627,
+        4.855508542982168,
+        0.9231033803023982,
+        1.1209229532605245,
+        1.4994302719078123
+      ],
+      "right_arm_saturation_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "right_minimum_joint_margin_rad": [
+        2.269410014853272,
+        0.025091381805915913,
+        2.2493145733520867,
+        0.8306932542218994,
+        2.0952398960640983,
+        1.5151643872825495,
+        0.42293519405439617
+      ],
+      "interarm_contact": false,
+      "interarm_collision_pairs": {},
+      "release_event": {
+        "separation_start_s": 4.331625000001242,
+        "confirmation_s": 4.3517500000011955,
+        "ball_position_m": [
+          0.38041346680856697,
+          0.048711592577922895,
+          1.113442727076388
+        ],
+        "ball_velocity_m_s": [
+          -0.0425104089785123,
+          0.003870589778247011,
+          2.182015393292328
+        ]
+      },
+      "right_plan": {
+        "actual_release_confirmation_s": 4.3517500000011955,
+        "planner_available_s": 4.401750000001195,
+        "planning_latency_s": 0.05,
+        "planned_hit_s": 4.6811354304999515,
+        "predicted_ball_position_m": [
+          0.3664111574465015,
+          0.04998650845831487,
+          1.3000000000000003
+        ],
+        "blade_center_target_m": [
+          0.3417121572890856,
+          0.04998650845831487,
+          1.3000000000000003
+        ],
+        "blade_speed_m_s": 1.0,
+        "strike_height_m": 1.3,
+        "max_ik_error_m_rad": 4.432345173415724e-11,
+        "max_joint_speed_rad_s": [
+          3.5570711961443293,
+          1.297850443290805,
+          1.8302128492051726,
+          5.994045969768264,
+          1.1931859159943203,
+          1.9762609130947864,
+          1.6929773733381441
+        ],
+        "planning_uses": "live ball position and velocity at actual separation confirmation; no recorded future ball trajectory",
+        "swing_type": "joint quintic with bounded-duration search and short braking follow-through",
+        "movement_start_s": 4.461135430499952,
+        "pre_hit_duration_s": 0.22,
+        "braking_duration_s": 0.14,
+        "planning_wall_s": 0.03464575717225671
+      },
+      "hit": {
+        "time_s": 4.681125000000428,
+        "ball_position_m": [
+          0.3664116008513423,
+          0.04998646808613174,
+          1.2998089956795438
+        ],
+        "ball_velocity_before_m_s": [
+          -0.0425104089785123,
+          0.0038705897782470118,
+          -1.0479271067076723
+        ],
+        "contact_position_m": [
+          0.34643515871203223,
+          0.0499865344945247,
+          1.2998099297060635
+        ],
+        "contact_radius_on_blade_m": 0.0001644885745867007,
+        "ball_velocity_after_m_s": [
+          1.1234939959150791,
+          -0.0011700261720550846,
+          -0.7395402723732506
+        ],
+        "normal_impulse_ns": 0.003151029304325862,
+        "normal_force_peak_n": 0.8897671209556777,
+        "planned_time_error_s": -1.0430499523650383e-05,
+        "verified": true
+      },
+      "hit_verified": true,
+      "ready_pose": {
+        "height_m": 1.3,
+        "handle_roll_deg": 30,
+        "blade_rotation": [
+          [
+            1.1102230246251565e-16,
+            -1.0,
+            0.0
+          ],
+          [
+            0.8660254037844387,
+            1.1102230246251565e-16,
+            -0.5
+          ],
+          [
+            0.5,
+            1.1102230246251565e-16,
+            0.8660254037844388
+          ]
+        ],
+        "ready_position_m": [
+          0.27,
+          0.05,
+          1.3
+        ],
+        "q_ready": [
+          -0.3233814758323473,
+          -0.11234892601008732,
+          0.5432121658646216,
+          -0.09165959518433461,
+          0.6972868531290368,
+          -0.013511803759507997,
+          0.9000687064886553
+        ],
+        "position_orientation_error": 3.5498391998600006e-11,
+        "penetration_m": 0.0,
+        "collision_pairs": {},
+        "joint_margin_rad": 0.1796153886098038,
+        "score": 0.1310417490499653,
+        "passed": true
+      },
+      "right_strike_enabled": true,
+      "right_joint_control_ownership": "right seven motors only; left and hand retain frozen toss controller",
+      "task_definition": "apex at protocol target; horizontal radius 3 cm, height tolerance 2 cm; minimize left hand elevation with natural arm posture",
+      "release_phase": {
+        "policy": "hold during descent; open only after measured upward motion",
+        "opening_mode": "maxrate",
+        "rise_confirmed_s": 4.272125000001381,
+        "rise_velocity_m_s": 0.1046583499180187,
+        "first_open_command_s": 4.280000000001363,
+        "pre_rise_command_change_rad": 0.0,
+        "relative_ball_travel_before_rise_m": 9.952288782635734e-05,
+        "relative_ball_travel_before_release_m": 0.002084504152950129,
+        "actual_release_after_rise_s": 0.05949999999986133,
+        "hardware_roll_off_validated": false
+      }
+    },
+    {
+      "id": "rise_aim_1",
+      "physics_dt_s": 0.000125,
+      "metrics": {
+        "held": true,
+        "hold_drift_m": 5.359758455618934e-05,
+        "released": true,
+        "passed": true,
+        "initial_penetration_m": [
+          0.00025195286097458996,
+          1.4670829903960923e-05
+        ],
+        "spin_used_for_acceptance": false,
+        "release_s": 4.331625000001242,
+        "release_position_m": [
+          0.38219391645682343,
+          0.048655242098217734,
+          1.067557893376509
+        ],
+        "release_velocity_m_s": [
+          -0.017903884946499825,
+          0.0060200927224794195,
+          2.378584308827147
+        ],
+        "rise_m": 0.2882133676599241,
+        "apex_s": 4.574090271033002,
+        "apex_position_m": [
+          0.377852846140714,
+          0.05011490551181644,
+          1.3557712610364332
+        ],
+        "apex_horizontal_error_m": 0.002855159256369538,
+        "flight_horizontal_drift_m": 0.0045799027031592,
+        "horizontal_speed_m_s": 0.01888890183585993,
+        "angle_deg": 0.4549898027657538,
+        "vertical_angle_deg": 0.4549898027657538,
+        "spin_rad_s": 5.647627157176768,
+        "recontact": false,
+        "penetration": false,
+        "ball_penetration_max_m": 0.0007861539776001028,
+        "self_penetration_max_m": 0.0003584696788733077,
+        "descending_20cm": {
+          "time_s": 4.722223586830073,
+          "position_m": [
+            0.41894519476246905,
+            0.050899487808040794,
+            1.267557893376509
+          ],
+          "horizontal_error_m": 0.0439543993364504,
+          "recontact_before_crossing": false
+        },
+        "apex_height_error_m": 0.005771261036433106,
+        "apex_error_3d_m": 0.006438896514922692,
+        "hold_contact_fraction": 1.0,
+        "recontact_before_return_to_release_height": false,
+        "ball_body_contact_until_return": false
+      },
+      "arm_passed": true,
+      "combined_passed": true,
+      "self_collision": true,
+      "ball_free": true,
+      "fixed_torso": true,
+      "source": "inverse kinematics + inverse dynamics feedforward + torque-limited feedback; not RL",
+      "gain": 1.0,
+      "stretch": 1.0,
+      "opening_delay_s": -0.01,
+      "target_xy_m": [
+        0.375,
+        0.05
+      ],
+      "max_arm_body_penetration_m": 0.0,
+      "collision_pairs": {},
+      "arm_speed_peak_rad_s": [
+        2.316979537913137,
+        1.8643540325707988,
+        0.26644802866742917,
+        13.614325625447863,
+        1.6248708241331242,
+        0.9126873735158516,
+        11.438122212600206
+      ],
+      "arm_speed_limit_ratio": 0.8952952660222879,
+      "arm_requested_torque_peak_nm": [
+        26.93075872256942,
+        8.931598885080017,
+        2.7590545826547372,
+        23.810393006536824,
+        0.4503664548127325,
+        0.3075810013395187,
+        4.24901482090077
+      ],
+      "arm_saturation_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "minimum_joint_margin_rad": [
+        2.7345326443236515,
+        0.1034949693681914,
+        2.2283445796734345,
+        0.8085922517945202,
+        1.0895349676597703,
+        1.5756007538738175,
+        1.2860946537329334
+      ],
+      "warnings": 0,
+      "elapsed_s": 29.193913459777832,
+      "feedforward_peak_nm": [
+        26.48056445846509,
+        8.94783781962559,
+        2.5067813436809074,
+        22.918728674053764,
+        0.4457486202645544,
+        0.1453510245627161,
+        4.446287779337588
+      ],
+      "torque_limits_nm": [
+        60.0,
+        60.0,
+        24.0,
+        24.0,
+        24.0,
+        6.0,
+        6.0
+      ],
+      "hardware_validated": false,
+      "model_sha256": "664cce18d12b57e9b2f9a840482764335031417491e096e5266414747ee86f4f",
+      "arm_tracking_max_rad": [
+        0.00034324292365055936,
+        0.0005301681710203482,
+        0.003167529396505997,
+        0.0016702007893701805,
+        0.01569358782067254,
+        0.004653838143124443,
+        0.01022675821297897
+      ],
+      "reference_id": "rise_aim_1",
+      "perturbation": {
+        "opening_mode": "maxrate"
+      },
+      "target_center_m": [
+        0.375,
+        0.05,
+        1.35
+      ],
+      "target_type": "apex",
+      "natural_posture": {
+        "upper_arm_max_angle_deg": 9.985796776194055,
+        "elbow_max_outward_m": 0.0370953145618233,
+        "wrist_max_bend_deg": 19.01319633299835,
+        "passed": true
+      },
+      "old_40cm_task_passed": false,
+      "runner_sha256": "121e45790abdf78dc79b06d3341dd409d7dfbddee4e41a8d658896b9afd3b3df",
+      "retraction": {
+        "start_s": 4.3769230769230765,
+        "duration_s": 0.3
+      },
+      "hand_motion": {
+        "start_height_m": 1.005019531449594,
+        "maximum_height_m": 1.1052070635917972,
+        "maximum_rise_m": 0.10018753214220322,
+        "release_height_m": 1.058415461431926,
+        "planned_distance_m": 0.14,
+        "peak_before_release_m": 1.058415461431926
+      },
+      "right_arm_passed": true,
+      "right_arm_speed_peak_rad_s": [
+        3.1875891840316344,
+        1.229626568321409,
+        0.9853772241169056,
+        6.161016186628775,
+        0.8172104600724717,
+        1.2834339858534576,
+        2.7104590549253404
+      ],
+      "right_arm_speed_limit_ratio": 0.39222247891905365,
+      "right_arm_requested_torque_peak_nm": [
+        13.653669889570299,
+        2.109673177051392,
+        3.4495538017607283,
+        5.141710955117246,
+        0.7591509360213026,
+        1.1209229532605245,
+        1.5350738581139936
+      ],
+      "right_arm_saturation_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "right_minimum_joint_margin_rad": [
+        2.1945619880969707,
+        0.08726646259971647,
+        2.229465119158228,
+        0.8569820978185007,
+        1.9923742119209231,
+        1.4645879556258143,
+        0.4855745561916096
+      ],
+      "interarm_contact": false,
+      "interarm_collision_pairs": {},
+      "release_event": {
+        "separation_start_s": 4.331625000001242,
+        "confirmation_s": 4.3517500000011955,
+        "ball_position_m": [
+          0.3818336007722731,
+          0.04877639646425788,
+          1.1134279618104053
+        ],
+        "ball_velocity_m_s": [
+          -0.017903884946499825,
+          0.0060200927224794195,
+          2.1811580588271138
+        ]
+      },
+      "right_plan": {
+        "actual_release_confirmation_s": 4.3517500000011955,
+        "planner_available_s": 4.401750000001195,
+        "planning_latency_s": 0.05,
+        "planned_hit_s": 4.680852077602981,
+        "predicted_ball_position_m": [
+          0.3759413950392367,
+          0.05075762148658124,
+          1.2999999999999998
+        ],
+        "blade_center_target_m": [
+          0.3512423948818208,
+          0.05075762148658124,
+          1.2999999999999998
+        ],
+        "blade_speed_m_s": 1.0,
+        "strike_height_m": 1.3,
+        "max_ik_error_m_rad": 1.7060325233148223e-12,
+        "max_joint_speed_rad_s": [
+          3.1849544911375736,
+          1.22746451121219,
+          0.9824653648774555,
+          6.1540756201241456,
+          0.586523851891591,
+          1.261674794556004,
+          2.685905165218154
+        ],
+        "planning_uses": "live ball position and velocity at actual separation confirmation; no recorded future ball trajectory",
+        "swing_type": "joint quintic with bounded-duration search and short braking follow-through",
+        "movement_start_s": 4.460852077602981,
+        "pre_hit_duration_s": 0.22,
+        "braking_duration_s": 0.14,
+        "planning_wall_s": 0.023854244966059923
+      },
+      "hit": {
+        "time_s": 4.680875000000428,
+        "ball_position_m": [
+          0.37594098463922276,
+          0.050757759481548,
+          1.299774195265624
+        ],
+        "ball_velocity_before_m_s": [
+          -0.017903884946499825,
+          0.0060200927224794195,
+          -1.0463319411728862
+        ],
+        "contact_position_m": [
+          0.3559870095705764,
+          0.050761379250702655,
+          1.2997729081131424
+        ],
+        "contact_radius_on_blade_m": 0.00020569134086726443,
+        "ball_velocity_after_m_s": [
+          1.1075717361711814,
+          0.003189459941988053,
+          -0.7411127556074004
+        ],
+        "normal_impulse_ns": 0.0030418923044295055,
+        "normal_force_peak_n": 0.8751081570287369,
+        "planned_time_error_s": 2.2922397447722176e-05,
+        "verified": true
+      },
+      "hit_verified": true,
+      "ready_pose": {
+        "height_m": 1.3,
+        "handle_roll_deg": 30,
+        "blade_rotation": [
+          [
+            1.1102230246251565e-16,
+            -1.0,
+            0.0
+          ],
+          [
+            0.8660254037844387,
+            1.1102230246251565e-16,
+            -0.5
+          ],
+          [
+            0.5,
+            1.1102230246251565e-16,
+            0.8660254037844388
+          ]
+        ],
+        "ready_position_m": [
+          0.27,
+          0.05,
+          1.3
+        ],
+        "q_ready": [
+          -0.3233814758323473,
+          -0.11234892601008732,
+          0.5432121658646216,
+          -0.09165959518433461,
+          0.6972868531290368,
+          -0.013511803759507997,
+          0.9000687064886553
+        ],
+        "position_orientation_error": 3.5498391998600006e-11,
+        "penetration_m": 0.0,
+        "collision_pairs": {},
+        "joint_margin_rad": 0.1796153886098038,
+        "score": 0.1310417490499653,
+        "passed": true
+      },
+      "right_strike_enabled": true,
+      "right_joint_control_ownership": "right seven motors only; left and hand retain frozen toss controller",
+      "task_definition": "apex at protocol target; horizontal radius 3 cm, height tolerance 2 cm; minimize left hand elevation with natural arm posture",
+      "release_phase": {
+        "policy": "hold during descent; open only after measured upward motion",
+        "opening_mode": "maxrate",
+        "rise_confirmed_s": 4.272125000001381,
+        "rise_velocity_m_s": 0.10465044662488765,
+        "first_open_command_s": 4.280000000001363,
+        "pre_rise_command_change_rad": 0.0,
+        "relative_ball_travel_before_rise_m": 9.960674008796062e-05,
+        "relative_ball_travel_before_release_m": 0.0020702646298100128,
+        "actual_release_after_rise_s": 0.05949999999986133,
+        "hardware_roll_off_validated": false
+      }
+    },
+    {
+      "id": "rise_aim_2",
+      "physics_dt_s": 0.000125,
+      "metrics": {
+        "held": true,
+        "hold_drift_m": 5.359758455618934e-05,
+        "released": true,
+        "passed": true,
+        "initial_penetration_m": [
+          0.00025195286097458996,
+          1.4670829903960923e-05
+        ],
+        "spin_used_for_acceptance": false,
+        "release_s": 4.331500000001243,
+        "release_position_m": [
+          0.38409308038439216,
+          0.04769738106201259,
+          1.0672847263502054
+        ],
+        "release_velocity_m_s": [
+          0.0356769332287078,
+          -0.020649780126288323,
+          2.380120647615254
+        ],
+        "rise_m": 0.28858591425435365,
+        "apex_s": 4.574121880491524,
+        "apex_position_m": [
+          0.39274908501445904,
+          0.04268729257605186,
+          1.355870640604559
+        ],
+        "apex_horizontal_error_m": 0.01919650251266519,
+        "flight_horizontal_drift_m": 0.010001370045793503,
+        "horizontal_speed_m_s": 0.041222044877343565,
+        "angle_deg": 0.9922241072153674,
+        "vertical_angle_deg": 0.9922241072153674,
+        "spin_rad_s": 5.530453502851034,
+        "recontact": false,
+        "penetration": false,
+        "ball_penetration_max_m": 0.0007716303775223178,
+        "self_penetration_max_m": 0.0003584696788733077,
+        "descending_20cm": {
+          "time_s": 4.7224203691301545,
+          "position_m": [
+            0.43911934452332496,
+            0.03993281607084628,
+            1.2672847263502054
+          ],
+          "horizontal_error_m": 0.0649048421488278,
+          "recontact_before_crossing": false
+        },
+        "apex_height_error_m": 0.0058706406045589965,
+        "apex_error_3d_m": 0.0200741159164397,
+        "hold_contact_fraction": 1.0,
+        "recontact_before_return_to_release_height": false,
+        "ball_body_contact_until_return": false
+      },
+      "arm_passed": true,
+      "combined_passed": true,
+      "self_collision": true,
+      "ball_free": true,
+      "fixed_torso": true,
+      "source": "inverse kinematics + inverse dynamics feedforward + torque-limited feedback; not RL",
+      "gain": 1.0,
+      "stretch": 1.0,
+      "opening_delay_s": -0.01,
+      "target_xy_m": [
+        0.375,
+        0.05
+      ],
+      "max_arm_body_penetration_m": 0.0,
+      "collision_pairs": {},
+      "arm_speed_peak_rad_s": [
+        2.1892755315526595,
+        1.7823843816870681,
+        0.27290510557745956,
+        13.424243906701124,
+        1.646407200212362,
+        0.9127833264698842,
+        11.446777779421838
+      ],
+      "arm_speed_limit_ratio": 0.8959727625427929,
+      "arm_requested_torque_peak_nm": [
+        27.9653074324815,
+        9.387551409527415,
+        2.8014664029326215,
+        23.947713021062512,
+        0.44844723564131744,
+        0.3111678014593567,
+        4.2600644556171945
+      ],
+      "arm_saturation_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "minimum_joint_margin_rad": [
+        2.7345349340445266,
+        0.10349620981424139,
+        2.2283445796734345,
+        0.8199073129972603,
+        1.0888744119133336,
+        1.5761986919866613,
+        1.2860950536438496
+      ],
+      "warnings": 0,
+      "elapsed_s": 29.559804677963257,
+      "feedforward_peak_nm": [
+        27.507741813397367,
+        9.40407956959756,
+        2.5477667753395234,
+        23.066843992791043,
+        0.4436609905261921,
+        0.14802995270474195,
+        4.4585941487328435
+      ],
+      "torque_limits_nm": [
+        60.0,
+        60.0,
+        24.0,
+        24.0,
+        24.0,
+        6.0,
+        6.0
+      ],
+      "hardware_validated": false,
+      "model_sha256": "664cce18d12b57e9b2f9a840482764335031417491e096e5266414747ee86f4f",
+      "arm_tracking_max_rad": [
+        0.00035261801112355246,
+        0.000537087102850331,
+        0.0032065330750574716,
+        0.0016403887818768632,
+        0.015825129519556835,
+        0.004589067503386182,
+        0.010169802689768748
+      ],
+      "reference_id": "rise_aim_2",
+      "perturbation": {
+        "opening_mode": "maxrate"
+      },
+      "target_center_m": [
+        0.375,
+        0.05,
+        1.35
+      ],
+      "target_type": "apex",
+      "natural_posture": {
+        "upper_arm_max_angle_deg": 9.985796927324818,
+        "elbow_max_outward_m": 0.03560509561416303,
+        "wrist_max_bend_deg": 19.013196332998387,
+        "passed": true
+      },
+      "old_40cm_task_passed": false,
+      "runner_sha256": "121e45790abdf78dc79b06d3341dd409d7dfbddee4e41a8d658896b9afd3b3df",
+      "retraction": {
+        "start_s": 4.3769230769230765,
+        "duration_s": 0.3
+      },
+      "hand_motion": {
+        "start_height_m": 1.005019531449594,
+        "maximum_height_m": 1.1052056586791745,
+        "maximum_rise_m": 0.10018612722958053,
+        "release_height_m": 1.0581383117377159,
+        "planned_distance_m": 0.14,
+        "peak_before_release_m": 1.0581383117377159
+      },
+      "right_arm_passed": true,
+      "right_arm_speed_peak_rad_s": [
+        3.064576174784515,
+        1.8355538249559575,
+        1.5244453580773947,
+        6.825320858642025,
+        1.94184408535562,
+        1.606522912924241,
+        3.495926356955722
+      ],
+      "right_arm_speed_limit_ratio": 0.4345134285484391,
+      "right_arm_requested_torque_peak_nm": [
+        14.142922452633577,
+        4.645507372729046,
+        3.6769857847941396,
+        4.980182361816186,
+        0.7166746604942111,
+        1.1209229532605245,
+        1.557051746312134
+      ],
+      "right_arm_saturation_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "right_minimum_joint_margin_rad": [
+        2.0860043171071476,
+        0.08726646259971647,
+        2.0966511590164925,
+        0.8679362148430627,
+        1.8079399338719522,
+        1.350800075918416,
+        0.4561781539246961
+      ],
+      "interarm_contact": false,
+      "interarm_collision_pairs": {},
+      "release_event": {
+        "separation_start_s": 4.331500000001243,
+        "confirmation_s": 4.351625000001196,
+        "ball_position_m": [
+          0.38481107866561753,
+          0.04728180423697119,
+          1.113185713602212
+        ],
+        "ball_velocity_m_s": [
+          0.0356769332287078,
+          -0.020649780126288323,
+          2.182694397615221
+        ]
+      },
+      "right_plan": {
+        "actual_release_confirmation_s": 4.351625000001196,
+        "planner_available_s": 4.401625000001196,
+        "planning_latency_s": 0.05,
+        "planned_hit_s": 4.680978611835945,
+        "predicted_ball_position_m": [
+          0.39656140548367963,
+          0.040480724568784696,
+          1.3000000000000003
+        ],
+        "blade_center_target_m": [
+          0.37186240532626375,
+          0.040480724568784696,
+          1.3000000000000003
+        ],
+        "blade_speed_m_s": 1.0,
+        "strike_height_m": 1.3,
+        "max_ik_error_m_rad": 1.287364651778823e-10,
+        "max_joint_speed_rad_s": [
+          3.0652635353713586,
+          1.8299863875542823,
+          1.5205599310050355,
+          6.8204723504373455,
+          1.9409890530549248,
+          1.603568502035833,
+          3.47286404856785
+        ],
+        "planning_uses": "live ball position and velocity at actual separation confirmation; no recorded future ball trajectory",
+        "swing_type": "joint quintic with bounded-duration search and short braking follow-through",
+        "movement_start_s": 4.460978611835945,
+        "pre_hit_duration_s": 0.22,
+        "braking_duration_s": 0.14,
+        "planning_wall_s": 0.0379260559566319
+      },
+      "hit": {
+        "time_s": 4.681000000000428,
+        "ball_position_m": [
+          0.39656216854778437,
+          0.040480282907877516,
+          1.2997756292542209
+        ],
+        "ball_velocity_before_m_s": [
+          0.0356769332287078,
+          -0.020649780126288323,
+          -1.0472481023847793
+        ],
+        "contact_position_m": [
+          0.37660731661498986,
+          0.04048614149724171,
+          1.29977291303626
+        ],
+        "contact_radius_on_blade_m": 0.00020837548350301598,
+        "ball_velocity_after_m_s": [
+          1.0898875651655882,
+          -0.012809878252506332,
+          -0.7468008952813213
+        ],
+        "normal_impulse_ns": 0.0028493577242242993,
+        "normal_force_peak_n": 0.8283930793670523,
+        "planned_time_error_s": 2.1388164483049366e-05,
+        "verified": true
+      },
+      "hit_verified": true,
+      "ready_pose": {
+        "height_m": 1.3,
+        "handle_roll_deg": 30,
+        "blade_rotation": [
+          [
+            1.1102230246251565e-16,
+            -1.0,
+            0.0
+          ],
+          [
+            0.8660254037844387,
+            1.1102230246251565e-16,
+            -0.5
+          ],
+          [
+            0.5,
+            1.1102230246251565e-16,
+            0.8660254037844388
+          ]
+        ],
+        "ready_position_m": [
+          0.27,
+          0.05,
+          1.3
+        ],
+        "q_ready": [
+          -0.3233814758323473,
+          -0.11234892601008732,
+          0.5432121658646216,
+          -0.09165959518433461,
+          0.6972868531290368,
+          -0.013511803759507997,
+          0.9000687064886553
+        ],
+        "position_orientation_error": 3.5498391998600006e-11,
+        "penetration_m": 0.0,
+        "collision_pairs": {},
+        "joint_margin_rad": 0.1796153886098038,
+        "score": 0.1310417490499653,
+        "passed": true
+      },
+      "right_strike_enabled": true,
+      "right_joint_control_ownership": "right seven motors only; left and hand retain frozen toss controller",
+      "task_definition": "apex at protocol target; horizontal radius 3 cm, height tolerance 2 cm; minimize left hand elevation with natural arm posture",
+      "release_phase": {
+        "policy": "hold during descent; open only after measured upward motion",
+        "opening_mode": "maxrate",
+        "rise_confirmed_s": 4.272125000001381,
+        "rise_velocity_m_s": 0.1046836016111996,
+        "first_open_command_s": 4.280000000001363,
+        "pre_rise_command_change_rad": 0.0,
+        "relative_ball_travel_before_rise_m": 9.959158007375401e-05,
+        "relative_ball_travel_before_release_m": 0.0020389429043680043,
+        "actual_release_after_rise_s": 0.05937499999986162,
+        "hardware_roll_off_validated": false
+      }
+    }
+  ],
+  "independent": {
+    "count": 8,
+    "passed": 8,
+    "blade_hits": 8,
+    "interarm_contacts": 0,
+    "pre_rise_open_command_max_rad": 0.0
+  },
+  "paired_precision": {
+    "apex_height_spread_m": 0.0011884698115205428,
+    "release_time_spread_s": 0.0001250000016943531,
+    "hit_time_spread_s": 0.0014374999996267235,
+    "trajectory_spread_until_apex_m": 0.002125707607442001,
+    "post_hit_velocity_spread_m_s": 0.009923084187039832,
+    "limits": {
+      "apex_height_spread_m": 0.002,
+      "release_time_spread_s": 0.002,
+      "hit_time_spread_s": 0.002,
+      "trajectory_spread_until_apex_m": 0.005,
+      "post_hit_velocity_spread_m_s": 0.1
+    },
+    "failed": [],
+    "passed": true
+  },
+  "old_relative_travel_before_rise_m": 0.00487806598880953,
+  "new_relative_travel_before_rise_m": 9.960674008796062e-05,
+  "release_gate": "measured positive palm vertical velocity for 2ms after descent; fingers hold until next 50Hz update",
+  "small_perturbations_only": true,
+  "hardware_roll_off_validated": false,
+  "table_serve_validated": false,
+  "rl": false
+}

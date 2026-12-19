@@ -1,0 +1,728 @@
+{
+  "S_smoke_A": {
+    "frames": 38401,
+    "tx": 481,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 21600,
+    "gate_lift": 21600,
+    "failures": [],
+    "feet_max_mm": 7.5894900883910275,
+    "forecast_mm": 3.7380238850162395,
+    "supported_contact_check": true
+  },
+  "T_smoke_A": {
+    "frames": 38401,
+    "tx": 481,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 21600,
+    "gate_lift": 21600,
+    "failures": [],
+    "feet_max_mm": 7.775538851091746,
+    "forecast_mm": 3.595301217907202,
+    "supported_contact_check": true
+  },
+  "S_smoke_B": {
+    "frames": 37561,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20880,
+    "gate_lift": 20760,
+    "failures": [],
+    "feet_max_mm": 7.482726399079743,
+    "forecast_mm": 4.239351171247303,
+    "supported_contact_check": true
+  },
+  "T_smoke_B": {
+    "frames": 37553,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20752,
+    "failures": [],
+    "feet_max_mm": 7.330306279730532,
+    "forecast_mm": 4.015640152597708,
+    "supported_contact_check": true
+  },
+  "S_p00_B": {
+    "frames": 37561,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20880,
+    "gate_lift": 20760,
+    "failures": [],
+    "feet_max_mm": 7.62801507539483,
+    "forecast_mm": 4.305921841340255,
+    "supported_contact_check": true
+  },
+  "T_p00_B": {
+    "frames": 37561,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20760,
+    "failures": [],
+    "feet_max_mm": 7.531633067412546,
+    "forecast_mm": 4.1489288510507585,
+    "supported_contact_check": true
+  },
+  "S_p01_B": {
+    "frames": 37513,
+    "tx": 469,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20712,
+    "failures": [],
+    "feet_max_mm": 7.5566250948267575,
+    "forecast_mm": 4.061725337772162,
+    "supported_contact_check": true
+  },
+  "T_p01_B": {
+    "frames": 37569,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20880,
+    "gate_lift": 20768,
+    "failures": [],
+    "feet_max_mm": 7.507390743347978,
+    "forecast_mm": 4.235609296779231,
+    "supported_contact_check": true
+  },
+  "S_p02_B": {
+    "frames": 37569,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20880,
+    "gate_lift": 20768,
+    "failures": [],
+    "feet_max_mm": 7.421963204267131,
+    "forecast_mm": 4.2500335108980885,
+    "supported_contact_check": true
+  },
+  "T_p02_B": {
+    "frames": 37521,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20720,
+    "failures": [],
+    "feet_max_mm": 7.554743469763715,
+    "forecast_mm": 4.131786288328368,
+    "supported_contact_check": true
+  },
+  "S_p03_B": {
+    "frames": 37505,
+    "tx": 469,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20704,
+    "failures": [],
+    "feet_max_mm": 7.473414906782293,
+    "forecast_mm": 4.288434269136548,
+    "supported_contact_check": true
+  },
+  "T_p03_B": {
+    "frames": 37505,
+    "tx": 469,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20704,
+    "failures": [],
+    "feet_max_mm": 7.6882403646400785,
+    "forecast_mm": 4.264389171074426,
+    "supported_contact_check": true
+  },
+  "S_p05_B": {
+    "frames": 37537,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20736,
+    "failures": [],
+    "feet_max_mm": 7.709486006409925,
+    "forecast_mm": 4.192672432468622,
+    "supported_contact_check": true
+  },
+  "T_p05_B": {
+    "frames": 37561,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20880,
+    "gate_lift": 20760,
+    "failures": [],
+    "feet_max_mm": 7.257425539602087,
+    "forecast_mm": 3.9872521293539585,
+    "supported_contact_check": true
+  },
+  "S_p06_B": {
+    "frames": 37569,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20880,
+    "gate_lift": 20768,
+    "failures": [],
+    "feet_max_mm": 7.184397227098008,
+    "forecast_mm": 4.080661686598168,
+    "supported_contact_check": true
+  },
+  "T_p06_B": {
+    "frames": 37505,
+    "tx": 469,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20704,
+    "failures": [],
+    "feet_max_mm": 7.081389873383966,
+    "forecast_mm": 4.206216671438405,
+    "supported_contact_check": true
+  },
+  "S_p07_B": {
+    "frames": 37505,
+    "tx": 469,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20704,
+    "failures": [],
+    "feet_max_mm": 7.32901153924336,
+    "forecast_mm": 4.071571023546613,
+    "supported_contact_check": true
+  },
+  "T_p07_B": {
+    "frames": 37561,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20880,
+    "gate_lift": 20760,
+    "failures": [],
+    "feet_max_mm": 7.594037677978632,
+    "forecast_mm": 4.1665871188115595,
+    "supported_contact_check": true
+  },
+  "S_p08_B": {
+    "frames": 37497,
+    "tx": 469,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20696,
+    "failures": [],
+    "feet_max_mm": 7.281495074851164,
+    "forecast_mm": 4.328396749276944,
+    "supported_contact_check": true
+  },
+  "T_p08_B": {
+    "frames": 37561,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20880,
+    "gate_lift": 20760,
+    "failures": [],
+    "feet_max_mm": 7.330364110516303,
+    "forecast_mm": 3.9586555664889436,
+    "supported_contact_check": true
+  },
+  "S_p09_B": {
+    "frames": 11345,
+    "tx": 142,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": null,
+    "gate_lift": null,
+    "failures": [
+      "W_rest"
+    ],
+    "feet_max_mm": 1.7150302679433227,
+    "forecast_mm": 58.221958264945634,
+    "supported_contact_check": true
+  },
+  "T_p09_B": {
+    "frames": 37481,
+    "tx": 469,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20720,
+    "gate_lift": 20680,
+    "failures": [],
+    "feet_max_mm": 7.264350712373572,
+    "forecast_mm": 3.8751687779291926,
+    "supported_contact_check": true
+  },
+  "S_p10_B": {
+    "frames": 11345,
+    "tx": 142,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": null,
+    "gate_lift": null,
+    "failures": [
+      "W_rest"
+    ],
+    "feet_max_mm": 1.7150302679433227,
+    "forecast_mm": 58.221958264945634,
+    "supported_contact_check": true
+  },
+  "T_p10_B": {
+    "frames": 37561,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20760,
+    "failures": [],
+    "feet_max_mm": 7.177607592319093,
+    "forecast_mm": 3.9871535807922225,
+    "supported_contact_check": true
+  },
+  "S_p11_B": {
+    "frames": 11345,
+    "tx": 142,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": null,
+    "gate_lift": null,
+    "failures": [
+      "W_rest"
+    ],
+    "feet_max_mm": 1.7150302679433227,
+    "forecast_mm": 58.221958264945634,
+    "supported_contact_check": true
+  },
+  "T_p11_B": {
+    "frames": 37553,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20752,
+    "failures": [],
+    "feet_max_mm": 7.0094637541590625,
+    "forecast_mm": 4.231167259912248,
+    "supported_contact_check": true
+  },
+  "S_p12_B": {
+    "frames": 11345,
+    "tx": 142,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": null,
+    "gate_lift": null,
+    "failures": [
+      "W_rest"
+    ],
+    "feet_max_mm": 1.7150302679433227,
+    "forecast_mm": 58.221958264945634,
+    "supported_contact_check": true
+  },
+  "T_p12_B": {
+    "frames": 37561,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20880,
+    "gate_lift": 20760,
+    "failures": [],
+    "feet_max_mm": 6.907236772474914,
+    "forecast_mm": 3.9861048663885206,
+    "supported_contact_check": true
+  },
+  "S_p13_B": {
+    "frames": 11345,
+    "tx": 142,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": null,
+    "gate_lift": null,
+    "failures": [
+      "W_rest"
+    ],
+    "feet_max_mm": 1.7150302679433227,
+    "forecast_mm": 58.221958264945634,
+    "supported_contact_check": true
+  },
+  "T_p13_B": {
+    "frames": 37561,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20880,
+    "gate_lift": 20760,
+    "failures": [],
+    "feet_max_mm": 7.17684971849128,
+    "forecast_mm": 4.616019399089043,
+    "supported_contact_check": true
+  },
+  "S_p14_B": {
+    "failures": [
+      "K_ik"
+    ]
+  },
+  "T_p14_B": {
+    "failures": [
+      "K_ik"
+    ]
+  },
+  "S_p15_B": {
+    "frames": 37497,
+    "tx": 469,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20696,
+    "failures": [],
+    "feet_max_mm": 7.758297479140583,
+    "forecast_mm": 4.0449033597893,
+    "supported_contact_check": true
+  },
+  "T_p15_B": {
+    "frames": 37585,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20880,
+    "gate_lift": 20784,
+    "failures": [],
+    "feet_max_mm": 7.129105218929179,
+    "forecast_mm": 4.152174800713341,
+    "supported_contact_check": true
+  },
+  "S_p16_B": {
+    "frames": 11345,
+    "tx": 142,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": null,
+    "gate_lift": null,
+    "failures": [
+      "W_rest"
+    ],
+    "feet_max_mm": 1.7150302679433227,
+    "forecast_mm": 58.221958264945634,
+    "supported_contact_check": true
+  },
+  "T_p16_B": {
+    "frames": 37545,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20744,
+    "failures": [],
+    "feet_max_mm": 6.9031973376659925,
+    "forecast_mm": 3.88449539513115,
+    "supported_contact_check": true
+  },
+  "S_p17_B": {
+    "frames": 37561,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20880,
+    "gate_lift": 20760,
+    "failures": [],
+    "feet_max_mm": 7.276680226860892,
+    "forecast_mm": 3.8716609862824445,
+    "supported_contact_check": true
+  },
+  "T_p17_B": {
+    "frames": 37465,
+    "tx": 469,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20720,
+    "gate_lift": 20664,
+    "failures": [],
+    "feet_max_mm": 7.519840904810521,
+    "forecast_mm": 4.2539206179575695,
+    "supported_contact_check": true
+  },
+  "S_p18_B": {
+    "frames": 37521,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20720,
+    "failures": [],
+    "feet_max_mm": 6.780937921569825,
+    "forecast_mm": 4.131091488464637,
+    "supported_contact_check": true
+  },
+  "T_p18_B": {
+    "frames": 37513,
+    "tx": 469,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20712,
+    "failures": [],
+    "feet_max_mm": 7.143076601738031,
+    "forecast_mm": 4.00700386188908,
+    "supported_contact_check": true
+  },
+  "S_n0_B": {
+    "frames": 11345,
+    "tx": 142,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": null,
+    "gate_lift": null,
+    "failures": [
+      "W_rest"
+    ],
+    "feet_max_mm": 1.7150302679433227,
+    "forecast_mm": 58.221958264945634,
+    "supported_contact_check": true
+  },
+  "T_n0_B": {
+    "frames": 37513,
+    "tx": 469,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20712,
+    "failures": [],
+    "feet_max_mm": 7.4654558326232205,
+    "forecast_mm": 4.341761980229002,
+    "supported_contact_check": true
+  },
+  "S_n1_B": {
+    "frames": 11345,
+    "tx": 142,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": null,
+    "gate_lift": null,
+    "failures": [
+      "W_rest"
+    ],
+    "feet_max_mm": 1.7150302679433227,
+    "forecast_mm": 58.221958264945634,
+    "supported_contact_check": true
+  },
+  "T_n1_B": {
+    "frames": 37617,
+    "tx": 471,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20880,
+    "gate_lift": 20816,
+    "failures": [],
+    "feet_max_mm": 7.068153627350026,
+    "forecast_mm": 3.9664771562528487,
+    "supported_contact_check": true
+  },
+  "S_n2_B": {
+    "frames": 37497,
+    "tx": 469,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20696,
+    "failures": [],
+    "feet_max_mm": 7.130527894543432,
+    "forecast_mm": 4.032491205476042,
+    "supported_contact_check": true
+  },
+  "T_n2_B": {
+    "frames": 37513,
+    "tx": 469,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20712,
+    "failures": [],
+    "feet_max_mm": 7.362047511864195,
+    "forecast_mm": 4.330884542146388,
+    "supported_contact_check": true
+  },
+  "S_n3_B": {
+    "frames": 37569,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20880,
+    "gate_lift": 20768,
+    "failures": [],
+    "feet_max_mm": 7.658896814994652,
+    "forecast_mm": 4.059582282238594,
+    "supported_contact_check": true
+  },
+  "T_n3_B": {
+    "frames": 37545,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20744,
+    "failures": [],
+    "feet_max_mm": 7.355054197039427,
+    "forecast_mm": 4.023482175890078,
+    "supported_contact_check": true
+  },
+  "S_n4_B": {
+    "frames": 11345,
+    "tx": 142,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": null,
+    "gate_lift": null,
+    "failures": [
+      "W_rest"
+    ],
+    "feet_max_mm": 1.7150302679433227,
+    "forecast_mm": 58.221958264945634,
+    "supported_contact_check": true
+  },
+  "T_n4_B": {
+    "frames": 37561,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20880,
+    "gate_lift": 20760,
+    "failures": [],
+    "feet_max_mm": 7.324822191467839,
+    "forecast_mm": 4.016232085360905,
+    "supported_contact_check": true
+  },
+  "S_n5_B": {
+    "frames": 11345,
+    "tx": 142,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": null,
+    "gate_lift": null,
+    "failures": [
+      "W_rest"
+    ],
+    "feet_max_mm": 1.7150302679433227,
+    "forecast_mm": 58.221958264945634,
+    "supported_contact_check": true
+  },
+  "T_n5_B": {
+    "frames": 37553,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20752,
+    "failures": [],
+    "feet_max_mm": 7.268743848486109,
+    "forecast_mm": 4.203203140799911,
+    "supported_contact_check": true
+  },
+  "S_dxp_B": {
+    "frames": 37545,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20744,
+    "failures": [],
+    "feet_max_mm": 7.8748751621151705,
+    "forecast_mm": 4.211205306529638,
+    "supported_contact_check": true
+  },
+  "T_dxp_B": {
+    "frames": 37577,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20880,
+    "gate_lift": 20776,
+    "failures": [],
+    "feet_max_mm": 7.474264193990179,
+    "forecast_mm": 4.346333012268629,
+    "supported_contact_check": true
+  },
+  "S_dxm_B": {
+    "frames": 37561,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20880,
+    "gate_lift": 20760,
+    "failures": [],
+    "feet_max_mm": 7.3015555097141,
+    "forecast_mm": 4.12137033229314,
+    "supported_contact_check": true
+  },
+  "T_dxm_B": {
+    "frames": 37505,
+    "tx": 469,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20704,
+    "failures": [],
+    "feet_max_mm": 7.481041762281549,
+    "forecast_mm": 4.173711285525223,
+    "supported_contact_check": true
+  },
+  "S_dyp_B": {
+    "frames": 37497,
+    "tx": 469,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20696,
+    "failures": [],
+    "feet_max_mm": 7.147783616299084,
+    "forecast_mm": 3.998409914233097,
+    "supported_contact_check": true
+  },
+  "T_dyp_B": {
+    "frames": 37505,
+    "tx": 469,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20800,
+    "gate_lift": 20704,
+    "failures": [],
+    "feet_max_mm": 7.484206116548843,
+    "forecast_mm": 4.126044066470454,
+    "supported_contact_check": true
+  },
+  "S_dym_B": {
+    "frames": 37561,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20880,
+    "gate_lift": 20760,
+    "failures": [],
+    "feet_max_mm": 7.258460107218776,
+    "forecast_mm": 4.002567101681752,
+    "supported_contact_check": true
+  },
+  "T_dym_B": {
+    "frames": 37561,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20880,
+    "gate_lift": 20760,
+    "failures": [],
+    "feet_max_mm": 7.148859367632512,
+    "forecast_mm": 4.24961210067542,
+    "supported_contact_check": true
+  }
+}

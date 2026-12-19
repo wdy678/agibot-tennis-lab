@@ -1,0 +1,26 @@
+{
+  "source_id": "rise_aim_1",
+  "source_npz_sha256": "d687bd415c2db600093c98ec40964edc682eddbae64a8705bd7aada0bcc12bd9",
+  "original_episode_arrays_bitwise_equal": {
+    "qpos": true,
+    "q0": true,
+    "command": true,
+    "dense": true,
+    "arm": true,
+    "right": true
+  },
+  "events": {
+    "release_s": 4.331625000001242,
+    "open_s": 4.280000000001363,
+    "hit_s": 4.680875000000428
+  },
+  "control_capture_shape": [
+    5300,
+    99
+  ],
+  "controller_hz": 1000,
+  "simulation_dt_s": 0.000125,
+  "model_sha256": "664cce18d12b57e9b2f9a840482764335031417491e096e5266414747ee86f4f",
+  "source_controller_sha256": "e93bcf93bf274629c08a251a0352f1cc25af7e32ba159193f198f80bc061e062",
+  "hardware_validated": false
+}

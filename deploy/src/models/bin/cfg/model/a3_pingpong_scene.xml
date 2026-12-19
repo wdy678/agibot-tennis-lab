@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- Full table-tennis scene: A3 robot with the pingpong racket end-effector,
+     plus a regulation table and ball. Load this instead of a3_pingpong.xml when
+     the table and ball should be present.
+
+     a3_pingpong_body.xml is included first, so the robot's free joint and 31
+     actuated joints keep qpos[0:38] exactly as in the deploy model, and the
+     ball's free joint lands at qpos[38:45]. Anything indexing robot joints by
+     offset therefore behaves identically in both files. -->
+<mujoco model="A3T2.5_pingpong_scene">
+  <include file="a3_pingpong_body.xml" />
+  <include file="pingpong_table.xml" />
+
+  <!-- Overrides the body file's 1 ms step (a later <option> wins on include
+       merge). A 2.7 g ball on a stiff, barely-damped contact is unstable at
+       1 ms: the solver injects energy and the ball gains speed off the table.
+       0.25 ms is the coarsest step measured to stay stable with sub-millimetre
+       penetration. Costs about 4x realtime instead of 16x on this machine.
+       The deploy entry a3_pingpong.xml keeps 1 ms since it has no ball. -->
+  <option timestep="0.00025" />
+
+  <!-- The offscreen framebuffer defaults to 640x480, which caps mujoco.Renderer.
+       Raised here so scripts can grab 720p stills; merges with the body file's
+       <global azimuth/elevation>. -->
+  <visual>
+    <global offwidth="1280" offheight="720" />
+  </visual>
+  <keyframe>
+    <!-- Robot numbers are copied from the deploy 'stand' keyframe; the trailing
+         7 values are the ball pose (0.40 0.08 1.42, identity quat). -->
+    <key name="stand"
+         qpos="0 0 1.06839 1 0 0 0 0 0 0 0 0 0.20 0.15 0 0.30 0 0 0 0.20 -0.15 0 0.30 0 0 0 -0.15 0 0 0.30 -0.15 0 -0.15 0 0 0.30 -0.15 0 0.40 0.08 1.42 1 0 0 0"
+         qvel="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0" />
+  </keyframe>
+</mujoco>

@@ -1,0 +1,152 @@
+{
+  "started": 21,
+  "trajectories": 17,
+  "frames": 612812,
+  "failures": {
+    "W_rest": 1,
+    "V_detection": 3,
+    "V_accuracy": 1
+  },
+  "contacts_and_transmission_checks": true,
+  "sites": {
+    "G10_smoke_A": {
+      "frames": 38401,
+      "sent": 481,
+      "body_error_rad": 4.440892098500626e-16,
+      "max_foot_mm": 8.08211222894303,
+      "min_clearance_mm": 3.6350660210866454,
+      "max_tx_step_rad": 0.0356103596184269
+    },
+    "G15_smoke_A": {
+      "frames": 11388,
+      "sent": 143,
+      "body_error_rad": 2.220446049250313e-16,
+      "max_foot_mm": 1.9165100313228047,
+      "min_clearance_mm": 58.46945895317369,
+      "max_tx_step_rad": 0.0356103596184269,
+      "failure": "W_rest",
+      "speed_at_stop_mm_s": 5.687647067499251,
+      "height_error_mm": -0.001375659759661474
+    },
+    "G10_smoke_B": {
+      "frames": 37609,
+      "sent": 471,
+      "body_error_rad": 4.440892098500626e-16,
+      "max_foot_mm": 7.792354289040869,
+      "min_clearance_mm": 4.105951723616875,
+      "max_tx_step_rad": 0.0356103596184269
+    },
+    "G10_p00_B": {
+      "frames": 37569,
+      "sent": 470,
+      "body_error_rad": 4.440892098500626e-16,
+      "max_foot_mm": 7.9635476831978105,
+      "min_clearance_mm": 4.275288594905461,
+      "max_tx_step_rad": 0.0356103596184269
+    },
+    "G10_p01_B": {
+      "frames": 37489,
+      "sent": 469,
+      "body_error_rad": 2.220446049250313e-16,
+      "max_foot_mm": 7.65984634239291,
+      "min_clearance_mm": 4.184999838398946,
+      "max_tx_step_rad": 0.0356103596184269
+    },
+    "G10_p02_B": {
+      "frames": 37537,
+      "sent": 470,
+      "body_error_rad": 2.220446049250313e-16,
+      "max_foot_mm": 8.02219029560571,
+      "min_clearance_mm": 4.2066354334679215,
+      "max_tx_step_rad": 0.0356103596184269
+    },
+    "G10_p03_B": {
+      "frames": 37529,
+      "sent": 470,
+      "body_error_rad": 4.440892098500626e-16,
+      "max_foot_mm": 7.938928871182012,
+      "min_clearance_mm": 4.332802581103564,
+      "max_tx_step_rad": 0.0356103596184269
+    },
+    "G10_p05_B": {
+      "frames": 37577,
+      "sent": 470,
+      "body_error_rad": 2.220446049250313e-16,
+      "max_foot_mm": 7.896093914533743,
+      "min_clearance_mm": 4.207749367934447,
+      "max_tx_step_rad": 0.0356103596184269
+    },
+    "G10_p06_B": {
+      "frames": 37529,
+      "sent": 470,
+      "body_error_rad": 4.440892098500626e-16,
+      "max_foot_mm": 7.455406444698243,
+      "min_clearance_mm": 3.8778260097451778,
+      "max_tx_step_rad": 0.0356103596184269
+    },
+    "G10_p07_B": {
+      "frames": 37481,
+      "sent": 469,
+      "body_error_rad": 2.220446049250313e-16,
+      "max_foot_mm": 7.844667444275128,
+      "min_clearance_mm": 4.204636049035368,
+      "max_tx_step_rad": 0.0356103596184269
+    },
+    "G10_p08_B": {
+      "frames": 37521,
+      "sent": 470,
+      "body_error_rad": 2.220446049250313e-16,
+      "max_foot_mm": 7.451162872677697,
+      "min_clearance_mm": 4.303158671105957,
+      "max_tx_step_rad": 0.0356103596184269
+    },
+    "G10_p10_B": {
+      "frames": 37537,
+      "sent": 470,
+      "body_error_rad": 4.440892098500626e-16,
+      "max_foot_mm": 7.609258313438027,
+      "min_clearance_mm": 3.6965581024049308,
+      "max_tx_step_rad": 0.0356103596184269
+    },
+    "G10_p11_B": {
+      "frames": 37561,
+      "sent": 470,
+      "body_error_rad": 2.220446049250313e-16,
+      "max_foot_mm": 7.916796294273863,
+      "min_clearance_mm": 4.112314709025379,
+      "max_tx_step_rad": 0.0356103596184269
+    },
+    "G10_p13_B": {
+      "frames": 37433,
+      "sent": 468,
+      "body_error_rad": 4.440892098500626e-16,
+      "max_foot_mm": 7.377231423414486,
+      "min_clearance_mm": 4.443002179640197,
+      "max_tx_step_rad": 0.0356103596184269
+    },
+    "G10_p15_B": {
+      "frames": 37537,
+      "sent": 470,
+      "body_error_rad": 2.220446049250313e-16,
+      "max_foot_mm": 7.839230880133172,
+      "min_clearance_mm": 4.358287464696794,
+      "max_tx_step_rad": 0.0356103596184269
+    },
+    "G10_p17_B": {
+      "frames": 37601,
+      "sent": 471,
+      "body_error_rad": 2.220446049250313e-16,
+      "max_foot_mm": 7.7233263859075585,
+      "min_clearance_mm": 4.020160328066704,
+      "max_tx_step_rad": 0.0356103596184269
+    },
+    "G10_p18_B": {
+      "frames": 37513,
+      "sent": 469,
+      "body_error_rad": 4.440892098500626e-16,
+      "max_foot_mm": 7.666355171203129,
+      "min_clearance_mm": 4.27237056979091,
+      "max_tx_step_rad": 0.0356103596184269
+    }
+  }
+}

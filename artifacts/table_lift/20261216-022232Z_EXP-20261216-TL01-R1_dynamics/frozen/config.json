@@ -1,0 +1,48 @@
+{
+  "step_s": 0.00025,
+  "control_steps": 8,
+  "seed": 1261601,
+  "gravity": 9.81,
+  "integrator": "implicitfast",
+  "candidate": "thumb_aligned",
+  "buckets_mm": {
+    "center": [
+      0,
+      0
+    ],
+    "x_plus": [
+      1,
+      0
+    ],
+    "x_minus": [
+      -1,
+      0
+    ],
+    "y_plus": [
+      0,
+      1
+    ],
+    "y_minus": [
+      0,
+      -1
+    ]
+  },
+  "arm_correction_tau": 0.012,
+  "arm_damping_length": 0.023,
+  "arm_orientation_length": 0.075,
+  "max_arm_offset_rad": 0.25,
+  "ankle_cop_gain": 1.2,
+  "ankle_cop_damping_s": 0.175,
+  "closure_s": 0.68,
+  "preload_s": 0.1,
+  "force_target_N": 0.105,
+  "force_filter_s": 0.006,
+  "force_limits_N": [
+    0.045,
+    0.225
+  ],
+  "slip_feedback_per_m": 1750.0,
+  "grip_integral_per_N_s": 2.0,
+  "grip_proportional_per_N": 0.043,
+  "grip_bias_limit": 0.065
+}

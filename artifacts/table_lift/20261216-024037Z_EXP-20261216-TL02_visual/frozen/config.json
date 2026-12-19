@@ -1,0 +1,104 @@
+{
+  "seed": 1261602,
+  "positions_mm": {
+    "smoke": [
+      -5,
+      12.5
+    ],
+    "left": [
+      0,
+      25
+    ],
+    "right": [
+      0,
+      -25
+    ],
+    "near": [
+      -10,
+      0
+    ],
+    "far": [
+      10,
+      0
+    ],
+    "near_left": [
+      -10,
+      25
+    ],
+    "near_right": [
+      -10,
+      -25
+    ],
+    "far_left": [
+      10,
+      25
+    ],
+    "far_right": [
+      10,
+      -25
+    ]
+  },
+  "camera": {
+    "lookat": [
+      0.66,
+      0.24,
+      0.78
+    ],
+    "distance": 0.29,
+    "azimuth": 90.0,
+    "elevation": -42.0,
+    "shape": [
+      480,
+      640
+    ],
+    "fovy": 45.0,
+    "sphere_radius": 0.02,
+    "center_z": 0.78
+  },
+  "near_scale": 0.001,
+  "shift_start_s": 0.25,
+  "shift_duration_s": 1.2,
+  "knots_m": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.04,
+    0.05,
+    0.06,
+    0.07,
+    0.08,
+    0.09,
+    0.1,
+    0.11,
+    0.12,
+    0.13,
+    0.14,
+    0.15
+  ],
+  "inherited_parameters": {
+    "step_s": 0.00025,
+    "control_steps": 8,
+    "gravity": 9.81,
+    "integrator": "implicitfast",
+    "candidate": "thumb_aligned",
+    "arm_correction_tau": 0.012,
+    "arm_damping_length": 0.023,
+    "arm_orientation_length": 0.075,
+    "max_arm_offset_rad": 0.25,
+    "ankle_cop_gain": 1.2,
+    "ankle_cop_damping_s": 0.175,
+    "closure_s": 0.68,
+    "preload_s": 0.1,
+    "force_target_N": 0.105,
+    "force_filter_s": 0.006,
+    "force_limits_N": [
+      0.045,
+      0.225
+    ],
+    "slip_feedback_per_m": 1750.0,
+    "grip_integral_per_N_s": 2.0,
+    "grip_proportional_per_N": 0.043,
+    "grip_bias_limit": 0.065
+  }
+}

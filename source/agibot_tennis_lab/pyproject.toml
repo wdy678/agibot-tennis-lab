@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools", "wheel", "toml"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agibot_tennis_lab"
+version = "0.1.0"
+description = "Isaac Lab training baseline for the Agibot A3 table-tennis task."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Agibot Tennis Lab Contributors" }
+]
+maintainers = [
+    { name = "Agibot Tennis Lab Contributors" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux"
+]
+dynamic = []

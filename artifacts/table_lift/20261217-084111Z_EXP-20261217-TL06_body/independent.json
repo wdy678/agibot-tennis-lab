@@ -1,0 +1,30 @@
+{
+  "started": 2,
+  "trajectories": 2,
+  "frames": 49824,
+  "failures": {
+    "W_rest": 1
+  },
+  "contacts_and_transmission_checks": true,
+  "sites": {
+    "C500_smoke_A": {
+      "frames": 38401,
+      "sent": 4801,
+      "body_error_rad": 0.0,
+      "max_foot_mm": 7.844337235561606,
+      "min_clearance_mm": 3.6735476958145754,
+      "max_tx_step_rad": 0.0035633710296402166
+    },
+    "D50_smoke_A": {
+      "frames": 11423,
+      "sent": 143,
+      "body_error_rad": 0.0,
+      "max_foot_mm": 1.7036137872581498,
+      "min_clearance_mm": 58.22234374824634,
+      "max_tx_step_rad": 0.03560735749379873,
+      "failure": "W_rest",
+      "speed_at_stop_mm_s": 5.7117338044106445,
+      "height_error_mm": -0.0014120271266682138
+    }
+  }
+}

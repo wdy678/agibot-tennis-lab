@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- Regulation table-tennis table and ball, dimension-matched to the Isaac Lab
+     procedural asset in source/agibot_tennis_lab/assets/table_tennis.py so the
+     MuJoCo scene and the training scene agree.
+
+     Table: 2.74 x 1.525 m playing surface, 0.76 m high, net 0.1525 m high and
+     1.83 m wide.  Near edge sits 0.60 m in front of the robot, which stands at
+     the origin and strikes along +X, so the table centre is at x = 1.97.
+
+     Collision geoms use conaffinity/contype matching the robot's "collision"
+     default class (contype=1 conaffinity=7) so the ball, table and robot all
+     collide with one another. -->
+<mujoco model="pingpong_table">
+  <default>
+    <!-- Visual-only decoration: lines, net band. Mirrors the robot asset's
+         top-level default of contype=0 conaffinity=0. -->
+    <default class="pp_visual">
+      <geom contype="0" conaffinity="0" group="0" />
+    </default>
+    <!-- Table surface. Friction matches the Isaac Lab rigid-body material
+         (static 0.25 / dynamic 0.20).
+
+         Restitution has no direct MuJoCo equivalent: contact is a spring-damper
+         where solref=(timeconst, dampratio) and dampratio=1 is dead. Do NOT put
+         Isaac Lab's restitution=0.88 in the second slot - that is near-critical
+         damping and the ball barely bounces.
+
+         dampratio=0.07 was measured (e = -v_after/v_before) to give e in
+         0.79..0.87 over 5..100 cm drops with under 1.1 mm penetration, the
+         flattest response found. Lower values approach an instability where the
+         solver injects energy and e exceeds 1: at this timestep dampratio=0.04
+         already gives e=1.06 and 0.03 gives e=2.6. Keep a margin here.
+
+         This requires the finer timestep set in a3_pingpong_scene.xml; at the
+         deploy model's 1 ms step these values are unstable. -->
+    <default class="pp_table">
+      <geom contype="1" conaffinity="7" condim="3" group="0"
+            friction="0.25 0.005 0.0001" solref="0.004 0.07" solimp="0.95 0.99 0.001" />
+    </default>
+    <!-- Net and frame: grippier, nearly dead. -->
+    <default class="pp_frame">
+      <geom contype="1" conaffinity="7" condim="3" group="0"
+            friction="0.45 0.01 0.0001" solref="0.02 1" />
+    </default>
+  </default>
+
+  <asset>
+    <material name="pp_table_top" rgba="0.025 0.18 0.32 1" specular="0.3" shininess="0.4" />
+    <material name="pp_line" rgba="0.95 0.95 0.95 1" />
+    <material name="pp_net" rgba="0.035 0.055 0.075 0.72" />
+    <material name="pp_frame" rgba="0.10 0.11 0.12 1" />
+    <material name="pp_ball" rgba="0.95 0.48 0.08 1" specular="0.2" shininess="0.3" />
+  </asset>
+
+  <worldbody>
+    <!-- Overview camera framing robot, table and ball together. The robot asset
+         only ships torso_follow, which tracks the torso and leaves the table
+         filling the frame and the ball a single pixel. -->
+    <camera name="scene_overview" pos="1.2 -4.2 2.3" xyaxes="1 0 0 0 0.45 0.89" fovy="45" />
+    <camera name="table_side" pos="1.97 -3.3 1.35" xyaxes="1 0 0 0 0.25 0.97" fovy="40" />
+
+    <!-- ================= Table ================= -->
+    <body name="pingpong_table" pos="1.97 0 0">
+      <!-- Playing surface: 0.04 m thick, top face at z = 0.76. -->
+      <geom name="pp_top" class="pp_table" type="box" size="1.37 0.7625 0.02"
+            pos="0 0 0.74" material="pp_table_top" />
+
+      <!-- Regulation white markings, 1 mm proud of the surface, non-colliding. -->
+      <geom name="pp_sideline_left" class="pp_visual" type="box" size="1.37 0.01 0.0005"
+            pos="0 0.7525 0.7605" material="pp_line" />
+      <geom name="pp_sideline_right" class="pp_visual" type="box" size="1.37 0.01 0.0005"
+            pos="0 -0.7525 0.7605" material="pp_line" />
+      <geom name="pp_endline_near" class="pp_visual" type="box" size="0.01 0.7625 0.0005"
+            pos="-1.36 0 0.7605" material="pp_line" />
+      <geom name="pp_endline_far" class="pp_visual" type="box" size="0.01 0.7625 0.0005"
+            pos="1.36 0 0.7605" material="pp_line" />
+      <geom name="pp_centerline" class="pp_visual" type="box" size="1.37 0.0015 0.0005"
+            pos="0 0 0.7605" material="pp_line" />
+
+      <!-- Net: thin collidable slab spanning 1.83 m, 0.1525 m tall. -->
+      <geom name="pp_net" class="pp_frame" type="box" size="0.006 0.915 0.07625"
+            pos="0 0 0.83625" material="pp_net" />
+      <geom name="pp_net_band" class="pp_visual" type="box" size="0.007 0.915 0.006"
+            pos="0 0 0.9065" material="pp_line" />
+      <geom name="pp_net_post_left" class="pp_frame" type="cylinder" size="0.014 0.10375"
+            pos="0 0.915 0.84875" material="pp_frame" />
+      <geom name="pp_net_post_right" class="pp_frame" type="cylinder" size="0.014 0.10375"
+            pos="0 -0.915 0.84875" material="pp_frame" />
+
+      <!-- Underframe: four legs plus two lateral braces. leg_x = 1.37 - 0.34,
+           leg_y = 0.7625 - 0.20, leg height = 0.76 - 0.04. -->
+      <geom name="pp_leg_near_left" class="pp_frame" type="box" size="0.0275 0.0275 0.36"
+            pos="-1.03 0.5625 0.36" material="pp_frame" />
+      <geom name="pp_leg_near_right" class="pp_frame" type="box" size="0.0275 0.0275 0.36"
+            pos="-1.03 -0.5625 0.36" material="pp_frame" />
+      <geom name="pp_leg_far_left" class="pp_frame" type="box" size="0.0275 0.0275 0.36"
+            pos="1.03 0.5625 0.36" material="pp_frame" />
+      <geom name="pp_leg_far_right" class="pp_frame" type="box" size="0.0275 0.0275 0.36"
+            pos="1.03 -0.5625 0.36" material="pp_frame" />
+      <geom name="pp_brace_near" class="pp_frame" type="box" size="0.0225 0.5625 0.0225"
+            pos="-1.03 0 0.43" material="pp_frame" />
+      <geom name="pp_brace_far" class="pp_frame" type="box" size="0.0225 0.5625 0.0225"
+            pos="1.03 0 0.43" material="pp_frame" />
+    </body>
+
+    <!-- ================= Ball =================
+         40 mm regulation ball: r = 0.020, m = 0.0027 kg. Spawned at the
+         ball_strike task's reset pose (0.40, 0.08, 1.42), in front of the
+         robot's right hand. -->
+    <body name="pingpong_ball" pos="0.40 0.08 1.42">
+      <freejoint name="pingpong_ball_free" />
+      <!-- solref matches the table class: MuJoCo mixes the two geoms' solref
+           via solmix, so keeping them equal makes the measured restitution hold
+           regardless of which surface the ball meets. -->
+      <geom name="pingpong_ball" type="sphere" size="0.02" mass="0.0027"
+            contype="1" conaffinity="7" condim="3" group="0"
+            friction="0.25 0.005 0.0001" solref="0.004 0.07" solimp="0.95 0.99 0.001"
+            material="pp_ball" />
+    </body>
+  </worldbody>
+
+  <sensor>
+    <framepos name="pingpong_ball_framepos" objtype="body" objname="pingpong_ball" />
+    <framelinvel name="pingpong_ball_framelinvel" objtype="body" objname="pingpong_ball" />
+  </sensor>
+</mujoco>

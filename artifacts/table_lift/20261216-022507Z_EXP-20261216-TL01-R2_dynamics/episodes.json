@@ -1,0 +1,592 @@
+[
+  {
+    "bucket": "center",
+    "arm": "A",
+    "steps": 28800,
+    "frames": 28801,
+    "seed": 1261601,
+    "passed": true,
+    "failures": [],
+    "last_phase": "hold",
+    "first_tripod_complete": null,
+    "lift_start": 12000,
+    "off": null,
+    "hold_start": 20800,
+    "longest_tripod_ms": 0.0,
+    "post_off_loss_frames": null,
+    "hold_s": 2.0,
+    "hand_table_steps": 0,
+    "hand_ball_steps": 0,
+    "min_clearance_mm": 3.681885244259938,
+    "per_part_min_mm": [
+      5.316508544637022,
+      3.681885244259938,
+      8.102407269806946,
+      4.5028201934685725,
+      17.0958414566326,
+      62.7066843766666
+    ],
+    "min_step": 10224,
+    "min_geom": 51,
+    "peak_lift_mm": 0.001619538772423823,
+    "final_lift_mm": -0.00048475021119376294,
+    "xy_max_mm": 2.220446049250313e-13,
+    "max_slip_mm": null,
+    "max_drift_mm": null,
+    "penetration_mm": 0.0,
+    "foot_max_mm": [
+      7.331509943505417,
+      4.969209144728962
+    ],
+    "wrist_errors_mm": {
+      "0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2000": [
+        3.924040262086703,
+        -1.0078062494769113,
+        1.6679827081016452
+      ],
+      "8000": [
+        6.0915524647360275,
+        -1.2593989258433136,
+        1.8867096853596443
+      ]
+    },
+    "path": "center_A.npz",
+    "sha256": "b70ee84197ea1e2975759f62509bc995c186892a3bfd93b187a171f351795f37"
+  },
+  {
+    "bucket": "center",
+    "arm": "B",
+    "steps": 27928,
+    "frames": 27929,
+    "seed": 1261601,
+    "passed": true,
+    "failures": [],
+    "last_phase": "hold",
+    "first_tripod_complete": 11127,
+    "lift_start": 11128,
+    "off": 11727,
+    "hold_start": 19928,
+    "longest_tripod_ms": 4250.25,
+    "post_off_loss_frames": 0,
+    "hold_s": 2.0,
+    "hand_table_steps": 0,
+    "hand_ball_steps": 17349,
+    "min_clearance_mm": 4.222730989263762,
+    "per_part_min_mm": [
+      5.5382754495532565,
+      4.222730989263762,
+      8.356989361494781,
+      5.089327834151832,
+      17.374243829340422,
+      62.98972932230294
+    ],
+    "min_step": 7809,
+    "min_geom": 51,
+    "peak_lift_mm": 150.30047626530762,
+    "final_lift_mm": 149.74946894495056,
+    "xy_max_mm": 1.0083151682086862,
+    "max_slip_mm": 0.016535208355748787,
+    "max_drift_mm": 0.4349451893347624,
+    "penetration_mm": 0.0792002114310328,
+    "foot_max_mm": [
+      7.125004976990497,
+      4.812134237977163
+    ],
+    "wrist_errors_mm": {
+      "0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2000": [
+        3.924040262086703,
+        -1.0078062494769113,
+        1.6679827081016452
+      ],
+      "8000": [
+        6.0915524647360275,
+        -1.2593989258433136,
+        1.8867096853596443
+      ]
+    },
+    "path": "center_B.npz",
+    "sha256": "1843cbda44812fd79c3cce1a63470312d208f63a3c6673f51fa4e298deee8906"
+  },
+  {
+    "bucket": "x_plus",
+    "arm": "A",
+    "steps": 28800,
+    "frames": 28801,
+    "seed": 1261601,
+    "passed": true,
+    "failures": [],
+    "last_phase": "hold",
+    "first_tripod_complete": null,
+    "lift_start": 12000,
+    "off": null,
+    "hold_start": 20800,
+    "longest_tripod_ms": 0.0,
+    "post_off_loss_frames": null,
+    "hold_s": 2.0,
+    "hand_table_steps": 0,
+    "hand_ball_steps": 0,
+    "min_clearance_mm": 3.909556600066703,
+    "per_part_min_mm": [
+      5.522197979104556,
+      3.909556600066703,
+      8.268383246711606,
+      4.773673370684749,
+      17.32250191756693,
+      62.92321627464778
+    ],
+    "min_step": 12178,
+    "min_geom": 51,
+    "peak_lift_mm": 0.002384832025636996,
+    "final_lift_mm": -0.00020485543972270648,
+    "xy_max_mm": 6.661338147750939e-13,
+    "max_slip_mm": null,
+    "max_drift_mm": null,
+    "penetration_mm": 0.0,
+    "foot_max_mm": [
+      7.397951542074833,
+      5.095948486211634
+    ],
+    "wrist_errors_mm": {
+      "0": [
+        0.9999999965304429,
+        -1.7260914919603465e-09,
+        1.141753358524511e-09
+      ],
+      "2000": [
+        4.027956719430237,
+        -0.9016545980894131,
+        1.8697581896358617
+      ],
+      "8000": [
+        5.860704064582389,
+        -1.4290767309298735,
+        1.6566703864077104
+      ]
+    },
+    "path": "x_plus_A.npz",
+    "sha256": "dfbb30f5531be713603b731781618555e4a5ff72226223ce8fa44717cc718955"
+  },
+  {
+    "bucket": "x_plus",
+    "arm": "B",
+    "steps": 27888,
+    "frames": 27889,
+    "seed": 1261601,
+    "passed": true,
+    "failures": [],
+    "last_phase": "hold",
+    "first_tripod_complete": 11087,
+    "lift_start": 11088,
+    "off": 11686,
+    "hold_start": 19888,
+    "longest_tripod_ms": 4250.25,
+    "post_off_loss_frames": 0,
+    "hold_s": 2.0,
+    "hand_table_steps": 0,
+    "hand_ball_steps": 17442,
+    "min_clearance_mm": 4.149136975456946,
+    "per_part_min_mm": [
+      5.707344927559482,
+      4.149136975456946,
+      8.377913852615452,
+      5.006237125403476,
+      17.371141629575707,
+      62.96527409194133
+    ],
+    "min_step": 7853,
+    "min_geom": 51,
+    "peak_lift_mm": 150.23404305551557,
+    "final_lift_mm": 149.72866251329185,
+    "xy_max_mm": 1.0464502067975927,
+    "max_slip_mm": 0.020124995017215652,
+    "max_drift_mm": 0.34389408598249643,
+    "penetration_mm": 0.07878971705901748,
+    "foot_max_mm": [
+      7.4339484490758485,
+      5.008851556952641
+    ],
+    "wrist_errors_mm": {
+      "0": [
+        0.9999999965304429,
+        -1.7260914919603465e-09,
+        1.141753358524511e-09
+      ],
+      "2000": [
+        4.027956719430237,
+        -0.9016545980894131,
+        1.8697581896358617
+      ],
+      "8000": [
+        5.860704064582389,
+        -1.4290767309298735,
+        1.6566703864077104
+      ]
+    },
+    "path": "x_plus_B.npz",
+    "sha256": "45b931293dbe1d06074a80fa9f3e52041b710b5023ef96ab791392d17a9b05b4"
+  },
+  {
+    "bucket": "x_minus",
+    "arm": "A",
+    "steps": 28800,
+    "frames": 28801,
+    "seed": 1261601,
+    "passed": true,
+    "failures": [],
+    "last_phase": "hold",
+    "first_tripod_complete": null,
+    "lift_start": 12000,
+    "off": null,
+    "hold_start": 20800,
+    "longest_tripod_ms": 0.0,
+    "post_off_loss_frames": null,
+    "hold_s": 2.0,
+    "hand_table_steps": 0,
+    "hand_ball_steps": 0,
+    "min_clearance_mm": 3.897955824081693,
+    "per_part_min_mm": [
+      5.491732259741491,
+      3.897955824081693,
+      8.290799864815893,
+      4.718797229309741,
+      17.356619737327723,
+      62.93400428688277
+    ],
+    "min_step": 8996,
+    "min_geom": 51,
+    "peak_lift_mm": 0.0023851079095082994,
+    "final_lift_mm": 0.0004286526362751175,
+    "xy_max_mm": 1.9984014443252818e-12,
+    "max_slip_mm": null,
+    "max_drift_mm": null,
+    "penetration_mm": 0.0,
+    "foot_max_mm": [
+      7.418338098209187,
+      4.906186793690402
+    ],
+    "wrist_errors_mm": {
+      "0": [
+        -1.000000000000112,
+        -5.551115123125783e-14,
+        2.220446049250313e-13
+      ],
+      "2000": [
+        4.071007464745868,
+        -0.8305738044565858,
+        1.652464246454599
+      ],
+      "8000": [
+        5.998400210096233,
+        -1.3316426219509292,
+        1.8047163506781372
+      ]
+    },
+    "path": "x_minus_A.npz",
+    "sha256": "2297634ad6704f9b389ea9295f2d8c0e99edbd58080c757529da9893cedc6fb0"
+  },
+  {
+    "bucket": "x_minus",
+    "arm": "B",
+    "steps": 27968,
+    "frames": 27969,
+    "seed": 1261601,
+    "passed": true,
+    "failures": [],
+    "last_phase": "hold",
+    "first_tripod_complete": 11166,
+    "lift_start": 11168,
+    "off": 11767,
+    "hold_start": 19968,
+    "longest_tripod_ms": 4250.5,
+    "post_off_loss_frames": 0,
+    "hold_s": 2.0,
+    "hand_table_steps": 0,
+    "hand_ball_steps": 17426,
+    "min_clearance_mm": 4.1825609887612,
+    "per_part_min_mm": [
+      5.668191533801771,
+      4.1825609887612,
+      8.337270107432387,
+      5.055969300591996,
+      17.40189246017358,
+      63.01331836671102
+    ],
+    "min_step": 7734,
+    "min_geom": 51,
+    "peak_lift_mm": 150.1153817007056,
+    "final_lift_mm": 149.76955124174017,
+    "xy_max_mm": 1.0061469642403948,
+    "max_slip_mm": 0.015114547818027353,
+    "max_drift_mm": 0.3276873078548569,
+    "penetration_mm": 0.07936311146559961,
+    "foot_max_mm": [
+      7.640844778473872,
+      4.870274645249589
+    ],
+    "wrist_errors_mm": {
+      "0": [
+        -1.000000000000112,
+        -5.551115123125783e-14,
+        2.220446049250313e-13
+      ],
+      "2000": [
+        4.071007464745868,
+        -0.8305738044565858,
+        1.652464246454599
+      ],
+      "8000": [
+        5.998400210096233,
+        -1.3316426219509292,
+        1.8047163506781372
+      ]
+    },
+    "path": "x_minus_B.npz",
+    "sha256": "df7aea0e31052255eec43eb8b2d42fc041e0e2d77521c0d55eb7ac41e2f960a2"
+  },
+  {
+    "bucket": "y_plus",
+    "arm": "A",
+    "steps": 28800,
+    "frames": 28801,
+    "seed": 1261601,
+    "passed": true,
+    "failures": [],
+    "last_phase": "hold",
+    "first_tripod_complete": null,
+    "lift_start": 12000,
+    "off": null,
+    "hold_start": 20800,
+    "longest_tripod_ms": 0.0,
+    "post_off_loss_frames": null,
+    "hold_s": 2.0,
+    "hand_table_steps": 0,
+    "hand_ball_steps": 0,
+    "min_clearance_mm": 3.9288908209794937,
+    "per_part_min_mm": [
+      5.647468820938875,
+      3.9288908209794937,
+      8.215214819161275,
+      4.808828025512915,
+      17.30423523129136,
+      62.9297433826462
+    ],
+    "min_step": 11476,
+    "min_geom": 51,
+    "peak_lift_mm": 0.002399421754839537,
+    "final_lift_mm": -0.00048475021119376294,
+    "xy_max_mm": 2.220446049250313e-13,
+    "max_slip_mm": null,
+    "max_drift_mm": null,
+    "penetration_mm": 0.0,
+    "foot_max_mm": [
+      7.390407056165494,
+      4.925474332096203
+    ],
+    "wrist_errors_mm": {
+      "0": [
+        -2.220446049250313e-13,
+        1.0000000000000009,
+        4.440892098500626e-13
+      ],
+      "2000": [
+        4.040388866726086,
+        -0.9679222049000791,
+        1.8705202442563795
+      ],
+      "8000": [
+        5.825396955806306,
+        -1.466801261959333,
+        1.6280296555299945
+      ]
+    },
+    "path": "y_plus_A.npz",
+    "sha256": "005de215f26dbc692685b7a77f35c57a9a037a6b5df1cd55c857aa03d983cf40"
+  },
+  {
+    "bucket": "y_plus",
+    "arm": "B",
+    "steps": 28048,
+    "frames": 28049,
+    "seed": 1261601,
+    "passed": true,
+    "failures": [],
+    "last_phase": "hold",
+    "first_tripod_complete": 11247,
+    "lift_start": 11248,
+    "off": 11820,
+    "hold_start": 20048,
+    "longest_tripod_ms": 4250.25,
+    "post_off_loss_frames": 0,
+    "hold_s": 2.0,
+    "hand_table_steps": 0,
+    "hand_ball_steps": 17493,
+    "min_clearance_mm": 4.228989788930635,
+    "per_part_min_mm": [
+      5.58700487659128,
+      4.228989788930635,
+      8.204142445262109,
+      5.088949563096464,
+      17.285694223234437,
+      62.89381683830825
+    ],
+    "min_step": 7975,
+    "min_geom": 51,
+    "peak_lift_mm": 150.19246840753374,
+    "final_lift_mm": 150.14754677111398,
+    "xy_max_mm": 0.9419176495948731,
+    "max_slip_mm": 0.020142277704550883,
+    "max_drift_mm": 0.2333682653503923,
+    "penetration_mm": 0.07909433616004449,
+    "foot_max_mm": [
+      7.5841530702736,
+      4.964838973019905
+    ],
+    "wrist_errors_mm": {
+      "0": [
+        -2.220446049250313e-13,
+        1.0000000000000009,
+        4.440892098500626e-13
+      ],
+      "2000": [
+        4.040388866726086,
+        -0.9679222049000791,
+        1.8705202442563795
+      ],
+      "8000": [
+        5.825396955806306,
+        -1.466801261959333,
+        1.6280296555299945
+      ]
+    },
+    "path": "y_plus_B.npz",
+    "sha256": "38e2ffc647ad008819073693a2e629a0904d84cfcbb19c4431c3037b3ef87eca"
+  },
+  {
+    "bucket": "y_minus",
+    "arm": "A",
+    "steps": 28800,
+    "frames": 28801,
+    "seed": 1261601,
+    "passed": true,
+    "failures": [],
+    "last_phase": "hold",
+    "first_tripod_complete": null,
+    "lift_start": 12000,
+    "off": null,
+    "hold_start": 20800,
+    "longest_tripod_ms": 0.0,
+    "post_off_loss_frames": null,
+    "hold_s": 2.0,
+    "hand_table_steps": 0,
+    "hand_ball_steps": 0,
+    "min_clearance_mm": 3.924107434583445,
+    "per_part_min_mm": [
+      5.496449547924479,
+      3.924107434583445,
+      8.235397775575262,
+      4.744370161707992,
+      17.34409422611168,
+      62.961371416047754
+    ],
+    "min_step": 8900,
+    "min_geom": 51,
+    "peak_lift_mm": 0.0015010873414267323,
+    "final_lift_mm": -0.00020485543961168418,
+    "xy_max_mm": 1.0880185641326534e-11,
+    "max_slip_mm": null,
+    "max_drift_mm": null,
+    "penetration_mm": 0.0,
+    "foot_max_mm": [
+      7.758594321278354,
+      5.091225534216873
+    ],
+    "wrist_errors_mm": {
+      "0": [
+        1.1102230246251565e-13,
+        -1.0000000000000286,
+        -2.220446049250313e-13
+      ],
+      "2000": [
+        3.813414359089662,
+        -1.010086335375443,
+        1.6958892644725054
+      ],
+      "8000": [
+        5.790463121793765,
+        -1.5222614074024976,
+        1.7489294073493866
+      ]
+    },
+    "path": "y_minus_A.npz",
+    "sha256": "431a1dfc1c1d773ac038be2584956df7711a7590154d5e46e49f6226ef209f39"
+  },
+  {
+    "bucket": "y_minus",
+    "arm": "B",
+    "steps": 27872,
+    "frames": 27873,
+    "seed": 1261601,
+    "passed": true,
+    "failures": [],
+    "last_phase": "hold",
+    "first_tripod_complete": 11070,
+    "lift_start": 11072,
+    "off": 11663,
+    "hold_start": 19872,
+    "longest_tripod_ms": 4250.5,
+    "post_off_loss_frames": 0,
+    "hold_s": 2.0,
+    "hand_table_steps": 0,
+    "hand_ball_steps": 17404,
+    "min_clearance_mm": 4.215362156506066,
+    "per_part_min_mm": [
+      5.662358515320917,
+      4.215362156506066,
+      8.22580261753382,
+      5.089282663976028,
+      17.248661424875316,
+      62.8722911878525
+    ],
+    "min_step": 7829,
+    "min_geom": 51,
+    "peak_lift_mm": 150.24477917982904,
+    "final_lift_mm": 149.72606793906863,
+    "xy_max_mm": 1.0861599426119837,
+    "max_slip_mm": 0.014543750932636827,
+    "max_drift_mm": 0.43274617631832196,
+    "penetration_mm": 0.07886374384018321,
+    "foot_max_mm": [
+      7.268722870915648,
+      4.802667496474713
+    ],
+    "wrist_errors_mm": {
+      "0": [
+        1.1102230246251565e-13,
+        -1.0000000000000286,
+        -2.220446049250313e-13
+      ],
+      "2000": [
+        3.813414359089662,
+        -1.010086335375443,
+        1.6958892644725054
+      ],
+      "8000": [
+        5.790463121793765,
+        -1.5222614074024976,
+        1.7489294073493866
+      ]
+    },
+    "path": "y_minus_B.npz",
+    "sha256": "531e38be80990fef0ff064e6cf3acb7509821f6b1827d4d3371a54753277711c"
+  }
+]

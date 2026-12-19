@@ -1,0 +1,131 @@
+{
+  "timestamp": "2026-11-04T19:08:39.474912",
+  "target_name": "center",
+  "target_xy": [
+    2.47,
+    0.0
+  ],
+  "scene_path": "/data/wdy/Projects/agibot_tennis_lab/deploy/src/models/bin/cfg/model_omnihand/a3_omnihand_drop_serve_scene.xml",
+  "config_path": "/data/wdy/Projects/agibot_tennis_lab/artifacts/drop_serve/scripted/reoptimized_config_verified.json",
+  "timestep": 0.00025,
+  "control_dt": 0.02,
+  "release_time": 0.65,
+  "parameters": {
+    "normal_y": 0.06,
+    "normal_z": -0.92,
+    "hit_x": -0.04,
+    "swing_y": -0.03,
+    "t_hit": 0.14,
+    "t_post": 0.2
+  },
+  "desired_normal": [
+    -0.447,
+    0.06,
+    -0.92
+  ],
+  "q_pre": [
+    -1.2287694166862428,
+    -1.9898812863457718,
+    2.358544237802871,
+    -0.7676135353224045,
+    -0.7259000505901653,
+    -0.5610094013562626,
+    -0.40646956797575595
+  ],
+  "q_hit": [
+    -1.0908973608746857,
+    -2.234124883887864,
+    1.892919277708736,
+    -0.7715715542256668,
+    -0.38394241658623907,
+    -0.7304545538156919,
+    -0.5295200731559342
+  ],
+  "q_post": [
+    -1.1291848531030502,
+    -1.6498167145510938,
+    1.92554422965245,
+    -0.5932169367202714,
+    -0.22743417023992357,
+    -0.22307658526095916,
+    -0.3949245142658192
+  ],
+  "waypoints": {
+    "pre_offset": [
+      -0.12,
+      0.0,
+      -0.2
+    ],
+    "hit_offset": [
+      -0.04,
+      -0.03,
+      -0.09613800000000002
+    ],
+    "post_offset": [
+      0.07999999999999999,
+      -0.03,
+      -0.19620000000000004
+    ]
+  },
+  "trajectory_result": {
+    "contact": true,
+    "contact_time_s": 0.833499999999936,
+    "ball_velocity_pre_impact": [
+      -2.8417243482956338e-09,
+      2.2588802055568157e-09,
+      -1.7952299946621075
+    ],
+    "ball_velocity_post_impact": [
+      2.1061989991649464,
+      0.2303309249622273,
+      1.8959388423913208
+    ],
+    "first_bounce_pos": [
+      1.312553416637404,
+      -0.0361226841703689,
+      0.7793500379924172
+    ],
+    "first_bounce_time_s": 1.3800000000000445,
+    "first_bounce_near_side": true,
+    "net_crossing_pos": [
+      1.9700000000000002,
+      0.03928218115190386,
+      1.209503038830791
+    ],
+    "net_crossing_time_s": 1.725609137565696,
+    "net_crossing_height": 1.209503038830791,
+    "net_crossing_lateral": 0.03928218115190386,
+    "net_contact_occurred": false,
+    "second_bounce_pos": [
+      2.4529385002326305,
+      0.09467397371498457,
+      0.779805719365269
+    ],
+    "second_bounce_time_s": 1.9795000000002447,
+    "second_bounce_far_side": true,
+    "valid_net_cross": true,
+    "legal_event_order": true,
+    "legal_event_order_full": true,
+    "landing_x": 2.4529385002326305,
+    "landing_y": 0.09467397371498457,
+    "crossed_net": true,
+    "landing_valid": true,
+    "landing_error_m": 0.0961990440352582,
+    "parameters": {
+      "normal_y": 0.06,
+      "normal_z": -0.92,
+      "hit_x": -0.04,
+      "swing_y": -0.03,
+      "t_hit": 0.14,
+      "t_post": 0.2
+    },
+    "target_xy": [
+      2.47,
+      0.0
+    ],
+    "scene_path": "/data/wdy/Projects/agibot_tennis_lab/deploy/src/models/bin/cfg/model_omnihand/a3_omnihand_drop_serve_scene.xml",
+    "timestep": 0.00025,
+    "control_dt": 0.02,
+    "release_time": 0.65
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "C500_smoke_A": {
+    "ticks": 4801,
+    "frames": 38401,
+    "max_candidate_error_rad": 0.0,
+    "max_target_error_rad": 0.0,
+    "mask_ok": true,
+    "trigger_ok": true,
+    "gate_ok": true
+  },
+  "D50_smoke_A": {
+    "ticks": 1428,
+    "frames": 11423,
+    "max_candidate_error_rad": 0.0,
+    "max_target_error_rad": 0.0,
+    "mask_ok": true,
+    "trigger_ok": true,
+    "gate_ok": true
+  }
+}

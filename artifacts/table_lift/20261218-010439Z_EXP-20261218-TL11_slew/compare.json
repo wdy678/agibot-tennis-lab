@@ -1,0 +1,21 @@
+{
+  "S": {
+    "before": 13,
+    "after": 14,
+    "gained": [
+      "p18"
+    ],
+    "lost": [],
+    "velocity_ratio": 0.9552215675043457,
+    "margin_rad": 0.0019850426399785903
+  },
+  "T": {
+    "before": 24,
+    "after": 24,
+    "gained": [],
+    "lost": [],
+    "velocity_ratio": 0.9552056310798998,
+    "margin_rad": 0.0019778985067062382
+  },
+  "supported": true
+}

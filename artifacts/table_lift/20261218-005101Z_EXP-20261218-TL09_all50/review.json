@@ -1,0 +1,64 @@
+{
+  "Z_smoke_A": {
+    "frames": 3281,
+    "tx": 42,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": null,
+    "gate_lift": null,
+    "failures": [
+      "E_effort"
+    ],
+    "feet_max_mm": 0.6378813158297718,
+    "forecast_mm": 58.221958264945634,
+    "supported_contact_check": true
+  },
+  "ZL_smoke_A": {
+    "frames": 38401,
+    "tx": 481,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 21600,
+    "gate_lift": 21600,
+    "failures": [],
+    "feet_max_mm": 7.443577540281746,
+    "forecast_mm": 3.647808921121151,
+    "supported_contact_check": true
+  },
+  "ZL_smoke_B": {
+    "frames": 37569,
+    "tx": 470,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 0.0,
+    "lift": 20880,
+    "gate_lift": 20768,
+    "failures": [],
+    "feet_max_mm": 7.53789977942808,
+    "forecast_mm": 3.931692645263828,
+    "supported_contact_check": true
+  },
+  "R_smoke_A": {
+    "frames": 38401,
+    "tx": 481,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 2.220446049250313e-16,
+    "lift": 21600,
+    "gate_lift": 21600,
+    "failures": [],
+    "feet_max_mm": 7.992097331933871,
+    "forecast_mm": 3.5406422240016955,
+    "supported_contact_check": true
+  },
+  "R_smoke_B": {
+    "frames": 37601,
+    "tx": 471,
+    "command_error_rad": 0.0,
+    "applied_error_rad": 2.220446049250313e-16,
+    "lift": 20880,
+    "gate_lift": 20800,
+    "failures": [],
+    "feet_max_mm": 7.892807945981369,
+    "forecast_mm": 4.157535598388623,
+    "supported_contact_check": true
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "stage": "E_postfix",
+  "date": "2026-11-04",
+  "scene_path": "/data/wdy/Projects/agibot_tennis_lab/deploy/src/models/bin/cfg/model_omnihand/a3_omnihand_drop_serve_scene.xml",
+  "simulation": {
+    "sim_dt": 0.00025,
+    "control_dt": 0.02,
+    "control_frequency_hz": 50.0,
+    "decimation": 80
+  },
+  "episode": {
+    "hold_time_s": 0.15,
+    "release_time_s": 0.65,
+    "strike_window_s": 0.5,
+    "post_strike_time_s": 2.0,
+    "total_length_s": 3.3,
+    "max_steps": 165
+  },
+  "action_space": {
+    "dimension": 7,
+    "joints": [
+      "right_shoulder_pitch_joint",
+      "right_shoulder_roll_joint",
+      "right_shoulder_yaw_joint",
+      "right_elbow_joint",
+      "right_wrist_roll_joint",
+      "right_wrist_pitch_joint",
+      "right_wrist_yaw_joint"
+    ],
+    "clip_actions": 10.0
+  },
+  "observation_space": {
+    "dimension": 47,
+    "layout": {
+      "base_angular_velocity": [
+        0,
+        3
+      ],
+      "projected_gravity": [
+        3,
+        6
+      ],
+      "right_arm_joint_positions": [
+        6,
+        13
+      ],
+      "right_arm_joint_velocities": [
+        13,
+        20
+      ],
+      "ball_position_relative": [
+        20,
+        23
+      ],
+      "ball_velocity_relative": [
+        23,
+        26
+      ],
+      "racket_normal": [
+        26,
+        29
+      ],
+      "target_position": [
+        29,
+        31
+      ],
+      "strike_phase": [
+        31,
+        32
+      ],
+      "last_action": [
+        32,
+        39
+      ],
+      "foot_contacts": [
+        39,
+        47
+      ]
+    }
+  },
+  "left_arm_hold_pose": {
+    "joints": [
+      -1.7353352308273315,
+      -0.06726650148630142,
+      -1.570974349975586,
+      -0.24386440217494965,
+      1.5506041049957275,
+      0.03266829997301102,
+      0.3446567952632904
+    ],
+    "ball_position_from_palm": [
+      0.041999999433755875,
+      -0.004999999888241291,
+      0.054999999701976776
+    ]
+  },
+  "table_geometry": {
+    "center_x": 1.37,
+    "center_y": 0.0,
+    "length": 2.74,
+    "width": 1.525,
+    "net_x": 1.97,
+    "net_top_z": 0.9125
+  },
+  "default_target": {
+    "x": 2.4699999999999998,
+    "y": 0.0
+  },
+  "ball": {
+    "radius": 0.02,
+    "mass": 0.0027,
+    "restitution": 0.93
+  },
+  "collision_config": {
+    "ball_racket_collision": true,
+    "ball_left_hand_excluded": true,
+    "scene_file": "a3_omnihand_drop_serve_scene.xml"
+  },
+  "event_detection": {
+    "contact": "MuJoCo real penetration contact",
+    "net_crossing": "ball above net top AND between net posts",
+    "landing": "ball contacts opponent table surface",
+    "statistics_saved_before_reset": true
+  }
+}

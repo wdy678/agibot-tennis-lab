@@ -1,0 +1,105 @@
+# C++
+**/build*/
+**/*.so
+**/*.log*
+
+# Omniverse
+**/*.dmp
+**/.thumbs
+
+# No USD files allowed in the repo
+**/*.usd
+**/*.usda
+**/*.usdc
+**/*.usdz
+
+# Python
+.DS_Store
+**/*.egg-info/
+**/__pycache__/
+**/.pytest_cache/
+**/*.pyc
+**/*.pb
+
+# Docker
+docker/artifacts/
+
+# IDE
+**/.idea/
+**/.vscode/
+!.vscode/
+
+# Outputs
+**/output/*
+**/outputs/*
+**/videos/*
+**/wandb/*
+**/.neptune/*
+*.tmp
+
+# Doc Outputs
+**/docs/_build/*
+**/generated/*
+
+# Isaac-Sim packman
+_isaac_sim*
+_repo
+_build
+.lastformat
+
+# RL-Games
+**/runs/*
+**/logs/*
+**/recordings/*
+
+# Pre-Trained Checkpoints
+/.pretrained_checkpoints/
+
+# Teleop Recorded Dataset
+datasets
+
+# Generated motion archives
+*.npz
+# ...except the v3 hit clips the table-tennis tasks load by default, which are
+# shipped with the repo so `--motion_file_*` can point straight at them.
+!source/agibot_tennis_lab/agibot_tennis_lab/tasks/*/robots/a3_31dof_racket/table_tennis/*_hit_v3.npz
+
+# Generated Isaac extension assets — keep the source URDF/meshes tracked.
+source/agibot_tennis_lab/agibot_tennis_lab/assets/agibot_a3/
+
+# Local machine paths.
+scripts/setup_train_env.local.sh
+
+# Deploy-local CMake, generated Python bindings, and runtime artifacts.
+deploy/.cache/
+deploy/_deps/
+deploy/cmake-build*/
+deploy/dist/
+deploy/*.egg-info/
+deploy/*_pb2.py
+deploy/*_pb2_grpc.py
+deploy/*_aimrt_rpc_ros2.py
+deploy/log/
+deploy/test_log/
+deploy/tmp/
+deploy/compile_commands.json
+
+# Local runs, generated reports and personal working files.
+/artifacts/
+/tmp/
+/output/
+/week_report/
+/logs/
+/MUJOCO_LOG.TXT
+/p[0-9]*.json
+/*.docx
+/*.mp4
+/images/
+.env
+.env.*
+*.pem
+*.key
+.venv/
+venv/
+# Prebuilt web replay also exists inside the reference zip.
+/data/serve_reference/vertical_drop/extracted/replay.json

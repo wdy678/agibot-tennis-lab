@@ -1,0 +1,95 @@
+{
+  "diagnostic": "scripted references replayed through DropServeEnv.step",
+  "policy_control_rate_hz": 50.0,
+  "episode_steps": 142,
+  "contact_detected": true,
+  "contact_time_s": 0.8199999999999374,
+  "crossed_net": true,
+  "net_crossing_time_s": 2.120000000000185,
+  "ball_pos_at_net_crossing_m": [
+    1.9918326139450073,
+    0.6406052708625793,
+    0.945774495601654
+  ],
+  "net_plane_crossing_pos_m": [
+    1.9700000286102295,
+    0.6301543712615967,
+    0.9596652984619141
+  ],
+  "landed_on_opponent_side": true,
+  "landing_pos_m": [
+    2.564626693725586,
+    0.924087643623352,
+    0.759581446647644
+  ],
+  "episode_success": false,
+  "target_xy_m": [
+    2.4700000286102295,
+    0.0
+  ],
+  "terminal_episode_stats": {
+    "contact_rate": 1.0,
+    "net_cross_rate": 1.0,
+    "success_rate": 0.0
+  },
+  "event_log": [
+    {
+      "event": "racket_face_contact",
+      "time_s": 0.8199999999999374,
+      "ball_pos_m": [
+        0.18094798607723414,
+        -0.15924567166229586,
+        1.2295955498150148
+      ],
+      "ball_vel_mps": [
+        1.4940612427658801,
+        0.6147807090837797,
+        1.1632992443216716
+      ],
+      "racket_normal_world": [
+        -0.476203054189682,
+        -0.24342232942581177,
+        -0.8449711203575134
+      ]
+    },
+    {
+      "event": "net_crossing",
+      "time_s": 2.120000000000185,
+      "ball_pos_m": [
+        1.9918326139450073,
+        0.6406052708625793,
+        0.945774495601654
+      ]
+    },
+    {
+      "event": "table_landing",
+      "ball_pos_m": [
+        2.564626693725586,
+        0.924087643623352,
+        0.759581446647644
+      ]
+    }
+  ],
+  "q_pre_action_clipped": false,
+  "q_pre_action_by_joint": {
+    "right_shoulder_pitch_joint": -7.561486721038818,
+    "right_shoulder_roll_joint": -7.484443187713623,
+    "right_shoulder_yaw_joint": 8.867759704589844,
+    "right_elbow_joint": -6.224654674530029,
+    "right_wrist_roll_joint": -2.4012224674224854,
+    "right_wrist_pitch_joint": -4.379549026489258,
+    "right_wrist_yaw_joint": 2.7357070446014404
+  },
+  "right_arm_q_at_end_rad": [
+    0.2,
+    -0.15,
+    0.0,
+    0.3,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "reference_standalone_contact": true,
+  "reference_standalone_crossed_net": true,
+  "reference_standalone_net_clearance_m": 0.028526868649014547
+}

@@ -1,0 +1,90 @@
+{
+  "timestamp": "2026-11-04T19:21:21.656334",
+  "targets": {
+    "left": {
+      "target_xy": [
+        2.47,
+        -0.4
+      ],
+      "best_params": {
+        "normal_y": 0.03,
+        "normal_z": -0.92,
+        "hit_x": -0.04,
+        "swing_y": -0.06,
+        "t_hit": 0.14,
+        "t_post": 0.2
+      },
+      "stats": {
+        "n_replay": 10,
+        "n_success": 10,
+        "success_rate": 1.0,
+        "landing_x_mean": 2.235508060853732,
+        "landing_x_std": 0.0,
+        "landing_y_mean": -0.27157819263878735,
+        "landing_y_std": 5.551115123125783e-17,
+        "error_mean": 0.26735487676587744,
+        "error_std": 5.551115123125783e-17,
+        "error_min": 0.2673548767658775,
+        "error_max": 0.2673548767658775,
+        "failure_reasons": []
+      }
+    },
+    "center": {
+      "target_xy": [
+        2.47,
+        0.0
+      ],
+      "best_params": {
+        "normal_y": 0.06,
+        "normal_z": -0.92,
+        "hit_x": -0.04,
+        "swing_y": -0.04,
+        "t_hit": 0.14,
+        "t_post": 0.18
+      },
+      "stats": {
+        "n_replay": 10,
+        "n_success": 10,
+        "success_rate": 1.0,
+        "landing_x_mean": 2.582933502406905,
+        "landing_x_std": 0.0,
+        "landing_y_mean": -0.09406707719758751,
+        "landing_y_std": 1.3877787807814457e-17,
+        "error_mean": 0.14697819899014714,
+        "error_std": 0.0,
+        "error_min": 0.14697819899014714,
+        "error_max": 0.14697819899014714,
+        "failure_reasons": []
+      }
+    },
+    "right": {
+      "target_xy": [
+        2.47,
+        0.4
+      ],
+      "best_params": {
+        "normal_y": 0.03,
+        "normal_z": -0.92,
+        "hit_x": -0.04,
+        "swing_y": -0.02,
+        "t_hit": 0.14,
+        "t_post": 0.2
+      },
+      "stats": {
+        "n_replay": 10,
+        "n_success": 10,
+        "success_rate": 1.0,
+        "landing_x_mean": 2.547993008556999,
+        "landing_x_std": 4.440892098500626e-16,
+        "landing_y_mean": 0.45087355242958455,
+        "landing_y_std": 5.551115123125783e-17,
+        "error_mean": 0.09311835329610227,
+        "error_std": 0.0,
+        "error_min": 0.09311835329610227,
+        "error_max": 0.09311835329610227,
+        "failure_reasons": []
+      }
+    }
+  },
+  "lateral_order_valid": true
+}

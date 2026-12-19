@@ -1,0 +1,40 @@
+joint_names: [left_hip_pitch_joint, right_hip_pitch_joint, waist_yaw_joint, left_hip_roll_joint,
+  right_hip_roll_joint, waist_roll_joint, left_hip_yaw_joint, right_hip_yaw_joint,
+  waist_pitch_joint, left_knee_joint, right_knee_joint, head_yaw_joint, left_shoulder_pitch_joint,
+  right_shoulder_pitch_joint, left_ankle_pitch_joint, right_ankle_pitch_joint, head_pitch_joint,
+  left_shoulder_roll_joint, right_shoulder_roll_joint, left_ankle_roll_joint, right_ankle_roll_joint,
+  left_shoulder_yaw_joint, right_shoulder_yaw_joint, left_elbow_joint, right_elbow_joint,
+  left_wrist_roll_joint, right_wrist_roll_joint, left_wrist_pitch_joint, right_wrist_pitch_joint,
+  left_wrist_yaw_joint, right_wrist_yaw_joint]
+step_dt: 0.02
+stiffness: [80.0, 80.0, 85.0, 120.0, 120.0, 50.0, 80.0, 80.0, 50.0, 250.0, 250.0,
+  40.0, 40.0, 40.0, 50.0, 50.0, 40.0, 40.0, 40.0, 50.0, 50.0, 30.0, 30.0, 30.0, 30.0,
+  30.0, 30.0, 20.0, 20.0, 20.0, 20.0]
+damping: [3.0, 3.0, 3.0, 4.0, 4.0, 2.0, 3.0, 3.0, 2.0, 8.0, 8.0, 2.0, 3.0, 3.0, 2.0,
+  2.0, 2.0, 3.0, 3.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+default_joint_pos: [-0.149446, -0.145001, -0.000322, 0.006793, 0.001254, 0.006357,
+  -0.007798, -0.003451, 0.001114, 0.296673, 0.29365, 0.0, 0.205379, 0.20073, -0.154853,
+  -0.147494, 0.0, 0.141018, -0.140027, -0.004089, -0.009208, -0.009017, -0.004559,
+  0.307418, 0.294131, 0.001288, -0.000957, 0.004657, 0.008741, 0.00272, 0.002241]
+actions:
+  joint_pos:
+    scale: [0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25,
+      0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25,
+      0.25, 0.25, 0.25, 0.25]
+    offset: [-0.149446, -0.145001, -0.000322, 0.006793, 0.001254, 0.006357, -0.007798,
+      -0.003451, 0.001114, 0.296673, 0.29365, 0.205379, 0.20073, -0.154853, -0.147494,
+      0.141018, -0.140027, -0.004089, -0.009208, -0.009017, -0.004559, 0.307418, 0.294131,
+      0.001288, -0.000957, 0.004657, 0.008741, 0.00272, 0.002241]
+    joint_ids: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 17, 18, 19, 20,
+      21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+observations:
+  base_ang_vel: {history_length: 1}
+  projected_gravity: {history_length: 1}
+  joint_pos: {history_length: 1}
+  joint_vel: {history_length: 1}
+  actions: {history_length: 1}
+  base_forward_vector: {history_length: 1}
+  fixed_station_error_xy: {history_length: 1}
+  racket_target_pos: {history_length: 1}
+  racket_target_vel_w: {history_length: 1}
+  time_to_strike: {history_length: 1}

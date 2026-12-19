@@ -1,0 +1,195 @@
+{
+  "branch": "W",
+  "coverage_complete": false,
+  "groups": {
+    "smoke_A": {
+      "planned": 1,
+      "completed": 1,
+      "success": 0,
+      "min_clearance_mm": {
+        "n": 1,
+        "mean": 101.22477608677738,
+        "p90": 101.22477608677738,
+        "worst": 101.22477608677738
+      },
+      "peak_lift_mm": {
+        "n": 1,
+        "mean": 0.001005813259236099,
+        "p90": 0.001005813259236099,
+        "worst": 0.001005813259236099
+      },
+      "hold_s": {
+        "n": 1,
+        "mean": 0.0,
+        "p90": 0.0,
+        "worst": 0.0
+      },
+      "max_slip_mm": {
+        "n": 0
+      },
+      "max_drift_mm": {
+        "n": 0
+      },
+      "post_off_loss_frames": {
+        "n": 0
+      },
+      "xy_max_mm": {
+        "n": 1,
+        "mean": 0.0,
+        "p90": 0.0,
+        "worst": 0.0
+      },
+      "penetration_mm": {
+        "n": 1,
+        "mean": 0.0,
+        "p90": 0.0,
+        "worst": 0.0
+      },
+      "longest_tripod_ms": {
+        "n": 1,
+        "mean": 0.0,
+        "p90": 0.0,
+        "worst": 0.0
+      }
+    },
+    "smoke_B": {
+      "planned": 1,
+      "completed": 0,
+      "success": 0,
+      "min_clearance_mm": {
+        "n": 0
+      },
+      "peak_lift_mm": {
+        "n": 0
+      },
+      "hold_s": {
+        "n": 0
+      },
+      "max_slip_mm": {
+        "n": 0
+      },
+      "max_drift_mm": {
+        "n": 0
+      },
+      "post_off_loss_frames": {
+        "n": 0
+      },
+      "xy_max_mm": {
+        "n": 0
+      },
+      "penetration_mm": {
+        "n": 0
+      },
+      "longest_tripod_ms": {
+        "n": 0
+      }
+    },
+    "screen_A": {
+      "planned": 4,
+      "completed": 0,
+      "success": 0,
+      "min_clearance_mm": {
+        "n": 0
+      },
+      "peak_lift_mm": {
+        "n": 0
+      },
+      "hold_s": {
+        "n": 0
+      },
+      "max_slip_mm": {
+        "n": 0
+      },
+      "max_drift_mm": {
+        "n": 0
+      },
+      "post_off_loss_frames": {
+        "n": 0
+      },
+      "xy_max_mm": {
+        "n": 0
+      },
+      "penetration_mm": {
+        "n": 0
+      },
+      "longest_tripod_ms": {
+        "n": 0
+      }
+    },
+    "screen_B": {
+      "planned": 4,
+      "completed": 0,
+      "success": 0,
+      "min_clearance_mm": {
+        "n": 0
+      },
+      "peak_lift_mm": {
+        "n": 0
+      },
+      "hold_s": {
+        "n": 0
+      },
+      "max_slip_mm": {
+        "n": 0
+      },
+      "max_drift_mm": {
+        "n": 0
+      },
+      "post_off_loss_frames": {
+        "n": 0
+      },
+      "xy_max_mm": {
+        "n": 0
+      },
+      "penetration_mm": {
+        "n": 0
+      },
+      "longest_tripod_ms": {
+        "n": 0
+      }
+    }
+  },
+  "missing": [
+    [
+      "center",
+      "B"
+    ],
+    [
+      "x_plus",
+      "A"
+    ],
+    [
+      "x_plus",
+      "B"
+    ],
+    [
+      "x_minus",
+      "A"
+    ],
+    [
+      "x_minus",
+      "B"
+    ],
+    [
+      "y_plus",
+      "A"
+    ],
+    [
+      "y_plus",
+      "B"
+    ],
+    [
+      "y_minus",
+      "A"
+    ],
+    [
+      "y_minus",
+      "B"
+    ]
+  ],
+  "failures": [
+    [
+      "W_rest"
+    ]
+  ]
+}

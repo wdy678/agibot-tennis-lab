@@ -1,0 +1,6 @@
+L_thumb_pip_joint	L_thumb_mcp_joint	1.33	0.0
+L_thumb_dip_joint	L_thumb_mcp_joint	1.3	0.0
+L_index_dip_joint	L_index_pip_joint	1.097	0.0
+L_middle_dip_joint	L_middle_pip_joint	1.097	0.0
+L_ring_dip_joint	L_ring_pip_joint	1.097	0.0
+L_pinky_dip_joint	L_pinky_pip_joint	1.097	0.0

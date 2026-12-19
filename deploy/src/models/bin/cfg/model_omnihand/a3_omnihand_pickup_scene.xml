@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- Left-hand tabletop pickup scene (EXP-20261130-PICKUP-001).
+
+     Same robot / ball / table assets as the frozen drop-serve scene.  The only
+     differences are the fixed pelvis station (x=0.30, weld relpose) and the
+     keyframe: toss_ball rests at the nominal pickup spot on the near half of
+     the table; the table asset's own pingpong_ball is parked far away and
+     never participates in the task.
+
+     The ball is a free body.  There is no ball-palm weld, no ball-hand
+     equality constraint and no mocap ball.  The left-hand collision meshes
+     are active, so pickup must come from real finger contacts.
+-->
+<mujoco model="A3T2.5_omnihand_left_hand_tabletop_pickup">
+  <include file="a3_omnihand_body.xml" />
+  <include file="pingpong_ball_toss.xml" />
+  <include file="../model/pingpong_table.xml" />
+
+  <option timestep="0.00025" />
+
+  <visual>
+    <global offwidth="1280" offheight="720" />
+  </visual>
+
+  <keyframe>
+    <key name="stand"
+         qpos="0.30 0 1.06839 1 0 0 0 0 0 0 0 0 0.235516 -0.044014 0.244366 -0.585528 -1.66477 0.210081 0.355242 -0.45 0.75 -0.35 0 0 0.05 0.25 0 0.25 0 -0.05 0.25 0 -0.05 0.25 0 0.2 -0.15 0 0.3 0 0 0 -0.15 0 0 0.3 -0.15 0 -0.15 0 0 0.3 -0.15 0 0.68 0.15 0.78 1 0 0 0 10 10 0.5 1 0 0 0"
+         qvel="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0" />
+  </keyframe>
+
+  <equality>
+    <weld name="pickup_base_weld" body1="world" body2="pelvis_link"
+          relpose="0.30 0 1.06839 1 0 0 0" active="true"
+          solref="0.002 1" solimp="0.99 0.999 0.001" />
+  </equality>
+
+  <!-- Only the duplicate right-hand visual bodies are excluded from toss_ball.
+       Left palm/finger contacts stay fully active. -->
+  <contact>
+    <exclude body1="toss_ball" body2="right_hand_pingpong_Link" />
+    <exclude body1="toss_ball" body2="pingpong_red_Link" />
+    <exclude body1="toss_ball" body2="pingpong_black_Link" />
+  </contact>
+</mujoco>

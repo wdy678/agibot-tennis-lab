@@ -1,0 +1,387 @@
+{
+  "center_A": {
+    "frames": 28801,
+    "min_clearance_mm": 3.681885244259938,
+    "foot_max_mm": 7.331509943505417,
+    "wrist_end_approach_error_mm": 6.500213113573796,
+    "height_final_mm": -0.00048475021119376294,
+    "hand_table_contact_steps": 0,
+    "contact_pairs": [
+      [
+        0,
+        111
+      ],
+      [
+        0,
+        125
+      ],
+      [
+        142,
+        126
+      ]
+    ]
+  },
+  "center_B": {
+    "frames": 27929,
+    "min_clearance_mm": 4.222730989263762,
+    "foot_max_mm": 7.125004976990497,
+    "wrist_end_approach_error_mm": 6.500213113573796,
+    "height_final_mm": 149.74946894495056,
+    "hand_table_contact_steps": 0,
+    "contact_pairs": [
+      [
+        0,
+        111
+      ],
+      [
+        0,
+        125
+      ],
+      [
+        142,
+        45
+      ],
+      [
+        142,
+        51
+      ],
+      [
+        142,
+        63
+      ],
+      [
+        142,
+        126
+      ]
+    ],
+    "hold_range_mm": [
+      149.36197891230728,
+      150.30047626530762
+    ],
+    "probe_range_mm": [
+      9.282012059215416,
+      9.884083058042892
+    ],
+    "off_step": 11727,
+    "hold_start": 19928,
+    "hold_s": 2.0,
+    "slip_mm": 0.016535208355748877,
+    "horizontal_drift_mm": 0.4349451893347624,
+    "minimum_paired_fraction": 1.0,
+    "mean_hold_force_N": [
+      0.1035405222832625,
+      0.1028067938350534,
+      0.10370382891351705
+    ],
+    "prelift_xy_mm": 0.6574753573370701,
+    "min_three_force_after_lift_N": 0.07638898829234209
+  },
+  "x_plus_A": {
+    "frames": 28801,
+    "min_clearance_mm": 3.909556600066703,
+    "foot_max_mm": 7.397951542074833,
+    "wrist_end_approach_error_mm": 6.255770872138623,
+    "height_final_mm": -0.00020485543972270648,
+    "hand_table_contact_steps": 0,
+    "contact_pairs": [
+      [
+        0,
+        111
+      ],
+      [
+        0,
+        125
+      ],
+      [
+        142,
+        126
+      ]
+    ]
+  },
+  "x_plus_B": {
+    "frames": 27889,
+    "min_clearance_mm": 4.149136975456946,
+    "foot_max_mm": 7.4339484490758485,
+    "wrist_end_approach_error_mm": 6.255770872138623,
+    "height_final_mm": 149.72866251329185,
+    "hand_table_contact_steps": 0,
+    "contact_pairs": [
+      [
+        0,
+        111
+      ],
+      [
+        0,
+        125
+      ],
+      [
+        142,
+        45
+      ],
+      [
+        142,
+        51
+      ],
+      [
+        142,
+        63
+      ],
+      [
+        142,
+        126
+      ]
+    ],
+    "hold_range_mm": [
+      149.48313631405173,
+      150.23404305551557
+    ],
+    "probe_range_mm": [
+      9.153990286471569,
+      10.063761067151678
+    ],
+    "off_step": 11686,
+    "hold_start": 19888,
+    "hold_s": 2.0,
+    "slip_mm": 0.02012499501721574,
+    "horizontal_drift_mm": 0.34389408598249643,
+    "minimum_paired_fraction": 1.0,
+    "mean_hold_force_N": [
+      0.10354857418993604,
+      0.10284106491183137,
+      0.1037100678354026
+    ],
+    "prelift_xy_mm": 0.6169861972559042,
+    "min_three_force_after_lift_N": 0.0736973641733355
+  },
+  "x_minus_A": {
+    "frames": 28801,
+    "min_clearance_mm": 3.897955824081693,
+    "foot_max_mm": 7.418338098209187,
+    "wrist_end_approach_error_mm": 6.403989245734559,
+    "height_final_mm": 0.0004286526362751175,
+    "hand_table_contact_steps": 0,
+    "contact_pairs": [
+      [
+        0,
+        111
+      ],
+      [
+        0,
+        125
+      ],
+      [
+        142,
+        126
+      ]
+    ]
+  },
+  "x_minus_B": {
+    "frames": 27969,
+    "min_clearance_mm": 4.1825609887612,
+    "foot_max_mm": 7.640844778473872,
+    "wrist_end_approach_error_mm": 6.403989245734559,
+    "height_final_mm": 149.76955124174017,
+    "hand_table_contact_steps": 0,
+    "contact_pairs": [
+      [
+        0,
+        111
+      ],
+      [
+        0,
+        125
+      ],
+      [
+        142,
+        45
+      ],
+      [
+        142,
+        51
+      ],
+      [
+        142,
+        63
+      ],
+      [
+        142,
+        126
+      ]
+    ],
+    "hold_range_mm": [
+      149.57857669132002,
+      150.1153817007056
+    ],
+    "probe_range_mm": [
+      8.887804179529057,
+      10.683144000642631
+    ],
+    "off_step": 11767,
+    "hold_start": 19968,
+    "hold_s": 2.0,
+    "slip_mm": 0.015114547818038242,
+    "horizontal_drift_mm": 0.3276873078548569,
+    "minimum_paired_fraction": 1.0,
+    "mean_hold_force_N": [
+      0.10354220359262506,
+      0.10287731634722057,
+      0.10374530566754214
+    ],
+    "prelift_xy_mm": 0.7471977987674483,
+    "min_three_force_after_lift_N": 0.07757670956244764
+  },
+  "y_plus_A": {
+    "frames": 28801,
+    "min_clearance_mm": 3.9288908209794937,
+    "foot_max_mm": 7.390407056165494,
+    "wrist_end_approach_error_mm": 6.22392450099517,
+    "height_final_mm": -0.00048475021119376294,
+    "hand_table_contact_steps": 0,
+    "contact_pairs": [
+      [
+        0,
+        111
+      ],
+      [
+        0,
+        125
+      ],
+      [
+        142,
+        126
+      ]
+    ]
+  },
+  "y_plus_B": {
+    "frames": 28049,
+    "min_clearance_mm": 4.228989788930635,
+    "foot_max_mm": 7.5841530702736,
+    "wrist_end_approach_error_mm": 6.22392450099517,
+    "height_final_mm": 150.14754677111398,
+    "hand_table_contact_steps": 0,
+    "contact_pairs": [
+      [
+        0,
+        111
+      ],
+      [
+        0,
+        125
+      ],
+      [
+        142,
+        45
+      ],
+      [
+        142,
+        51
+      ],
+      [
+        142,
+        63
+      ],
+      [
+        142,
+        126
+      ]
+    ],
+    "hold_range_mm": [
+      149.31858279685395,
+      150.19246840753374
+    ],
+    "probe_range_mm": [
+      8.924139032701838,
+      10.29298740532958
+    ],
+    "off_step": 11820,
+    "hold_start": 20048,
+    "hold_s": 2.0,
+    "slip_mm": 0.02014227770456089,
+    "horizontal_drift_mm": 0.2333682653503923,
+    "minimum_paired_fraction": 1.0,
+    "mean_hold_force_N": [
+      0.10355545288803107,
+      0.10286723472034684,
+      0.10373955339014952
+    ],
+    "prelift_xy_mm": 0.6962776344227198,
+    "min_three_force_after_lift_N": 0.0656937393383244
+  },
+  "y_minus_A": {
+    "frames": 28801,
+    "min_clearance_mm": 3.924107434583445,
+    "foot_max_mm": 7.758594321278354,
+    "wrist_end_approach_error_mm": 6.237427116144293,
+    "height_final_mm": -0.00020485543961168418,
+    "hand_table_contact_steps": 0,
+    "contact_pairs": [
+      [
+        0,
+        111
+      ],
+      [
+        0,
+        125
+      ],
+      [
+        142,
+        126
+      ]
+    ]
+  },
+  "y_minus_B": {
+    "frames": 27873,
+    "min_clearance_mm": 4.215362156506066,
+    "foot_max_mm": 7.268722870915648,
+    "wrist_end_approach_error_mm": 6.237427116144293,
+    "height_final_mm": 149.72606793906863,
+    "hand_table_contact_steps": 0,
+    "contact_pairs": [
+      [
+        0,
+        111
+      ],
+      [
+        0,
+        125
+      ],
+      [
+        142,
+        45
+      ],
+      [
+        142,
+        51
+      ],
+      [
+        142,
+        63
+      ],
+      [
+        142,
+        126
+      ]
+    ],
+    "hold_range_mm": [
+      149.0128701385851,
+      150.24477917982904
+    ],
+    "probe_range_mm": [
+      9.298303262117113,
+      10.022346297352547
+    ],
+    "off_step": 11663,
+    "hold_start": 19872,
+    "hold_s": 2.0,
+    "slip_mm": 0.01454375093264701,
+    "horizontal_drift_mm": 0.43274617631832196,
+    "minimum_paired_fraction": 1.0,
+    "mean_hold_force_N": [
+      0.10358107356765114,
+      0.10285670763042414,
+      0.10374360140979878
+    ],
+    "prelift_xy_mm": 0.5890908725070085,
+    "min_three_force_after_lift_N": 0.060554060684799293
+  }
+}

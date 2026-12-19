@@ -1,0 +1,983 @@
+{
+  "timestamp": "2026-11-04T17:14:49.874656",
+  "results": [
+    {
+      "desired_normal_y": -0.4,
+      "swing_y_offset": -0.1,
+      "contact": true,
+      "contact_time_s": 0.8192499999999375,
+      "ball_velocity_pre_impact": [
+        2.5348643611741074e-08,
+        1.0070042470849756e-07,
+        -1.6554375615594303
+      ],
+      "ball_velocity_post_impact": [
+        1.3997647266630788,
+        1.01933737301712,
+        1.1788620906400704
+      ],
+      "landing_pos": null,
+      "crossed_net": false,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": -0.4,
+      "swing_y_offset": -0.08,
+      "contact": true,
+      "contact_time_s": 0.8174999999999377,
+      "ball_velocity_pre_impact": [
+        2.5348643611741074e-08,
+        1.0070042470849756e-07,
+        -1.6382700615594306
+      ],
+      "ball_velocity_post_impact": [
+        1.3561241077202053,
+        0.9367554114230705,
+        1.2077424888009711
+      ],
+      "landing_pos": [
+        1.970036041254732,
+        1.16784478189993,
+        0.5650205707687386
+      ],
+      "landing_x": 1.970036041254732,
+      "landing_y": 1.16784478189993,
+      "crossed_net": true,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": -0.4,
+      "swing_y_offset": -0.06,
+      "contact": true,
+      "contact_time_s": 0.8164999999999378,
+      "ball_velocity_pre_impact": [
+        2.5348643611741074e-08,
+        1.0070042470849756e-07,
+        -1.6284600615594307
+      ],
+      "ball_velocity_post_impact": [
+        1.311986810778067,
+        0.8883562760313273,
+        1.0682976199619474
+      ],
+      "landing_pos": [
+        1.970066587319051,
+        1.1621098397073806,
+        0.12924867023261385
+      ],
+      "landing_x": 1.970066587319051,
+      "landing_y": 1.1621098397073806,
+      "crossed_net": true,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": -0.4,
+      "swing_y_offset": -0.04,
+      "contact": true,
+      "contact_time_s": 0.8174999999999377,
+      "ball_velocity_pre_impact": [
+        2.5348643611741074e-08,
+        1.0070042470849756e-07,
+        -1.6382700615594306
+      ],
+      "ball_velocity_post_impact": [
+        1.3879472041150258,
+        1.0308339389167365,
+        1.164027815350964
+      ],
+      "landing_pos": null,
+      "crossed_net": false,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": -0.4,
+      "swing_y_offset": -0.02,
+      "contact": true,
+      "contact_time_s": 0.8202499999999374,
+      "ball_velocity_pre_impact": [
+        2.5348643611741074e-08,
+        1.0070042470849756e-07,
+        -1.6652475615594302
+      ],
+      "ball_velocity_post_impact": [
+        1.5397667175747336,
+        1.2760725910292898,
+        1.1624211342604953
+      ],
+      "landing_pos": null,
+      "crossed_net": false,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": -0.4,
+      "swing_y_offset": 0.0,
+      "contact": true,
+      "contact_time_s": 0.8269999999999367,
+      "ball_velocity_pre_impact": [
+        2.5348643611741074e-08,
+        1.0070042470849756e-07,
+        -1.7314650615594294
+      ],
+      "ball_velocity_post_impact": [
+        1.6480852964667478,
+        1.5604763099040442,
+        1.0668490024939612
+      ],
+      "landing_pos": [
+        1.9702496085642789,
+        1.5880652467346863,
+        0.08139433640683419
+      ],
+      "landing_x": 1.9702496085642789,
+      "landing_y": 1.5880652467346863,
+      "crossed_net": true,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": -0.2,
+      "swing_y_offset": -0.1,
+      "contact": true,
+      "contact_time_s": 0.8134999999999382,
+      "ball_velocity_pre_impact": [
+        -1.0102374475928844e-08,
+        -8.54926931769295e-10,
+        -1.599029990139175
+      ],
+      "ball_velocity_post_impact": [
+        1.6084453383263135,
+        0.5972988260492654,
+        1.721164320906644
+      ],
+      "landing_pos": null,
+      "crossed_net": false,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": -0.2,
+      "swing_y_offset": -0.08,
+      "contact": true,
+      "contact_time_s": 0.8132499999999382,
+      "ball_velocity_pre_impact": [
+        -1.0102374475928844e-08,
+        -8.54926931769295e-10,
+        -1.596577490139175
+      ],
+      "ball_velocity_post_impact": [
+        1.516922776370295,
+        0.40430373842997225,
+        1.4836074644688106
+      ],
+      "landing_pos": [
+        3.4501492967729703,
+        0.8651825321482708,
+        0.7696927669194107
+      ],
+      "landing_x": 3.4501492967729703,
+      "landing_y": 0.8651825321482708,
+      "crossed_net": true,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": -0.2,
+      "swing_y_offset": -0.06,
+      "contact": true,
+      "contact_time_s": 0.8134999999999382,
+      "ball_velocity_pre_impact": [
+        -1.0102374475928844e-08,
+        -8.54926931769295e-10,
+        -1.599029990139175
+      ],
+      "ball_velocity_post_impact": [
+        1.4724168601697554,
+        0.5137584143104402,
+        1.4522198092465783
+      ],
+      "landing_pos": [
+        2.7855154570107286,
+        0.8466547543967475,
+        0.7699687190705427
+      ],
+      "landing_x": 2.7855154570107286,
+      "landing_y": 0.8466547543967475,
+      "crossed_net": true,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": -0.2,
+      "swing_y_offset": -0.04,
+      "contact": true,
+      "contact_time_s": 0.8154999999999379,
+      "ball_velocity_pre_impact": [
+        -1.0102374475928844e-08,
+        -8.54926931769295e-10,
+        -1.6186499901391747
+      ],
+      "ball_velocity_post_impact": [
+        1.537839204773564,
+        0.6458264558703933,
+        1.531788222143762
+      ],
+      "landing_pos": [
+        2.595928214025695,
+        0.9162811773384181,
+        0.7698848296023578
+      ],
+      "landing_x": 2.595928214025695,
+      "landing_y": 0.9162811773384181,
+      "crossed_net": true,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": -0.2,
+      "swing_y_offset": -0.02,
+      "contact": true,
+      "contact_time_s": 0.8209999999999373,
+      "ball_velocity_pre_impact": [
+        -1.0102374475928844e-08,
+        -8.54926931769295e-10,
+        -1.672604990139174
+      ],
+      "ball_velocity_post_impact": [
+        1.7332976247118166,
+        0.8765004259323931,
+        1.462262170698166
+      ],
+      "landing_pos": null,
+      "crossed_net": false,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": -0.2,
+      "swing_y_offset": 0.0,
+      "contact": true,
+      "contact_time_s": 0.8319999999999361,
+      "ball_velocity_pre_impact": [
+        -1.0102374475928844e-08,
+        -8.54926931769295e-10,
+        -1.7805149901391726
+      ],
+      "ball_velocity_post_impact": [
+        1.9806367104939786,
+        1.2925835805728667,
+        1.5154013955499563
+      ],
+      "landing_pos": [
+        2.1256182606177583,
+        1.1365233497466996,
+        0.7694275464914495
+      ],
+      "landing_x": 2.1256182606177583,
+      "landing_y": 1.1365233497466996,
+      "crossed_net": true,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": -0.1,
+      "swing_y_offset": -0.1,
+      "contact": true,
+      "contact_time_s": 0.8109999999999384,
+      "ball_velocity_pre_impact": [
+        -3.0889519257236444e-09,
+        -2.0870278744835487e-09,
+        -1.5745049927639254
+      ],
+      "ball_velocity_post_impact": [
+        1.6707200700413403,
+        0.40231594628069184,
+        1.751839838910779
+      ],
+      "landing_pos": null,
+      "crossed_net": false,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": -0.1,
+      "swing_y_offset": -0.08,
+      "contact": true,
+      "contact_time_s": 0.8109999999999384,
+      "ball_velocity_pre_impact": [
+        -3.0889519257236444e-09,
+        -2.0870278744835487e-09,
+        -1.5745049927639254
+      ],
+      "ball_velocity_post_impact": [
+        1.4843157607252515,
+        0.1719063395860286,
+        1.4986024883472613
+      ],
+      "landing_pos": [
+        3.456469017469245,
+        0.36994605424648075,
+        0.7698286399552473
+      ],
+      "landing_x": 3.456469017469245,
+      "landing_y": 0.36994605424648075,
+      "crossed_net": true,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": -0.1,
+      "swing_y_offset": -0.06,
+      "contact": true,
+      "contact_time_s": 0.8119999999999383,
+      "ball_velocity_pre_impact": [
+        -3.0889519257236444e-09,
+        -2.0870278744835487e-09,
+        -1.5843149927639253
+      ],
+      "ball_velocity_post_impact": [
+        1.5261852128373228,
+        0.25403657306036864,
+        1.5759607787592358
+      ],
+      "landing_pos": [
+        3.4071882408377276,
+        0.47468215341618564,
+        0.7698301122295667
+      ],
+      "landing_x": 3.4071882408377276,
+      "landing_y": 0.47468215341618564,
+      "crossed_net": true,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": -0.1,
+      "swing_y_offset": -0.04,
+      "contact": true,
+      "contact_time_s": 0.814749999999938,
+      "ball_velocity_pre_impact": [
+        -3.0889519257236444e-09,
+        -2.0870278744835487e-09,
+        -1.611292492763925
+      ],
+      "ball_velocity_post_impact": [
+        1.6247906367351947,
+        0.38691503560286694,
+        1.6827849949697289
+      ],
+      "landing_pos": [
+        3.4486253863499408,
+        0.8074527327262634,
+        0.7699395300978618
+      ],
+      "landing_x": 3.4486253863499408,
+      "landing_y": 0.8074527327262634,
+      "crossed_net": true,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": -0.1,
+      "swing_y_offset": -0.02,
+      "contact": true,
+      "contact_time_s": 0.8259999999999368,
+      "ball_velocity_pre_impact": [
+        -3.0889519257236444e-09,
+        -2.0870278744835487e-09,
+        -1.7216549927639235
+      ],
+      "ball_velocity_post_impact": [
+        1.9736743740615383,
+        0.657256361255118,
+        1.584044116476194
+      ],
+      "landing_pos": null,
+      "crossed_net": false,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": -0.1,
+      "swing_y_offset": 0.0,
+      "contact": true,
+      "contact_time_s": 0.8382499999999354,
+      "ball_velocity_pre_impact": [
+        -3.0889519257236444e-09,
+        -2.0870278744835487e-09,
+        -1.841827492763922
+      ],
+      "ball_velocity_post_impact": [
+        2.355391085942967,
+        1.1940719819743517,
+        1.7372548810125898
+      ],
+      "landing_pos": [
+        2.5134044870281835,
+        1.0411566392876845,
+        0.7697369388224399
+      ],
+      "landing_x": 2.5134044870281835,
+      "landing_y": 1.0411566392876845,
+      "crossed_net": true,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": 0.0,
+      "swing_y_offset": -0.1,
+      "contact": true,
+      "contact_time_s": 0.8084999999999387,
+      "ball_velocity_pre_impact": [
+        2.8556612013549675e-10,
+        1.9616037158058733e-09,
+        -1.5499799975085664
+      ],
+      "ball_velocity_post_impact": [
+        1.798648148465193,
+        0.20315890011030718,
+        1.9497006989976855
+      ],
+      "landing_pos": [
+        3.3940342654309665,
+        0.27705052502847904,
+        0.7698954628856415
+      ],
+      "landing_x": 3.3940342654309665,
+      "landing_y": 0.27705052502847904,
+      "crossed_net": true,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": 0.0,
+      "swing_y_offset": -0.08,
+      "contact": true,
+      "contact_time_s": 0.8094999999999386,
+      "ball_velocity_pre_impact": [
+        2.8556612013549675e-10,
+        1.9616037158058733e-09,
+        -1.5597899975085663
+      ],
+      "ball_velocity_post_impact": [
+        1.561029267864786,
+        -0.0813491326271964,
+        1.6619524728913122
+      ],
+      "landing_pos": [
+        3.4239591207294557,
+        -0.23606580018445197,
+        0.7698829485506267
+      ],
+      "landing_x": 3.4239591207294557,
+      "landing_y": -0.23606580018445197,
+      "crossed_net": true,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": 0.0,
+      "swing_y_offset": -0.06,
+      "contact": true,
+      "contact_time_s": 0.8109999999999384,
+      "ball_velocity_pre_impact": [
+        2.8556612013549675e-10,
+        1.9616037158058733e-09,
+        -1.574504997508566
+      ],
+      "ball_velocity_post_impact": [
+        1.6138904238611327,
+        -0.01781679034406752,
+        1.7365001006003093
+      ],
+      "landing_pos": [
+        3.363131896934596,
+        -0.12643799389197904,
+        0.7698422861468174
+      ],
+      "landing_x": 3.363131896934596,
+      "landing_y": -0.12643799389197904,
+      "crossed_net": true,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": 0.0,
+      "swing_y_offset": -0.04,
+      "contact": true,
+      "contact_time_s": 0.8154999999999379,
+      "ball_velocity_pre_impact": [
+        2.8556612013549675e-10,
+        1.9616037158058733e-09,
+        -1.6186499975085655
+      ],
+      "ball_velocity_post_impact": [
+        1.7359496342378238,
+        0.13612434976320664,
+        1.8767161609202536
+      ],
+      "landing_pos": null,
+      "crossed_net": false,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": 0.0,
+      "swing_y_offset": -0.02,
+      "contact": true,
+      "contact_time_s": 0.8274999999999366,
+      "ball_velocity_pre_impact": [
+        2.8556612013549675e-10,
+        1.9616037158058733e-09,
+        -1.736369997508564
+      ],
+      "ball_velocity_post_impact": [
+        2.0748541672695913,
+        0.44473175303764456,
+        1.747519544220862
+      ],
+      "landing_pos": [
+        3.8995148783359004,
+        0.6814585277698215,
+        0.7694770360924135
+      ],
+      "landing_x": 3.8995148783359004,
+      "landing_y": 0.6814585277698215,
+      "crossed_net": true,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": 0.0,
+      "swing_y_offset": 0.0,
+      "contact": true,
+      "contact_time_s": 0.8482499999999343,
+      "ball_velocity_pre_impact": [
+        2.8556612013549675e-10,
+        1.9616037158058733e-09,
+        -1.9399274975085614
+      ],
+      "ball_velocity_post_impact": [
+        2.7138429793323864,
+        1.1073129487693611,
+        1.7262426149149
+      ],
+      "landing_pos": [
+        2.9100981220009166,
+        0.9727289140797828,
+        0.7698670887762135
+      ],
+      "landing_x": 2.9100981220009166,
+      "landing_y": 0.9727289140797828,
+      "crossed_net": true,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": 0.1,
+      "swing_y_offset": -0.1,
+      "contact": true,
+      "contact_time_s": 0.805999999999939,
+      "ball_velocity_pre_impact": [
+        -9.744061565804278e-09,
+        5.99820138126418e-09,
+        -1.5254549924065515
+      ],
+      "ball_velocity_post_impact": [
+        1.8524618816900478,
+        0.2706043277887824,
+        1.8956618325685375
+      ],
+      "landing_pos": [
+        3.5485518942593974,
+        0.41935225700373896,
+        0.7697276814413776
+      ],
+      "landing_x": 3.5485518942593974,
+      "landing_y": 0.41935225700373896,
+      "crossed_net": true,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": 0.1,
+      "swing_y_offset": -0.08,
+      "contact": true,
+      "contact_time_s": 0.8067499999999389,
+      "ball_velocity_pre_impact": [
+        -9.744061565804278e-09,
+        5.99820138126418e-09,
+        -1.5328124924065514
+      ],
+      "ball_velocity_post_impact": [
+        1.604894010845555,
+        -0.40560192048326354,
+        1.7555599571142897
+      ],
+      "landing_pos": null,
+      "crossed_net": false,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": 0.1,
+      "swing_y_offset": -0.06,
+      "contact": true,
+      "contact_time_s": 0.8094999999999386,
+      "ball_velocity_pre_impact": [
+        -9.744061565804278e-09,
+        5.99820138126418e-09,
+        -1.559789992406551
+      ],
+      "ball_velocity_post_impact": [
+        1.6599415679613414,
+        -0.3221779204929898,
+        1.8428370022562959
+      ],
+      "landing_pos": null,
+      "crossed_net": false,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": 0.1,
+      "swing_y_offset": -0.04,
+      "contact": true,
+      "contact_time_s": 0.814999999999938,
+      "ball_velocity_pre_impact": [
+        -9.744061565804278e-09,
+        5.99820138126418e-09,
+        -1.6137449924065503
+      ],
+      "ball_velocity_post_impact": [
+        1.7854609399183905,
+        -0.1600614410812156,
+        1.9713078406352615
+      ],
+      "landing_pos": [
+        3.5576490843898783,
+        -0.45457657159368864,
+        0.7698822221841034
+      ],
+      "landing_x": 3.5576490843898783,
+      "landing_y": -0.45457657159368864,
+      "crossed_net": true,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": 0.1,
+      "swing_y_offset": -0.02,
+      "contact": true,
+      "contact_time_s": 0.8312499999999362,
+      "ball_velocity_pre_impact": [
+        -9.744061565804278e-09,
+        5.99820138126418e-09,
+        -1.7731574924065483
+      ],
+      "ball_velocity_post_impact": [
+        2.2955845356966496,
+        0.24056890194360034,
+        1.967428701122097
+      ],
+      "landing_pos": [
+        3.5682589987837146,
+        0.20585919252894505,
+        0.7695552575651426
+      ],
+      "landing_x": 3.5682589987837146,
+      "landing_y": 0.20585919252894505,
+      "crossed_net": true,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": 0.1,
+      "swing_y_offset": 0.0,
+      "contact": true,
+      "contact_time_s": 0.8547499999999336,
+      "ball_velocity_pre_impact": [
+        -9.744061565804278e-09,
+        5.99820138126418e-09,
+        -2.0036924924065453
+      ],
+      "ball_velocity_post_impact": [
+        3.157212149553402,
+        1.0180841935364864,
+        2.0328025529583535
+      ],
+      "landing_pos": null,
+      "crossed_net": false,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": 0.2,
+      "swing_y_offset": -0.1,
+      "contact": true,
+      "contact_time_s": 0.8024999999999394,
+      "ball_velocity_pre_impact": [
+        5.126884200773168e-07,
+        -2.458932003157555e-07,
+        -1.4911203648625493
+      ],
+      "ball_velocity_post_impact": [
+        1.349397985543383,
+        1.0508367379759849,
+        0.6255367388433588
+      ],
+      "landing_pos": null,
+      "crossed_net": false,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": 0.2,
+      "swing_y_offset": -0.08,
+      "contact": true,
+      "contact_time_s": 0.7999999999999396,
+      "ball_velocity_pre_impact": [
+        5.126884200773168e-07,
+        -2.458932003157555e-07,
+        -1.4665953648625496
+      ],
+      "ball_velocity_post_impact": [
+        1.724762003113791,
+        -0.711904016550679,
+        2.1567867631875495
+      ],
+      "landing_pos": [
+        2.2926975359154014,
+        -1.0293252855445556,
+        0.769686645273622
+      ],
+      "landing_x": 2.2926975359154014,
+      "landing_y": -1.0293252855445556,
+      "crossed_net": true,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": 0.2,
+      "swing_y_offset": -0.06,
+      "contact": true,
+      "contact_time_s": 0.8009999999999395,
+      "ball_velocity_pre_impact": [
+        5.126884200773168e-07,
+        -2.458932003157555e-07,
+        -1.4764053648625495
+      ],
+      "ball_velocity_post_impact": [
+        1.6411030908255493,
+        -0.7382586870630882,
+        2.0868961787495772
+      ],
+      "landing_pos": [
+        2.133056060079457,
+        -1.0463659985493676,
+        0.7696204675773569
+      ],
+      "landing_x": 2.133056060079457,
+      "landing_y": -1.0463659985493676,
+      "crossed_net": true,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": 0.2,
+      "swing_y_offset": -0.04,
+      "contact": true,
+      "contact_time_s": 0.8017499999999395,
+      "ball_velocity_pre_impact": [
+        5.126884200773168e-07,
+        -2.458932003157555e-07,
+        -1.4837628648625494
+      ],
+      "ball_velocity_post_impact": [
+        1.4429614857408075,
+        -0.6134831572359113,
+        1.7072812419216248
+      ],
+      "landing_pos": [
+        1.9701816989848502,
+        -0.9325410010847215,
+        0.009570492189762655
+      ],
+      "landing_x": 1.9701816989848502,
+      "landing_y": -0.9325410010847215,
+      "crossed_net": true,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": 0.2,
+      "swing_y_offset": -0.02,
+      "contact": true,
+      "contact_time_s": 0.8172499999999377,
+      "ball_velocity_pre_impact": [
+        5.126884200773168e-07,
+        -2.458932003157555e-07,
+        -1.6358178648625474
+      ],
+      "ball_velocity_post_impact": [
+        2.0124366674997645,
+        -0.3557200852666695,
+        2.217525833463352
+      ],
+      "landing_pos": [
+        3.3876840793472454,
+        -0.736436108104593,
+        0.7694563244808681
+      ],
+      "landing_x": 3.3876840793472454,
+      "landing_y": -0.736436108104593,
+      "crossed_net": true,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": 0.2,
+      "swing_y_offset": 0.0,
+      "contact": true,
+      "contact_time_s": 0.8442499999999348,
+      "ball_velocity_pre_impact": [
+        5.126884200773168e-07,
+        -2.458932003157555e-07,
+        -1.900687864862544
+      ],
+      "ball_velocity_post_impact": [
+        3.1988753529015903,
+        0.2155956278596928,
+        2.066215376173404
+      ],
+      "landing_pos": null,
+      "crossed_net": false,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": 0.4,
+      "swing_y_offset": -0.1,
+      "contact": true,
+      "contact_time_s": 0.7957499999999401,
+      "ball_velocity_pre_impact": [
+        -4.81976515505947e-07,
+        -7.323129655358463e-07,
+        -1.4249001397451644
+      ],
+      "ball_velocity_post_impact": [
+        1.1906669432231982,
+        0.9970313056879875,
+        0.4571524074666863
+      ],
+      "landing_pos": null,
+      "crossed_net": false,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": 0.4,
+      "swing_y_offset": -0.08,
+      "contact": true,
+      "contact_time_s": 0.7949999999999402,
+      "ball_velocity_pre_impact": [
+        -4.81976515505947e-07,
+        -7.323129655358463e-07,
+        -1.4175426397451645
+      ],
+      "ball_velocity_post_impact": [
+        1.66819987252652,
+        -0.42842377133265036,
+        1.9646155104546164
+      ],
+      "landing_pos": null,
+      "crossed_net": false,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": 0.4,
+      "swing_y_offset": -0.06,
+      "contact": true,
+      "contact_time_s": 0.7962499999999401,
+      "ball_velocity_pre_impact": [
+        -4.81976515505947e-07,
+        -7.323129655358463e-07,
+        -1.4298051397451643
+      ],
+      "ball_velocity_post_impact": [
+        1.2565882675655804,
+        -1.040998331097626,
+        1.5211642478533967
+      ],
+      "landing_pos": null,
+      "crossed_net": false,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": 0.4,
+      "swing_y_offset": -0.04,
+      "contact": true,
+      "contact_time_s": 0.7992499999999397,
+      "ball_velocity_pre_impact": [
+        -4.81976515505947e-07,
+        -7.323129655358463e-07,
+        -1.459235139745164
+      ],
+      "ball_velocity_post_impact": [
+        1.372677375649852,
+        -1.111931792280003,
+        1.7040921888635439
+      ],
+      "landing_pos": null,
+      "crossed_net": false,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": 0.4,
+      "swing_y_offset": -0.02,
+      "contact": true,
+      "contact_time_s": 0.8357499999999357,
+      "ball_velocity_pre_impact": [
+        -4.81976515505947e-07,
+        -7.323129655358463e-07,
+        -1.8173001397451594
+      ],
+      "ball_velocity_post_impact": [
+        2.8860956180086816,
+        -0.6438312390418007,
+        2.357778705980501
+      ],
+      "landing_pos": null,
+      "crossed_net": false,
+      "landing_valid": false,
+      "landing_error_m": null
+    },
+    {
+      "desired_normal_y": 0.4,
+      "swing_y_offset": 0.0,
+      "contact": true,
+      "contact_time_s": 0.8472499999999344,
+      "ball_velocity_pre_impact": [
+        -4.81976515503913e-07,
+        -7.323129655367337e-07,
+        -1.9301151397451581
+      ],
+      "ball_velocity_post_impact": [
+        1.944042174921224,
+        -0.028085877866809307,
+        1.7465230721004754
+      ],
+      "landing_pos": null,
+      "crossed_net": false,
+      "landing_valid": false,
+      "landing_error_m": null
+    }
+  ]
+}

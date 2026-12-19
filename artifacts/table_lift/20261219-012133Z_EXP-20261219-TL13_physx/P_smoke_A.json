@@ -1,0 +1,105 @@
+{
+  "bucket": "smoke",
+  "arm": "A",
+  "steps": 38400,
+  "frames": 38401,
+  "seed": 1261810,
+  "passed": true,
+  "failures": [],
+  "last_phase": "hold",
+  "first_tripod_complete": null,
+  "lift_start": 21600,
+  "off": null,
+  "hold_start": 30400,
+  "longest_tripod_ms": 0.0,
+  "post_off_loss_frames": null,
+  "hold_s": 2.0,
+  "hand_table_steps": 0,
+  "hand_ball_steps": 0,
+  "min_clearance_mm": 4.8984368560150875,
+  "per_part_min_mm": [
+    5.213232615700541,
+    4.8984368560150875,
+    10.635271834552789,
+    5.3944452944885635,
+    18.983963243798534,
+    64.12958287292328
+  ],
+  "min_step": 20811,
+  "min_geom": 51,
+  "peak_lift_mm": -2.8610229518832853e-05,
+  "final_lift_mm": -2.8610229518832853e-05,
+  "xy_max_mm": 2.6769055778794876e-05,
+  "max_slip_mm": null,
+  "max_drift_mm": null,
+  "penetration_mm": 0.0,
+  "foot_max_mm": [
+    3.0362844819254695,
+    1.146816095169265
+  ],
+  "key": "P_smoke_A",
+  "engine": "PhysX CPU",
+  "controller_lift": 21600,
+  "max_feet_mm": 3.0362844819254695,
+  "peak_ratio": 0.9047472435458919,
+  "peak_step": 5201,
+  "peak_joint": "L_thumb_abad_joint",
+  "last_speed_mm_s": 0.0,
+  "final_support_N": [
+    453.7746161222458,
+    266.1171108484268
+  ],
+  "final_force_N": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "min_forecast_mm": 4.858056356987119,
+  "tx_count": 481,
+  "path": "P_smoke_A.npz",
+  "sha256": "7ffc3cd8d349fdf8383050afd3aa2a1e05dee018457dd0ec557b8a8d5e4eafc6",
+  "cdr": [
+    {
+      "topic": "/ball/point",
+      "m": {
+        "cdr_base64": "AAEAAAEAAAAAAAAABgAAAHdvcmxkAGRsX3R5cMAehetRuK4/uB6F61G44L+AFK5H4XqUPw=="
+      }
+    },
+    {
+      "topic": "/P1/pose",
+      "m": {
+        "cdr_base64": "AAEAAAEAAAAAAAAABgAAAHdvcmxkAAAAAAAAAHYQSaFAieK/TxF6ZbFl6L/gehSuR+HSPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/"
+      }
+    }
+  ],
+  "observation": {
+    "xy_m": [
+      0.65,
+      0.24
+    ],
+    "world_m": [
+      0.06000000000000005,
+      -0.5225,
+      0.020000000000000018
+    ],
+    "p1_m": [
+      -0.5792544508081068,
+      -0.7624136907548208,
+      0.29499999999999993
+    ],
+    "stamps_ns": [
+      1000000000,
+      1000000000
+    ],
+    "sim_m": [
+      0.66,
+      0.24,
+      0.78
+    ]
+  },
+  "initial": {
+    "position_m": 5.319295340088917e-07,
+    "angle_rad": 1.1343091674305022e-06,
+    "shapes": 72
+  }
+}

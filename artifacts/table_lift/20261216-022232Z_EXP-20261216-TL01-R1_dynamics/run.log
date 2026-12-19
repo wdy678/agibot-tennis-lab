@@ -1,0 +1,5 @@
+2026-12-16T02:22:36.417158+00:00 frozen manifest 253f6a5f71915cfeda220b8040cde9c0e199281195210dd7f5f8d6113c7eb5f3
+2026-12-16T02:22:36.528724+00:00 start center_A
+2026-12-16T02:22:36.529979+00:00 center_A 0 settle clearance_mm 105.1372 lift_mm 0.0 load_N [0.0, 0.0, 0.0] stop []
+2026-12-16T02:22:37.260611+00:00 center_A 1602 settle clearance_mm 103.6771 lift_mm 0.0004 load_N [0.0, 0.0, 0.0] stop ['W_rest']
+2026-12-16T02:22:37.356029+00:00 finished W wall_s 0.9389175160004015

@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- Ping-pong ball for the left-hand toss + strike task, plus the regulation table.
+
+     2026-10-29: Changed restitution from 0.05 (solref="0.004 0.9") to 0.93
+     (solref="0.004 0.07") to match the strike scene's pingpong_ball. The low
+     restitution was originally for palm stability.  The legacy scene uses a
+     grasp_weld; the physical-grasp scene instead relies on OmniHand contacts.
+     Full serve (toss + strike) needs high restitution to bounce over the net.
+
+     Original toss config (tasks/ball_release/.../ball_release_env_cfg.py):
+       friction    0.7 / 0.6   (strike scene: 0.25 / 0.20)
+       restitution 0.05        (strike scene: 0.88)
+
+     Ball geometry matches the strike scene: r = 0.020, m = 0.0027.
+
+     Named toss_ball, not pingpong_ball: pingpong_table.xml ships its own
+     strike-tuned ball under that name, and the scene includes both files. The
+     two balls cannot share parameters, so they cannot share a name either. -->
+<mujoco model="pingpong_ball_toss">
+  <asset>
+    <material name="pp_ball_toss" rgba="0.95 0.48 0.08 1" specular="0.2" shininess="0.3" />
+  </asset>
+
+  <worldbody>
+    <!-- Cameras framing the toss: the ball rises from the left palm, so these
+         look at the upper body rather than the table. -->
+    <camera name="toss_overview" pos="1.6 -2.2 1.9" xyaxes="0.81 0.59 0 -0.20 0.28 0.94" fovy="45" />
+    <camera name="toss_front" pos="1.9 0 1.6" xyaxes="0 1 0 -0.30 0 0.95" fovy="42" />
+
+    <!-- This body is always a free rigid body.  The legacy scene constrains it
+         with grasp_weld; the physical-grasp scene leaves it free and places it
+         at a stable palm contact pose during environment reset. -->
+    <body name="toss_ball" pos="0.30 0.17 1.56">
+      <freejoint name="toss_ball_free" />
+      <geom name="toss_ball" type="sphere" size="0.02" mass="0.0027"
+            contype="1" conaffinity="7" condim="3" group="0"
+            friction="0.7 0.01 0.0001" solref="0.004 0.07" solimp="0.95 0.99 0.001"
+            material="pp_ball_toss" />
+    </body>
+  </worldbody>
+
+  <sensor>
+    <framepos name="toss_ball_framepos" objtype="body" objname="toss_ball" />
+    <framelinvel name="toss_ball_framelinvel" objtype="body" objname="toss_ball" />
+  </sensor>
+</mujoco>

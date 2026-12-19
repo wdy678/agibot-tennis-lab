@@ -1,0 +1,53 @@
+[
+  {
+    "bucket": "center",
+    "arm": "A",
+    "steps": 1602,
+    "frames": 1603,
+    "seed": 1261601,
+    "passed": false,
+    "failures": [
+      "W_rest"
+    ],
+    "last_phase": "settle",
+    "first_tripod_complete": null,
+    "lift_start": null,
+    "off": null,
+    "hold_start": null,
+    "longest_tripod_ms": 0.0,
+    "post_off_loss_frames": null,
+    "hold_s": 0.0,
+    "hand_table_steps": 0,
+    "hand_ball_steps": 0,
+    "min_clearance_mm": 101.22477608677738,
+    "per_part_min_mm": [
+      101.87841564106616,
+      101.22477608677738,
+      106.53892266254982,
+      101.73698612979204,
+      114.96468733296766,
+      160.39580694117402
+    ],
+    "min_step": 476,
+    "min_geom": 51,
+    "peak_lift_mm": 0.001005813259236099,
+    "final_lift_mm": 0.0003521088290936447,
+    "xy_max_mm": 0.0,
+    "max_slip_mm": null,
+    "max_drift_mm": null,
+    "penetration_mm": 0.0,
+    "foot_max_mm": [
+      0.9521810578981409,
+      0.19008040235637041
+    ],
+    "wrist_errors_mm": {
+      "0": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "path": "center_A.npz",
+    "sha256": "d116d402ad8223cabed2dd282ea15d05bae384b941d8bc60eee01804952b27f5"
+  }
+]
