@@ -33,7 +33,16 @@ python -m pip install --target artifacts/table_lift/runtime-tl09 --only-binary=:
 python scripts/table_lift/slew50.py static
 ```
 
-仓库保留运行依赖的冻结模型、关键输入、逐回合结果、50 Hz 采样和部分演示。原始高频轨迹、训练日志、运行时和上游缺失的 LFS 图片未打包。完整历史复核需要原工作区的逐帧档案。旧报告中的绝对路径指向当时工作区。参考网页的大型 replay.json 可从原始 ZIP 解出。模型包为保持原有校验值而原样保存，使用和再分发需遵循各自条款。
+仓库保留运行依赖的冻结模型、关键输入、逐回合结果、50 Hz 采样和部分演示。除以下四条中心对照以外的高频轨迹、训练日志、运行时和上游缺失的 LFS 图片未打包。完整历史复核需要原工作区的逐帧档案。旧报告中的绝对路径指向当时工作区。参考网页的大型 replay.json 可从原始 ZIP 解出。模型包为保持原有校验值而原样保存，使用和再分发需遵循各自条款。
+
+### 复核 PhysX 中心抓球
+
+在上述离线环境中恢复两端中心的张手和抓球记录。恢复工具逐条校验 SHA256，拒绝覆盖不一致的本地文件。下列命令只复算已有记录，不启动训练或机器人。
+
+```bash
+python scripts/table_lift/restore_center.py
+python scripts/table_lift/physx_screen.py verify artifacts/table_lift/20261219-012133Z_EXP-20261219-TL13_physx
+```
 
 ## Isaac Lab overview
 
