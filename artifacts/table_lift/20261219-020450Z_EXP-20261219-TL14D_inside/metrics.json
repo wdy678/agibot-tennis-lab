@@ -1,0 +1,21 @@
+{
+  "branch": "F",
+  "recovered": [],
+  "launched": 8,
+  "planned": 8,
+  "missing": [],
+  "failures": {
+    "P_stock_ideal_smoke_B": [
+      "G_no_grip"
+    ],
+    "P_pad2_ideal_smoke_B": [
+      "G_no_grip"
+    ],
+    "P_pad4_ideal_smoke_B": [
+      "G_no_grip"
+    ],
+    "P_pad6_ideal_smoke_B": [
+      "G_no_grip"
+    ]
+  }
+}

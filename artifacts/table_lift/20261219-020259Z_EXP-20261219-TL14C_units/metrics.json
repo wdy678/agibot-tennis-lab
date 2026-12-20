@@ -1,0 +1,16 @@
+{
+  "branch": "F",
+  "recovered": [],
+  "launched": 3,
+  "planned": 6,
+  "missing": [
+    "P_metre_ideal_smoke_B",
+    "P_dm_ideal_smoke_B",
+    "P_cm_ideal_smoke_B"
+  ],
+  "failures": {
+    "P_cm_ideal_smoke_A": [
+      "E_effort"
+    ]
+  }
+}

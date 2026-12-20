@@ -1,0 +1,19 @@
+2026-12-19T02:09:15.296214+00:00 start ['S_base-p17_ideal_smoke_A', 'P_pad2-p17_ideal_smoke_A', 'P_stock-p17_ideal_smoke_A']
+2026-12-19T02:09:35.193281+00:00 S_base-p17_ideal_smoke_A 38400 [] True
+2026-12-19T02:09:48.064481+00:00 P_pad2-p17_ideal_smoke_A 38400 [] True
+2026-12-19T02:09:48.064891+00:00 P_stock-p17_ideal_smoke_A 38400 [] True
+2026-12-19T02:09:48.065004+00:00 start ['S_base-p17_ideal_smoke_B', 'P_pad2-p17_ideal_smoke_B', 'P_stock-p17_ideal_smoke_B', 'S_base-p20_ideal_smoke_B', 'P_pad2-p20_ideal_smoke_B', 'P_stock-p20_ideal_smoke_B']
+2026-12-19T02:10:10.667252+00:00 S_base-p17_ideal_smoke_B 37680 [] True
+2026-12-19T02:10:24.440160+00:00 P_pad2-p17_ideal_smoke_B 37640 [] True
+2026-12-19T02:10:24.440818+00:00 P_stock-p17_ideal_smoke_B 21600 ['G_no_grip'] False
+2026-12-19T02:10:24.441370+00:00 S_base-p20_ideal_smoke_B 37656 [] True
+2026-12-19T02:10:24.441969+00:00 P_pad2-p20_ideal_smoke_B 37600 [] True
+2026-12-19T02:10:24.442635+00:00 P_stock-p20_ideal_smoke_B 21600 ['G_no_grip'] False
+2026-12-19T02:10:24.442799+00:00 start ['S_base-p23_ideal_smoke_B', 'P_pad2-p23_ideal_smoke_B', 'P_stock-p23_ideal_smoke_B', 'S_base-p42_ideal_smoke_B', 'P_pad2-p42_ideal_smoke_B', 'P_stock-p42_ideal_smoke_B']
+2026-12-19T02:10:47.046713+00:00 S_base-p23_ideal_smoke_B 37640 [] True
+2026-12-19T02:11:00.168625+00:00 P_pad2-p23_ideal_smoke_B 37592 [] True
+2026-12-19T02:11:00.169565+00:00 P_stock-p23_ideal_smoke_B 21600 ['G_no_grip'] False
+2026-12-19T02:11:00.170532+00:00 S_base-p42_ideal_smoke_B 37560 [] True
+2026-12-19T02:11:00.171611+00:00 P_pad2-p42_ideal_smoke_B 37552 [] True
+2026-12-19T02:11:00.172680+00:00 P_stock-p42_ideal_smoke_B 21600 ['G_no_grip'] False
+2026-12-19T02:11:00.172848+00:00 end 15

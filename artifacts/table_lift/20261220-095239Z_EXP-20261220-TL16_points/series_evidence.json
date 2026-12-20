@@ -1,0 +1,130 @@
+{
+  "runs": {
+    "dir": {
+      "folder": "/data/wdy/Projects/agibot_tennis_lab/artifacts/table_lift/20261219-015756Z_EXP-20261219-TL14_close",
+      "files": {
+        "episodes.json": "dc9a79c6b8e78fc2a74b4334955a0b090bb9eee4f2380fbb07d83c7443e27db4",
+        "metrics.json": "f9b6a88bab69066263cddd8e0fa32d14c7e79af72705cfe1e233122dccc0b449",
+        "run.log": "5a7c5012d8e4418b98c9cfd04be6d2196e803d52a1869f59edb9705a80458ab8",
+        "review.json": "d34efeb41fa72be78652a06c612133e1068101189d830a14d0b22733f5748e2f",
+        "manifest.json": "a35ed3633dacaf9a561b48ceee74fc92b200d34b5c5decb2175085d032d6b1ec",
+        "report.md": "9c846f50f6c1e378765f67599e9b498ccd927581dd5e9360f493321a8f4c383b",
+        "frozen/config.json": "2186e69d623bc290cc73ec899f142b129d9a1f788012d220084ce4337a6875e8",
+        "force_review.json": "951453c025de331927050a9631369eed4f6691e9c1cc952d59cfc8e66c17cf7b"
+      }
+    },
+    "probe": {
+      "folder": "/data/wdy/Projects/agibot_tennis_lab/artifacts/table_lift/20261219-020040Z_EXP-20261219-TL14B_probe",
+      "files": {
+        "episodes.json": "68e66c8963a29f47baa171a9351c7816fe0b673c48f239b7fa77afc5d956e380",
+        "metrics.json": "975e65ddd22fd895c951ec7037deca29eb2169a2051fb3953d6f797f9128d1a0",
+        "run.log": "263c33c0f7fc534031480942003ba644852cee188049ecef07e3194fdd9e18fc",
+        "review.json": "4e5b943f810f1b60185a53d9b9e1ca1c51ee67e187a9624e2e1648f3dd3d4e75",
+        "manifest.json": "6cac59a78050a7a8c8e7d565db232ec7e4bd0e99a625048610626368764693f0",
+        "report.md": "50db879e7c883e08b242eba22d9a62acaaf96d5ee77aa2e711fa91b291e4052d",
+        "frozen/config.json": "d9861b8bef8d302d9285bf857b020f10cd99347dbe21a36daaec8633a1c0a028",
+        "force_review.json": "76e8e13f667e896c232ab856fe52019cec333970d42d8fcb4e1cefc735f410ee",
+        "gap_review.json": "acff627fe4c365c1520706ba8ecc491758709f25c76db40f9c05092c47d1717a"
+      }
+    },
+    "units": {
+      "folder": "/data/wdy/Projects/agibot_tennis_lab/artifacts/table_lift/20261219-020259Z_EXP-20261219-TL14C_units",
+      "files": {
+        "episodes.json": "40c9a3da1bfe83d12605a9a46d03a5ec09de4efa6cc403b43d83a57159128b4d",
+        "metrics.json": "6430c76ca39ea1f4adeec7d9e9cbdd8d6190ef2e8dbd1cf616b5b15d0ce4b270",
+        "run.log": "592bf3bcf5546b2afa3bddddb3289cc2d6afa9d613798442a797284c65bd6e7f",
+        "review.json": "c6e3b7d30a5dc7a99c480ce45ec6807c21f80e7adca2e2c6093320e3dd647f99",
+        "manifest.json": "f55c8d0a76c8847f4400e6f8aa0055d4ae1c7767d165a6420185596a81b10039",
+        "report.md": "edd247e84dee877b9cce205a2f97b63b5e45ee8d5ee5896f898fb26f19d74b29",
+        "frozen/config.json": "049949966603f2f204064046ec57314912dfcf9de95650c5a0b3778aba2b8c08",
+        "force_review.json": "a48e05971f9ac21776af34adf5e6187a9c696c4b754cb57a5494460b1496005a"
+      }
+    },
+    "inside": {
+      "folder": "/data/wdy/Projects/agibot_tennis_lab/artifacts/table_lift/20261219-020450Z_EXP-20261219-TL14D_inside",
+      "files": {
+        "episodes.json": "8c2cf935a21d0349b7e61a7fdcca6c7f5e5393311a639ed76952a707c16017ea",
+        "metrics.json": "79b2ec9e5a7ee1977c306bee9e800bef9d352a3ffcb51b5ccc06380c6c9b6791",
+        "run.log": "5d11001b070fed9a7df07a3e5ff5294005a3137f60021a33793870a786f37574",
+        "review.json": "45bf49fbf0fd1b2049e1beae41c3e44cd0017648ffaec04f6f18e6e40ba62d25",
+        "manifest.json": "ee8d45453a3b2111df1e97d42981170f19fe34791b16446fdc8ebc3b68bcbaac",
+        "report.md": "e6c941bffcf7c1a08da6cc0632229604be17def709f6bfaa45bc6a51de7e0f41",
+        "frozen/config.json": "3c4627624319b6b12a894bf41a3f0510df5df7bce5d1dcd7aa1e0e85aef6f23a",
+        "force_review.json": "b00b688af36b90f6183e7a15d3d0a9503ce87f0cc85fcab9299bd97e0839719a"
+      }
+    },
+    "steady": {
+      "folder": "/data/wdy/Projects/agibot_tennis_lab/artifacts/table_lift/20261219-020654Z_EXP-20261219-TL14E_steady",
+      "files": {
+        "episodes.json": "bb49fbd1ddf1ab43c6a08cd9aa92d8bf613c52f94c7dc6d2f4ac4d1d65818a10",
+        "metrics.json": "5504b2ca0a8c33b056257504154089802401e90a696c576d78b6eaf221409395",
+        "run.log": "6c42ec44b9c1888df1505a503530cbaf33d4d9d17fc7eda77c92b4003a0748db",
+        "review.json": "3051d47a088ef12bd261d020a97befda6e472deafb102cfa73cbdcb8dc2a7982",
+        "manifest.json": "d88ec3a0a738c58d48762c13801ca2e1d138afed3731cf1faf5b5938da045741",
+        "report.md": "9dc7b63dbee433256ca5bb5cfd701bb175997a4adaace67527398f74955c523b",
+        "frozen/config.json": "56eafd74eac22f34091f7be70502cd17def4d8ceba1999f25e510dd751768efc",
+        "force_review.json": "e1dc31905e21a050b5de90e9c75de147e35f635f7ad2a3fa7df19a0a3fb8b748"
+      }
+    },
+    "preload": {
+      "folder": "/data/wdy/Projects/agibot_tennis_lab/artifacts/table_lift/20261219-020912Z_EXP-20261219-TL14F_preload",
+      "files": {
+        "episodes.json": "9c801c8c932fc1ec846013ebf6eb8d436311d00f5c36af2a3c5d870b35293c3e",
+        "metrics.json": "758701a50b06c9a9bc92d4a7bd7da256e54ddddba40f6821d228846755c203d7",
+        "run.log": "1322238ddaca3ea2a8db3949b77fe711f18996be99f413a320712b152093eebb",
+        "review.json": "9b1c6ab2e73fa42cebb91bc3209273d37cf6ec09a096219aeca184ada58f80c5",
+        "manifest.json": "c8568ef8a61986df899f29df43ee1cea9926bc6f3d95efabb9db27d081681406",
+        "report.md": "b74a0a1696cd970e1c515fceeb852604071bed53d02b7f4d62e9c35601055a8b",
+        "frozen/config.json": "de1b4cf76779e7079d2b9b328752818dcfe359726710d9ffe12ac5afb67f8c19",
+        "force_review.json": "c50273d1384d008b2d520de0f1ebf891b4858154ae03b5e118a8e2bed1d39a0f",
+        "tip_geometry.json": "a945b791094efe25b4d5443082f08e227184047110a3b478789d89054b7fdd14"
+      }
+    },
+    "receiver": {
+      "folder": "/data/wdy/Projects/agibot_tennis_lab/artifacts/table_lift/20261220-094849Z_EXP-20261220-TL15_receiver",
+      "files": {
+        "episodes.json": "251826f36b8cbb7c7749c8beab91d2642088bbf9d50310817f08a3c654ec0528",
+        "metrics.json": "dfe65941de37e69b921689b0ea042a6f4831bbf3a2bb18076b96ed2d9f1f504a",
+        "run.log": "d6dc484e8397554737747897d349e759f2a2441eb7b72990cccc7a726990af99",
+        "review.json": "30f9a8fc4cee8f99a11fb71ff4c2542204e1401aa8d281798df209ed94ddb869",
+        "manifest.json": "e38c6ba0dabee0a97cd97840cf7ad30d2fedeb2258cd9db0eceb398a7641cdb0",
+        "report.md": "972f4c7110d9574248d6c9d88234fce0437be804e45d484f16c2402c6cf699e3",
+        "frozen/config.json": "dc69c215589baa78e2bee8efe7e452827607eca0f337cee830b96eff7460b7fe",
+        "force_review.json": "f02f1e45f8a65603293c7ee1bff514015b42fcd28a5cce81bb5bb254f9e1830e"
+      }
+    },
+    "points": {
+      "folder": "/data/wdy/Projects/agibot_tennis_lab/artifacts/table_lift/20261220-095239Z_EXP-20261220-TL16_points",
+      "files": {
+        "episodes.json": "e6471c97aad9d2ed1fd262193522888aeb9ac99aef20dbda9429117552c6aee0",
+        "metrics.json": "0a8dcc3a62a46f4a1ab9423f806f7469fe27636cdec4aab2d0200a750f9c4385",
+        "run.log": "46282ee6658331f0088e80d3e68bb626f7ea071977bdf366239153709a0e0e03",
+        "review.json": "37af55074fdb4e8741a629498fc366a2140208d3d75c9325df014876961f7c4b",
+        "manifest.json": "1d625489a71d04596825fedb364cb9e30018ee56ba2a4270be5f24f83a7414c6",
+        "report.md": "213e4f36aef54a5932e1f158f901739e9453dc02b40d4a87db39acc86feeecdc",
+        "frozen/config.json": "a60021679108b318ab88691cfbc1f70ed071b56ce7eb5dc69e8224fbc8d8a4c3",
+        "force_review.json": "f2ace220f046e5a3e2b5b72317bc2857aaed47bafe8417de5f764f6d6e136e5d"
+      }
+    },
+    "replay": {
+      "folder": "/data/wdy/Projects/agibot_tennis_lab/artifacts/table_lift/20261220-095756Z_EXP-20261220-TL16B_replay",
+      "files": {
+        "episodes.json": "debf34ac6787eef1b8b7c4e4d031687aea4cb95694f8cea8731faa53659476ff",
+        "metrics.json": "65698fa87792af14d4c879070f91b0dd844d4be2265ef61ec4464d6042f3ffc9",
+        "run.log": "1ed27408a893f2830387c823234bbdb68429f9815229d23dfa118a6255629c07",
+        "review.json": "1a12cc3225ccc8ed4a622e440e182939de674d7daf1a4230ab47545cf68fe3b9",
+        "manifest.json": "39c3bceeeb83b6133f42e98ea813cea3825b01ca851857ccf121a37588635059",
+        "report.md": "f2c360b8282143b8ca5b89027d03df6fb52ea26c6d4ab0f26288ad533a92ec29",
+        "frozen/config.json": "a8403ac3192d8b328644451592c25b4c88b3847d7754d81012d6b04c03998708"
+      }
+    }
+  },
+  "extras": {
+    "/data/wdy/Projects/agibot_tennis_lab/docs/research_agent/reports/20261220_A3-grip-delay-multipoint.md": "cec37797488df039d9d1a7b433cbe41f05a1fca4d9ce959ab2be75bf2d02777e",
+    "/data/wdy/Projects/agibot_tennis_lab/artifacts/table_lift/20261220-095239Z_EXP-20261220-TL16_points/five_points.png": "a5f37e4e2a9ae2f4e585797e84e25f67ef7b51e047eb541b1aa72dad5c629103",
+    "/data/wdy/Projects/agibot_tennis_lab/artifacts/table_lift/20261220-095239Z_EXP-20261220-TL16_points/center_side_by_side.mp4": "96b3b9c748f0a9f8216f26ae0b6cd87e2153414d416ae457a04eabbac11e63f9",
+    "/data/wdy/Projects/agibot_tennis_lab/scripts/table_lift/paired_views.py": "9084333393a5f1dacff2895634cd3e464b9b9766e6fd13eff6d988f056d04022",
+    "/data/wdy/Projects/agibot_tennis_lab/scripts/table_lift/grip_evidence.py": "67300ef5e249bd601106dd05a50c2c4e567b7182fb15c56a47c2e215a0484e64",
+    "/data/wdy/Projects/agibot_tennis_lab/scripts/table_lift/tip_geometry_review.py": "c38be8027c92e2047c3998cbfc519a974dda78c12af70afd7223e923e0495d1f"
+  }
+}

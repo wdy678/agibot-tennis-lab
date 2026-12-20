@@ -1,0 +1,56 @@
+{
+  "script_sha": "67300ef5e249bd601106dd05a50c2c4e567b7182fb15c56a47c2e215a0484e64",
+  "episodes_sha": "e6a82bab23d536ffeb3ca98cb6e8b201d3e32ae221c5c25945d0fb7cefae0f9e",
+  "order": [
+    "thumb",
+    "index",
+    "ring"
+  ],
+  "range_N": 2.50069575,
+  "trials": {
+    "S_raw-p17_ideal_smoke_B": {
+      "peak_N": [
+        0.2566741902278946,
+        0.19950674623770265,
+        0.18380263355594528
+      ],
+      "samples": 471,
+      "over_range": [
+        0,
+        0,
+        0
+      ],
+      "max_pip_step_rad": 0.004300000000000026,
+      "terminal_speed_mm_s": 4.705664405325767,
+      "terminal_step": 37648,
+      "passed": true,
+      "hold_mean_N": [
+        0.15701564968908507,
+        0.15610982527248538,
+        0.15703709206420502
+      ],
+      "hold_p95_N": [
+        0.1785054220390261,
+        0.1769161006441294,
+        0.1779698793073157
+      ]
+    },
+    "P_raw-p17_ideal_smoke_B": {
+      "peak_N": [
+        1.9935844466090202,
+        3.3831396140158176,
+        2.16458085924387
+      ],
+      "samples": 321,
+      "over_range": [
+        0,
+        7,
+        0
+      ],
+      "max_pip_step_rad": 0.004300000000000026,
+      "terminal_speed_mm_s": 262.1749190437707,
+      "terminal_step": 25606,
+      "passed": false
+    }
+  }
+}

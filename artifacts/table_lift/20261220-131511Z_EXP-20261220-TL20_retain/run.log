@@ -1,0 +1,25 @@
+2026-12-20T13:15:14.929789+00:00 start ['S_raw-p17_ideal_smoke_A', 'P_raw-p17_ideal_smoke_A']
+2026-12-20T13:15:34.375767+00:00 S_raw-p17_ideal_smoke_A 38400 [] True
+2026-12-20T13:15:46.097416+00:00 P_raw-p17_ideal_smoke_A 38400 [] True
+2026-12-20T13:15:46.097602+00:00 start ['S_raw-p17_ideal_smoke_B', 'P_raw-p17_ideal_smoke_B', 'S_raw-r03_ideal_smoke_B', 'P_raw-r03_ideal_smoke_B']
+2026-12-20T13:16:06.547835+00:00 S_raw-p17_ideal_smoke_B 37648 [] True
+2026-12-20T13:16:09.302333+00:00 P_raw-p17_ideal_smoke_B 25606 ['H_lost'] False
+2026-12-20T13:16:09.302792+00:00 S_raw-r03_ideal_smoke_B 37648 [] True
+2026-12-20T13:16:16.864809+00:00 P_raw-r03_ideal_smoke_B 34020 ['H_lost'] False
+2026-12-20T13:16:16.865048+00:00 start ['S_raw-r06_ideal_smoke_B', 'P_raw-r06_ideal_smoke_B', 'S_raw-r09_ideal_smoke_B', 'P_raw-r09_ideal_smoke_B']
+2026-12-20T13:16:37.364234+00:00 S_raw-r06_ideal_smoke_B 37648 [] True
+2026-12-20T13:16:51.136955+00:00 P_raw-r06_ideal_smoke_B 37616 [] True
+2026-12-20T13:16:51.137628+00:00 S_raw-r09_ideal_smoke_B 37648 [] True
+2026-12-20T13:16:51.138338+00:00 P_raw-r09_ideal_smoke_B 37616 [] True
+2026-12-20T13:16:51.138633+00:00 centre selection r06
+2026-12-20T13:16:51.138691+00:00 start ['S_raw-r06_ideal_p00_B', 'P_raw-r06_ideal_p00_B', 'S_raw-r06_ideal_p02_B', 'P_raw-r06_ideal_p02_B']
+2026-12-20T13:17:11.389103+00:00 S_raw-r06_ideal_p00_B 37640 [] True
+2026-12-20T13:17:25.311432+00:00 P_raw-r06_ideal_p00_B 37640 [] True
+2026-12-20T13:17:25.312375+00:00 S_raw-r06_ideal_p02_B 37672 [] True
+2026-12-20T13:17:25.313346+00:00 P_raw-r06_ideal_p02_B 37640 [] True
+2026-12-20T13:17:25.313626+00:00 start ['S_raw-r06_ideal_p06_B', 'P_raw-r06_ideal_p06_B', 'S_raw-r06_ideal_p08_B', 'P_raw-r06_ideal_p08_B']
+2026-12-20T13:17:46.314458+00:00 S_raw-r06_ideal_p06_B 38200 ['G_sample_early'] False
+2026-12-20T13:17:59.626655+00:00 P_raw-r06_ideal_p06_B 37680 [] True
+2026-12-20T13:17:59.628139+00:00 S_raw-r06_ideal_p08_B 37664 [] True
+2026-12-20T13:17:59.987467+00:00 P_raw-r06_ideal_p08_B 37872 ['G_sample_early'] False
+2026-12-20T13:17:59.987811+00:00 end 18

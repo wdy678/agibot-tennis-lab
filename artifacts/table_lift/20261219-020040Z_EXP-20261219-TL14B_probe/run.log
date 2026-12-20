@@ -1,0 +1,11 @@
+2026-12-19T02:00:42.366029+00:00 start ['P_stock_ideal_smoke_A', 'P_lead05_ideal_smoke_A', 'P_lead15_ideal_smoke_A', 'P_legacy_ideal_smoke_A']
+2026-12-19T02:01:15.886755+00:00 P_stock_ideal_smoke_A 38400 [] True
+2026-12-19T02:01:15.935684+00:00 P_lead05_ideal_smoke_A 38400 [] True
+2026-12-19T02:01:15.936244+00:00 P_lead15_ideal_smoke_A 38400 [] True
+2026-12-19T02:01:16.688449+00:00 P_legacy_ideal_smoke_A 38400 [] True
+2026-12-19T02:01:16.688555+00:00 start ['P_stock_ideal_smoke_B', 'P_lead05_ideal_smoke_B', 'P_lead15_ideal_smoke_B', 'P_legacy_ideal_smoke_B']
+2026-12-19T02:01:36.637382+00:00 P_stock_ideal_smoke_B 21600 ['G_no_grip'] False
+2026-12-19T02:01:36.637895+00:00 P_lead05_ideal_smoke_B 21600 ['G_no_grip'] False
+2026-12-19T02:01:36.787750+00:00 P_lead15_ideal_smoke_B 21600 ['G_no_grip'] False
+2026-12-19T02:01:37.236885+00:00 P_legacy_ideal_smoke_B 21600 ['G_no_grip'] False
+2026-12-19T02:01:37.237019+00:00 end 8

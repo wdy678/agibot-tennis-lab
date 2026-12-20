@@ -1,0 +1,58 @@
+{
+  "branch": "M",
+  "selected": "r06",
+  "centre": {
+    "p17": [
+      "S"
+    ],
+    "r03": [
+      "S"
+    ],
+    "r06": [
+      "S",
+      "P"
+    ],
+    "r09": [
+      "S",
+      "P"
+    ]
+  },
+  "passed": {
+    "S": [
+      "smoke",
+      "p00",
+      "p02",
+      "p08"
+    ],
+    "P": [
+      "smoke",
+      "p00",
+      "p02",
+      "p06"
+    ]
+  },
+  "matched": [
+    "smoke",
+    "p00",
+    "p02"
+  ],
+  "ceiling": 18,
+  "unlaunched_corners": 0,
+  "launched": 18,
+  "planned": 18,
+  "missing": [],
+  "failures": {
+    "P_raw-p17_ideal_smoke_B": [
+      "H_lost"
+    ],
+    "P_raw-r03_ideal_smoke_B": [
+      "H_lost"
+    ],
+    "S_raw-r06_ideal_p06_B": [
+      "G_sample_early"
+    ],
+    "P_raw-r06_ideal_p08_B": [
+      "G_sample_early"
+    ]
+  }
+}

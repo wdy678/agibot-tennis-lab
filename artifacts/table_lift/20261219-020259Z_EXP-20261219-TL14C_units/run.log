@@ -1,0 +1,5 @@
+2026-12-19T02:03:02.110171+00:00 start ['P_metre_ideal_smoke_A', 'P_dm_ideal_smoke_A', 'P_cm_ideal_smoke_A']
+2026-12-19T02:03:35.830730+00:00 P_metre_ideal_smoke_A 38400 [] True
+2026-12-19T02:03:35.931409+00:00 P_dm_ideal_smoke_A 38400 [] True
+2026-12-19T02:03:35.931761+00:00 P_cm_ideal_smoke_A 3446 ['E_effort'] False
+2026-12-19T02:03:35.931942+00:00 end 3

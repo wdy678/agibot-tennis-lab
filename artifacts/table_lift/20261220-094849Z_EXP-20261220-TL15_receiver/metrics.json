@@ -1,0 +1,66 @@
+{
+  "branch": "F",
+  "pairs": {
+    "raw": [
+      "ideal"
+    ],
+    "g80": [],
+    "g70": [
+      "ideal"
+    ]
+  },
+  "selected": "raw",
+  "conditions": [
+    "ideal"
+  ],
+  "launched": 30,
+  "planned": 30,
+  "missing": [],
+  "failures": {
+    "P_g80-p17_ideal_smoke_B": [
+      "H_lost"
+    ],
+    "P_raw-p17_mixed_smoke_B": [
+      "H_lost"
+    ],
+    "S_g80-p17_mixed_smoke_B": [
+      "W_rest"
+    ],
+    "P_g80-p17_mixed_smoke_B": [
+      "G_sample_early"
+    ],
+    "S_g70-p17_mixed_smoke_B": [
+      "G_sample_early"
+    ],
+    "P_g70-p17_mixed_smoke_B": [
+      "H_lost"
+    ],
+    "S_raw-p17_late_smoke_B": [
+      "E_effort"
+    ],
+    "P_raw-p17_late_smoke_B": [
+      "E_effort"
+    ],
+    "S_g80-p17_late_smoke_B": [
+      "G_rolled"
+    ],
+    "P_g80-p17_late_smoke_B": [
+      "E_effort"
+    ],
+    "S_g70-p17_late_smoke_B": [
+      "G_rolled"
+    ],
+    "P_g70-p17_late_smoke_B": [
+      "E_effort"
+    ],
+    "S_raw-p17_joint_smoke_B": [
+      "W_rest"
+    ],
+    "P_g80-p17_joint_smoke_B": [
+      "H_lost"
+    ],
+    "S_g70-p17_joint_smoke_B": [
+      "G_sample_early"
+    ]
+  }
+}

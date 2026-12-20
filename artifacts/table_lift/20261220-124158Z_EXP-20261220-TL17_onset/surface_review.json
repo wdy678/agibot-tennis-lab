@@ -1,0 +1,62 @@
+{
+  "thumb_S_ball": {
+    "gap_at_first_impulse_mm": -0.0023977987759840613,
+    "delta_momentum_Ns": 4.982905570802997e-06
+  },
+  "thumb_P_ball": {
+    "gap_at_first_impulse_mm": 0.0030540761425598695,
+    "delta_momentum_Ns": 5.399998141120453e-05
+  },
+  "thumb_S_mesh": {
+    "gap_at_first_impulse_mm": -0.004999999999869692,
+    "delta_momentum_Ns": 5.184129774297955e-06
+  },
+  "thumb_S_cooked": {
+    "gap_at_first_impulse_mm": -0.0021499598949273335,
+    "delta_momentum_Ns": 4.931527968616749e-06
+  },
+  "thumb_P_mesh": {
+    "gap_at_first_impulse_mm": -1.0318144164977519,
+    "delta_momentum_Ns": 5.387824545609371e-05
+  },
+  "index_S_ball": {
+    "gap_at_first_impulse_mm": -0.0037314883626522743,
+    "delta_momentum_Ns": 5.100698604647612e-06
+  },
+  "index_P_ball": {
+    "gap_at_first_impulse_mm": 0.0015317891412618134,
+    "delta_momentum_Ns": 5.3999998682345706e-05
+  },
+  "index_S_mesh": {
+    "gap_at_first_impulse_mm": -0.00499999999975867,
+    "delta_momentum_Ns": 5.1864453457554006e-06
+  },
+  "index_S_cooked": {
+    "gap_at_first_impulse_mm": -0.0026381189955418383,
+    "delta_momentum_Ns": 4.924386199115548e-06
+  },
+  "index_P_mesh": {
+    "gap_at_first_impulse_mm": -0.3573563558437499,
+    "delta_momentum_Ns": 5.369615881487142e-05
+  },
+  "ring_S_ball": {
+    "gap_at_first_impulse_mm": -0.0003995873852288834,
+    "delta_momentum_Ns": 4.806069799140127e-06
+  },
+  "ring_P_ball": {
+    "gap_at_first_impulse_mm": 0.004697084386873912,
+    "delta_momentum_Ns": 5.402324770453061e-05
+  },
+  "ring_S_mesh": {
+    "gap_at_first_impulse_mm": -0.004999999999887039,
+    "delta_momentum_Ns": 5.1833806775944125e-06
+  },
+  "ring_S_cooked": {
+    "gap_at_first_impulse_mm": -0.0005799911145729086,
+    "delta_momentum_Ns": 4.7727334708704455e-06
+  },
+  "ring_P_mesh": {
+    "gap_at_first_impulse_mm": -0.8453992844865768,
+    "delta_momentum_Ns": 5.3592173518013195e-05
+  }
+}

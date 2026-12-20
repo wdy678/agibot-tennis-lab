@@ -8,7 +8,13 @@
 
 本仓库基于 [Agibot Tennis Lab](https://github.com/RL2-ping-pong-team-2026/agibot_tennis_lab) 整理，保留上游许可证和原安装说明。桌面抓球与发球研究分开评测。
 
-- [最新抓球报告与合成数据格式](docs/research_agent/reports/20261219_A3-sensors-physx.md)涵盖 50 Hz 全身控制、模拟动捕、传感对照和跨引擎验证。PhysX 中心抓球未通过，暂不适合直接部署。
+**[A3 桌面抓球 Sim2Sim 运行报告（2026-12-20）](docs/research_agent/reports/20261220_A3-retain-run.md)**
+
+身体、左手和反馈均为 50 Hz。理想合成定位下，MuJoCo 和 PhysX 各通过 4/5 个开发球位，共同通过 3/5。中心参与选型，其余四角共同通过 2/4。两次提前试提仍判失败，指力与延迟尚待实测。当前版本仅用于离线验证。
+
+- [中心点双端视频](artifacts/table_lift/20261220-131511Z_EXP-20261220-TL20_retain/center_side_by_side.mp4) · [五点对照图](artifacts/table_lift/20261220-131511Z_EXP-20261220-TL20_retain/five_points.png) · [控制器](scripts/table_lift/retain50.py)
+- 用 Python 3.11 和 NumPy 执行 `python scripts/table_lift/retain_trace.py` 可复核本次接触记录。完整仿真见[运行与复核](docs/research_agent/reports/20261220_A3-retain-run.md#运行与复核)。
+- [早期传感对照和合成数据格式](docs/research_agent/reports/20261219_A3-sensors-physx.md)记录原始网格、动捕接口与扰动测试。
 - [MuJoCo 跨版本覆盖图](artifacts/table_lift/20261218-010439Z_EXP-20261218-TL11_slew/coverage.png)和[抓球视频](artifacts/table_lift/20261218-010439Z_EXP-20261218-TL11_slew/T_n3_B_50hz.mp4)展示此前的仿真结果。
 - [抓球控制与验证](scripts/table_lift)包括全身控制、定位和传感模型。[发球状态页](docs/research_agent/PROJECT_STATUS.md)记录研究基线、有效结论与限制。
 - [仿真环境](source)、[脚本](scripts)、[部署示例](deploy)、[测试](tests)、[参考数据](data/serve_reference)和[研究合同](docs/research_agent/contracts)分别存放。
@@ -33,7 +39,7 @@ python -m pip install --target artifacts/table_lift/runtime-tl09 --only-binary=:
 python scripts/table_lift/slew50.py static
 ```
 
-仓库保留运行依赖的冻结模型、关键输入、逐回合结果、50 Hz 采样和部分演示。除以下四条中心对照以外的高频轨迹、训练日志、运行时和上游缺失的 LFS 图片未打包。完整历史复核需要原工作区的逐帧档案。旧报告中的绝对路径指向当时工作区。参考网页的大型 replay.json 可从原始 ZIP 解出。模型包为保持原有校验值而原样保存，使用和再分发需遵循各自条款。
+仓库保留运行依赖的冻结模型、关键输入、逐回合结果、50 Hz 采样和部分演示。除 TL20 的 4 kHz 接触与高度数据和以下四条中心对照以外的高频轨迹、训练日志、运行时和上游缺失的 LFS 图片未打包。完整历史复核需要原工作区的逐帧档案。旧报告中的绝对路径指向当时工作区。参考网页的大型 replay.json 可从原始 ZIP 解出。模型包为保持原有校验值而原样保存，使用和再分发需遵循各自条款。
 
 ### 复核 PhysX 中心抓球
 

@@ -1,0 +1,23 @@
+{
+  "selected": null,
+  "branch": "F",
+  "pairs": {
+    "fine": false,
+    "mid": false,
+    "firm": false
+  },
+  "launched": 8,
+  "planned": 8,
+  "missing": [],
+  "failures": {
+    "P_fine_ideal_smoke_B": [
+      "E_effort"
+    ],
+    "P_mid_ideal_smoke_B": [
+      "E_effort"
+    ],
+    "P_firm_ideal_smoke_B": [
+      "E_effort"
+    ]
+  }
+}

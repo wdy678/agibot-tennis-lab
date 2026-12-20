@@ -1,0 +1,36 @@
+2026-12-20T09:48:52.159602+00:00 start ['S_raw-p17_ideal_smoke_A', 'P_raw-p17_ideal_smoke_A', 'S_g80-p17_ideal_smoke_A', 'P_g80-p17_ideal_smoke_A', 'S_g70-p17_ideal_smoke_A', 'P_g70-p17_ideal_smoke_A']
+2026-12-20T09:49:11.494684+00:00 S_raw-p17_ideal_smoke_A 38400 [] True
+2026-12-20T09:49:24.317377+00:00 P_raw-p17_ideal_smoke_A 38400 [] True
+2026-12-20T09:49:24.317803+00:00 S_g80-p17_ideal_smoke_A 38400 [] True
+2026-12-20T09:49:24.318187+00:00 P_g80-p17_ideal_smoke_A 38400 [] True
+2026-12-20T09:49:24.318600+00:00 S_g70-p17_ideal_smoke_A 38400 [] True
+2026-12-20T09:49:24.319090+00:00 P_g70-p17_ideal_smoke_A 38400 [] True
+2026-12-20T09:49:24.319218+00:00 start ['S_raw-p17_ideal_smoke_B', 'P_raw-p17_ideal_smoke_B', 'S_g80-p17_ideal_smoke_B', 'P_g80-p17_ideal_smoke_B', 'S_g70-p17_ideal_smoke_B', 'P_g70-p17_ideal_smoke_B']
+2026-12-20T09:49:45.416402+00:00 S_raw-p17_ideal_smoke_B 37680 [] True
+2026-12-20T09:49:58.037044+00:00 P_raw-p17_ideal_smoke_B 37640 [] True
+2026-12-20T09:49:58.037743+00:00 S_g80-p17_ideal_smoke_B 37640 [] True
+2026-12-20T09:49:58.038569+00:00 P_g80-p17_ideal_smoke_B 31034 ['H_lost'] False
+2026-12-20T09:49:58.039342+00:00 S_g70-p17_ideal_smoke_B 37640 [] True
+2026-12-20T09:49:58.040189+00:00 P_g70-p17_ideal_smoke_B 37560 [] True
+2026-12-20T09:49:58.040349+00:00 start ['S_raw-p17_mixed_smoke_B', 'P_raw-p17_mixed_smoke_B', 'S_g80-p17_mixed_smoke_B', 'P_g80-p17_mixed_smoke_B', 'S_g70-p17_mixed_smoke_B', 'P_g70-p17_mixed_smoke_B']
+2026-12-20T09:50:18.944510+00:00 S_raw-p17_mixed_smoke_B 37816 [] True
+2026-12-20T09:50:22.953345+00:00 P_raw-p17_mixed_smoke_B 27639 ['H_lost'] False
+2026-12-20T09:50:22.955008+00:00 S_g80-p17_mixed_smoke_B 11529 ['W_rest'] False
+2026-12-20T09:50:31.616396+00:00 P_g80-p17_mixed_smoke_B 37816 ['G_sample_early'] False
+2026-12-20T09:50:31.617568+00:00 S_g70-p17_mixed_smoke_B 38136 ['G_sample_early'] False
+2026-12-20T09:50:31.618785+00:00 P_g70-p17_mixed_smoke_B 27349 ['H_lost'] False
+2026-12-20T09:50:31.618975+00:00 start ['S_raw-p17_late_smoke_B', 'P_raw-p17_late_smoke_B', 'S_g80-p17_late_smoke_B', 'P_g80-p17_late_smoke_B', 'S_g70-p17_late_smoke_B', 'P_g70-p17_late_smoke_B']
+2026-12-20T09:50:37.349530+00:00 S_raw-p17_late_smoke_B 8960 ['E_effort'] False
+2026-12-20T09:50:40.133742+00:00 P_raw-p17_late_smoke_B 8161 ['E_effort'] False
+2026-12-20T09:50:40.433076+00:00 S_g80-p17_late_smoke_B 15251 ['G_rolled'] False
+2026-12-20T09:50:40.434671+00:00 P_g80-p17_late_smoke_B 8161 ['E_effort'] False
+2026-12-20T09:50:40.436177+00:00 S_g70-p17_late_smoke_B 15242 ['G_rolled'] False
+2026-12-20T09:50:45.500925+00:00 P_g70-p17_late_smoke_B 15138 ['E_effort'] False
+2026-12-20T09:50:45.501115+00:00 start ['S_raw-p17_joint_smoke_B', 'P_raw-p17_joint_smoke_B', 'S_g80-p17_joint_smoke_B', 'P_g80-p17_joint_smoke_B', 'S_g70-p17_joint_smoke_B', 'P_g70-p17_joint_smoke_B']
+2026-12-20T09:50:52.159890+00:00 S_raw-p17_joint_smoke_B 11251 ['W_rest'] False
+2026-12-20T09:51:18.938064+00:00 P_raw-p17_joint_smoke_B 37680 [] True
+2026-12-20T09:51:18.939820+00:00 S_g80-p17_joint_smoke_B 37664 [] True
+2026-12-20T09:51:18.941626+00:00 P_g80-p17_joint_smoke_B 27325 ['H_lost'] False
+2026-12-20T09:51:18.943473+00:00 S_g70-p17_joint_smoke_B 37880 ['G_sample_early'] False
+2026-12-20T09:51:18.945366+00:00 P_g70-p17_joint_smoke_B 37584 [] True
+2026-12-20T09:51:18.945582+00:00 end 30

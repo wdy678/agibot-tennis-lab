@@ -1,0 +1,17 @@
+2026-12-20T09:52:41.517913+00:00 start ['S_raw-p17_ideal_smoke_A', 'P_raw-p17_ideal_smoke_A']
+2026-12-20T09:53:00.474314+00:00 S_raw-p17_ideal_smoke_A 38400 [] True
+2026-12-20T09:53:12.496991+00:00 P_raw-p17_ideal_smoke_A 38400 [] True
+2026-12-20T09:53:12.497118+00:00 start ['S_raw-p17_ideal_smoke_B', 'P_raw-p17_ideal_smoke_B']
+2026-12-20T09:53:32.136903+00:00 S_raw-p17_ideal_smoke_B 37680 [] True
+2026-12-20T09:53:44.055076+00:00 P_raw-p17_ideal_smoke_B 37640 [] True
+2026-12-20T09:53:44.055231+00:00 start ['S_raw-p17_ideal_p00_B', 'P_raw-p17_ideal_p00_B', 'S_raw-p17_ideal_p02_B', 'P_raw-p17_ideal_p02_B']
+2026-12-20T09:54:04.555568+00:00 S_raw-p17_ideal_p00_B 37656 [] True
+2026-12-20T09:54:12.070323+00:00 P_raw-p17_ideal_p00_B 32310 ['H_lost'] False
+2026-12-20T09:54:12.070894+00:00 S_raw-p17_ideal_p02_B 37672 [] True
+2026-12-20T09:54:12.071517+00:00 P_raw-p17_ideal_p02_B 21841 ['G_lost'] False
+2026-12-20T09:54:12.071661+00:00 start ['S_raw-p17_ideal_p06_B', 'P_raw-p17_ideal_p06_B', 'S_raw-p17_ideal_p08_B', 'P_raw-p17_ideal_p08_B']
+2026-12-20T09:54:32.621477+00:00 S_raw-p17_ideal_p06_B 37656 [] True
+2026-12-20T09:54:35.375420+00:00 P_raw-p17_ideal_p06_B 26604 ['H_lost'] False
+2026-12-20T09:54:35.376228+00:00 S_raw-p17_ideal_p08_B 37568 [] True
+2026-12-20T09:54:35.377090+00:00 P_raw-p17_ideal_p08_B 26008 ['H_lost'] False
+2026-12-20T09:54:35.377238+00:00 end 12

@@ -1,0 +1,28 @@
+{
+  "branch": "S",
+  "selected": "p17",
+  "pairs": [
+    "p17",
+    "p20",
+    "p23",
+    "p42"
+  ],
+  "stock": [],
+  "launched": 15,
+  "planned": 15,
+  "missing": [],
+  "failures": {
+    "P_stock-p17_ideal_smoke_B": [
+      "G_no_grip"
+    ],
+    "P_stock-p20_ideal_smoke_B": [
+      "G_no_grip"
+    ],
+    "P_stock-p23_ideal_smoke_B": [
+      "G_no_grip"
+    ],
+    "P_stock-p42_ideal_smoke_B": [
+      "G_no_grip"
+    ]
+  }
+}

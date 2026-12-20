@@ -1,0 +1,11 @@
+2026-12-19T01:57:58.895060+00:00 start ['S_fine_ideal_smoke_A', 'P_fine_ideal_smoke_A']
+2026-12-19T01:58:17.440756+00:00 S_fine_ideal_smoke_A 38400 [] True
+2026-12-19T01:58:30.262384+00:00 P_fine_ideal_smoke_A 38400 [] True
+2026-12-19T01:58:30.262536+00:00 start ['S_fine_ideal_smoke_B', 'P_fine_ideal_smoke_B', 'S_mid_ideal_smoke_B', 'P_mid_ideal_smoke_B', 'S_firm_ideal_smoke_B', 'P_firm_ideal_smoke_B']
+2026-12-19T01:58:51.212877+00:00 S_fine_ideal_smoke_B 37560 [] True
+2026-12-19T01:58:51.213310+00:00 P_fine_ideal_smoke_B 21284 ['E_effort'] False
+2026-12-19T01:58:51.213759+00:00 S_mid_ideal_smoke_B 37560 [] True
+2026-12-19T01:58:51.214254+00:00 P_mid_ideal_smoke_B 21049 ['E_effort'] False
+2026-12-19T01:58:51.263649+00:00 S_firm_ideal_smoke_B 37560 [] True
+2026-12-19T01:58:51.264264+00:00 P_firm_ideal_smoke_B 20974 ['E_effort'] False
+2026-12-19T01:58:51.264392+00:00 end 8

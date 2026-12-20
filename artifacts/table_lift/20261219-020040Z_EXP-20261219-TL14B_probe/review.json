@@ -1,0 +1,96 @@
+{
+  "episodes": {
+    "P_stock_ideal_smoke_A": {
+      "frames": 38401,
+      "packets": 481,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9047472435458919,
+      "peak_speed": 0.18846438575817404,
+      "failed": [],
+      "safe_pass": true
+    },
+    "P_lead05_ideal_smoke_A": {
+      "frames": 38401,
+      "packets": 481,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9047472435458919,
+      "peak_speed": 0.18846438575817404,
+      "failed": [],
+      "safe_pass": true
+    },
+    "P_lead15_ideal_smoke_A": {
+      "frames": 38401,
+      "packets": 481,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9047472435458919,
+      "peak_speed": 0.18846438575817404,
+      "failed": [],
+      "safe_pass": true
+    },
+    "P_legacy_ideal_smoke_A": {
+      "frames": 38401,
+      "packets": 481,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9045830678483585,
+      "peak_speed": 0.18762710875658437,
+      "failed": [],
+      "safe_pass": true
+    },
+    "P_stock_ideal_smoke_B": {
+      "frames": 21601,
+      "packets": 271,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9047472435458919,
+      "peak_speed": 0.19672418354643667,
+      "failed": [
+        "G_no_grip"
+      ],
+      "safe_pass": false
+    },
+    "P_lead05_ideal_smoke_B": {
+      "frames": 21601,
+      "packets": 271,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9047472435458919,
+      "peak_speed": 0.19672418354643667,
+      "failed": [
+        "G_no_grip"
+      ],
+      "safe_pass": false
+    },
+    "P_lead15_ideal_smoke_B": {
+      "frames": 21601,
+      "packets": 271,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9047472435458919,
+      "peak_speed": 0.19672418354643667,
+      "failed": [
+        "G_no_grip"
+      ],
+      "safe_pass": false
+    },
+    "P_legacy_ideal_smoke_B": {
+      "frames": 21601,
+      "packets": 271,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9045830678483585,
+      "peak_speed": 0.196935044442677,
+      "failed": [
+        "G_no_grip"
+      ],
+      "safe_pass": false
+    }
+  },
+  "frames": 240008,
+  "ticks": 3008,
+  "verifier_sha": "bae482687891ae2cda40d0fc29b99c2c596de5b2eb96bb6d45db72f32460b260",
+  "episodes_sha": "68e66c8963a29f47baa171a9351c7816fe0b673c48f239b7fa77afc5d956e380"
+}

@@ -1,0 +1,50 @@
+{
+  "episodes": {
+    "S_raw-p17_ideal_smoke_A": {
+      "frames": 38401,
+      "packets": 481,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.8322698527311552,
+      "peak_speed": 0.9552215675043167,
+      "failed": [],
+      "safe_pass": true
+    },
+    "P_raw-p17_ideal_smoke_A": {
+      "frames": 38401,
+      "packets": 481,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9035232417650361,
+      "peak_speed": 0.18839030635820955,
+      "failed": [],
+      "safe_pass": true
+    },
+    "S_raw-p17_ideal_smoke_B": {
+      "frames": 37649,
+      "packets": 471,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.8322698527311552,
+      "peak_speed": 0.9552215675043167,
+      "failed": [],
+      "safe_pass": true
+    },
+    "P_raw-p17_ideal_smoke_B": {
+      "frames": 25607,
+      "packets": 321,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9035232417650361,
+      "peak_speed": 0.19721931586897307,
+      "failed": [
+        "H_lost"
+      ],
+      "safe_pass": false
+    }
+  },
+  "frames": 140058,
+  "ticks": 1754,
+  "verifier_sha": "884e2273ed263ab1a49c66099a6e62a065be437807ae4cfedf5d659a3a2fc553",
+  "episodes_sha": "e6a82bab23d536ffeb3ca98cb6e8b201d3e32ae221c5c25945d0fb7cefae0f9e"
+}

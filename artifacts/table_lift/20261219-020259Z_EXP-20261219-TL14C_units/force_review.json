@@ -1,0 +1,11 @@
+{
+  "script_sha": "67300ef5e249bd601106dd05a50c2c4e567b7182fb15c56a47c2e215a0484e64",
+  "episodes_sha": "40c9a3da1bfe83d12605a9a46d03a5ec09de4efa6cc403b43d83a57159128b4d",
+  "order": [
+    "thumb",
+    "index",
+    "ring"
+  ],
+  "range_N": 2.50069575,
+  "trials": {}
+}

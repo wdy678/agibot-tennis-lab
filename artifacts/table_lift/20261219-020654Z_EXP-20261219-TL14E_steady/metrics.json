@@ -1,0 +1,24 @@
+{
+  "branch": "S",
+  "pairs": {
+    "low": false,
+    "medium": false,
+    "high": true
+  },
+  "selected": "high",
+  "launched": 8,
+  "planned": 8,
+  "missing": [],
+  "failures": {
+    "S_low_ideal_smoke_B": [
+      "G_sample_early"
+    ],
+    "P_low_ideal_smoke_B": [
+      "G_lost",
+      "G_sample_early"
+    ],
+    "P_medium_ideal_smoke_B": [
+      "G_sample_early"
+    ]
+  }
+}

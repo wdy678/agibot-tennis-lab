@@ -1,0 +1,11 @@
+2026-12-19T02:06:56.554423+00:00 start ['S_low_ideal_smoke_A', 'P_low_ideal_smoke_A']
+2026-12-19T02:07:15.651389+00:00 S_low_ideal_smoke_A 38400 [] True
+2026-12-19T02:07:28.372687+00:00 P_low_ideal_smoke_A 38400 [] True
+2026-12-19T02:07:28.372807+00:00 start ['S_low_ideal_smoke_B', 'P_low_ideal_smoke_B', 'S_medium_ideal_smoke_B', 'P_medium_ideal_smoke_B', 'S_high_ideal_smoke_B', 'P_high_ideal_smoke_B']
+2026-12-19T02:07:50.675851+00:00 S_low_ideal_smoke_B 37960 ['G_sample_early'] False
+2026-12-19T02:07:50.676293+00:00 P_low_ideal_smoke_B 22356 ['G_lost', 'G_sample_early'] False
+2026-12-19T02:07:50.676738+00:00 S_medium_ideal_smoke_B 37624 [] True
+2026-12-19T02:08:03.648637+00:00 P_medium_ideal_smoke_B 37560 ['G_sample_early'] False
+2026-12-19T02:08:03.649230+00:00 S_high_ideal_smoke_B 37560 [] True
+2026-12-19T02:08:03.698523+00:00 P_high_ideal_smoke_B 37552 [] True
+2026-12-19T02:08:03.698660+00:00 end 8

@@ -1,0 +1,27 @@
+{
+  "branch": "F",
+  "passed": {
+    "S": [
+      "smoke"
+    ],
+    "P": []
+  },
+  "matched": [],
+  "launched": 4,
+  "planned": 12,
+  "missing": [
+    "S_raw-p17_ideal_p00_B",
+    "P_raw-p17_ideal_p00_B",
+    "S_raw-p17_ideal_p02_B",
+    "P_raw-p17_ideal_p02_B",
+    "S_raw-p17_ideal_p06_B",
+    "P_raw-p17_ideal_p06_B",
+    "S_raw-p17_ideal_p08_B",
+    "P_raw-p17_ideal_p08_B"
+  ],
+  "failures": {
+    "P_raw-p17_ideal_smoke_B": [
+      "H_lost"
+    ]
+  }
+}

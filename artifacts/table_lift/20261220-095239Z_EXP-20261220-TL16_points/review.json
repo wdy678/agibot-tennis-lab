@@ -1,0 +1,136 @@
+{
+  "episodes": {
+    "S_raw-p17_ideal_smoke_A": {
+      "frames": 38401,
+      "packets": 481,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.8322698527311552,
+      "peak_speed": 0.9552215675043167,
+      "failed": [],
+      "safe_pass": true
+    },
+    "P_raw-p17_ideal_smoke_A": {
+      "frames": 38401,
+      "packets": 481,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9047472435458919,
+      "peak_speed": 0.18846438575817404,
+      "failed": [],
+      "safe_pass": true
+    },
+    "S_raw-p17_ideal_smoke_B": {
+      "frames": 37681,
+      "packets": 472,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.8322698527311552,
+      "peak_speed": 0.9552215675043167,
+      "failed": [],
+      "safe_pass": true
+    },
+    "P_raw-p17_ideal_smoke_B": {
+      "frames": 37641,
+      "packets": 471,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9047472435458919,
+      "peak_speed": 0.2435806578783437,
+      "failed": [],
+      "safe_pass": true
+    },
+    "S_raw-p17_ideal_p00_B": {
+      "frames": 37657,
+      "packets": 471,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.8322698527311552,
+      "peak_speed": 0.9552215675043167,
+      "failed": [],
+      "safe_pass": true
+    },
+    "P_raw-p17_ideal_p00_B": {
+      "frames": 32311,
+      "packets": 404,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9047472435458919,
+      "peak_speed": 0.1971732196271311,
+      "failed": [
+        "H_lost"
+      ],
+      "safe_pass": false
+    },
+    "S_raw-p17_ideal_p02_B": {
+      "frames": 37673,
+      "packets": 471,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.8322698527311552,
+      "peak_speed": 0.9552215675043167,
+      "failed": [],
+      "safe_pass": true
+    },
+    "P_raw-p17_ideal_p02_B": {
+      "frames": 21842,
+      "packets": 274,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9047472435458919,
+      "peak_speed": 0.1970957930853925,
+      "failed": [
+        "G_lost"
+      ],
+      "safe_pass": false
+    },
+    "S_raw-p17_ideal_p06_B": {
+      "frames": 37657,
+      "packets": 471,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.8322698527311794,
+      "peak_speed": 0.9552215675043457,
+      "failed": [],
+      "safe_pass": true
+    },
+    "P_raw-p17_ideal_p06_B": {
+      "frames": 26605,
+      "packets": 333,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9047472435458919,
+      "peak_speed": 0.19705556535893903,
+      "failed": [
+        "H_lost"
+      ],
+      "safe_pass": false
+    },
+    "S_raw-p17_ideal_p08_B": {
+      "frames": 37569,
+      "packets": 470,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.8322698527311794,
+      "peak_speed": 0.9552215675043457,
+      "failed": [],
+      "safe_pass": true
+    },
+    "P_raw-p17_ideal_p08_B": {
+      "frames": 26009,
+      "packets": 326,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9047472435458919,
+      "peak_speed": 0.23286606608423016,
+      "failed": [
+        "H_lost"
+      ],
+      "safe_pass": false
+    }
+  },
+  "frames": 409447,
+  "ticks": 5125,
+  "verifier_sha": "884e2273ed263ab1a49c66099a6e62a065be437807ae4cfedf5d659a3a2fc553",
+  "episodes_sha": "e6471c97aad9d2ed1fd262193522888aeb9ac99aef20dbda9429117552c6aee0"
+}

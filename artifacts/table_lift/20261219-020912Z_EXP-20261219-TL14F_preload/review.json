@@ -1,0 +1,166 @@
+{
+  "episodes": {
+    "S_base-p17_ideal_smoke_A": {
+      "frames": 38401,
+      "packets": 481,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.8322698527311552,
+      "peak_speed": 0.9552215675043167,
+      "failed": [],
+      "safe_pass": true
+    },
+    "P_pad2-p17_ideal_smoke_A": {
+      "frames": 38401,
+      "packets": 481,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9047472435458919,
+      "peak_speed": 0.18846438575817404,
+      "failed": [],
+      "safe_pass": true
+    },
+    "P_stock-p17_ideal_smoke_A": {
+      "frames": 38401,
+      "packets": 481,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9047472435458919,
+      "peak_speed": 0.18846438575817404,
+      "failed": [],
+      "safe_pass": true
+    },
+    "S_base-p17_ideal_smoke_B": {
+      "frames": 37681,
+      "packets": 472,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.8322698527311552,
+      "peak_speed": 0.9552215675043167,
+      "failed": [],
+      "safe_pass": true
+    },
+    "P_pad2-p17_ideal_smoke_B": {
+      "frames": 37641,
+      "packets": 471,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9047472435458919,
+      "peak_speed": 0.2435806578783437,
+      "failed": [],
+      "safe_pass": true
+    },
+    "P_stock-p17_ideal_smoke_B": {
+      "frames": 21601,
+      "packets": 271,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9047472435458919,
+      "peak_speed": 0.19672418354643667,
+      "failed": [
+        "G_no_grip"
+      ],
+      "safe_pass": false
+    },
+    "S_base-p20_ideal_smoke_B": {
+      "frames": 37657,
+      "packets": 471,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.8322698527311552,
+      "peak_speed": 0.9552215675043167,
+      "failed": [],
+      "safe_pass": true
+    },
+    "P_pad2-p20_ideal_smoke_B": {
+      "frames": 37601,
+      "packets": 471,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9047472435458919,
+      "peak_speed": 0.19672418354643667,
+      "failed": [],
+      "safe_pass": true
+    },
+    "P_stock-p20_ideal_smoke_B": {
+      "frames": 21601,
+      "packets": 271,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9047472435458919,
+      "peak_speed": 0.19672418354643667,
+      "failed": [
+        "G_no_grip"
+      ],
+      "safe_pass": false
+    },
+    "S_base-p23_ideal_smoke_B": {
+      "frames": 37641,
+      "packets": 471,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.8322698527311552,
+      "peak_speed": 0.9552215675043167,
+      "failed": [],
+      "safe_pass": true
+    },
+    "P_pad2-p23_ideal_smoke_B": {
+      "frames": 37593,
+      "packets": 470,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9047472435458919,
+      "peak_speed": 0.19672418354643667,
+      "failed": [],
+      "safe_pass": true
+    },
+    "P_stock-p23_ideal_smoke_B": {
+      "frames": 21601,
+      "packets": 271,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9047472435458919,
+      "peak_speed": 0.19672418354643667,
+      "failed": [
+        "G_no_grip"
+      ],
+      "safe_pass": false
+    },
+    "S_base-p42_ideal_smoke_B": {
+      "frames": 37561,
+      "packets": 470,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.8322698527311552,
+      "peak_speed": 0.9552215675043167,
+      "failed": [],
+      "safe_pass": true
+    },
+    "P_pad2-p42_ideal_smoke_B": {
+      "frames": 37553,
+      "packets": 470,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9047472435458919,
+      "peak_speed": 0.19672418354643667,
+      "failed": [],
+      "safe_pass": true
+    },
+    "P_stock-p42_ideal_smoke_B": {
+      "frames": 21601,
+      "packets": 271,
+      "command_error_rad": 0.0,
+      "applied_error_rad": 0.0,
+      "peak_ratio": 0.9047472435458919,
+      "peak_speed": 0.19672418354643667,
+      "failed": [
+        "G_no_grip"
+      ],
+      "safe_pass": false
+    }
+  },
+  "frames": 502535,
+  "ticks": 6293,
+  "verifier_sha": "bae482687891ae2cda40d0fc29b99c2c596de5b2eb96bb6d45db72f32460b260",
+  "episodes_sha": "9c801c8c932fc1ec846013ebf6eb8d436311d00f5c36af2a3c5d870b35293c3e"
+}

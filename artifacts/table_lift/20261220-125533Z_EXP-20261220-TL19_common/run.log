@@ -1,0 +1,7 @@
+2026-12-20T12:55:36.825102+00:00 start ['S_raw-p17_ideal_smoke_A', 'P_raw-p17_ideal_smoke_A']
+2026-12-20T12:55:56.167346+00:00 S_raw-p17_ideal_smoke_A 38400 [] True
+2026-12-20T12:56:08.400954+00:00 P_raw-p17_ideal_smoke_A 38400 [] True
+2026-12-20T12:56:08.401073+00:00 start ['S_raw-p17_ideal_smoke_B', 'P_raw-p17_ideal_smoke_B']
+2026-12-20T12:56:28.553294+00:00 S_raw-p17_ideal_smoke_B 37648 [] True
+2026-12-20T12:56:31.007671+00:00 P_raw-p17_ideal_smoke_B 25606 ['H_lost'] False
+2026-12-20T12:56:31.007824+00:00 end 4
